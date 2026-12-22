@@ -1,0 +1,43 @@
+{
+  "last_updated": "2026-12-22T04:28:02.548Z",
+  "fallback_used": false,
+  "total_events": 101,
+  "counts_by_type": {
+    "battle": 53,
+    "airstrike": 31,
+    "thermal": 4,
+    "humanitarian": 13
+  },
+  "counts_by_tier": {
+    "VERIFIED": 0,
+    "CORROBORATED": 11,
+    "UNVERIFIED": 90
+  },
+  "sources": {
+    "gdelt": {
+      "status": "active",
+      "count": 237,
+      "keyless": true
+    },
+    "nasa_firms": {
+      "status": "awaiting_key",
+      "count": 0,
+      "keyless": false
+    },
+    "acled": {
+      "status": "awaiting_key",
+      "count": 0,
+      "keyless": false
+    },
+    "reliefweb": {
+      "status": "awaiting_key",
+      "count": 0,
+      "keyless": false
+    },
+    "ucdp": {
+      "status": "awaiting_key",
+      "count": 0,
+      "keyless": false
+    }
+  }
+}

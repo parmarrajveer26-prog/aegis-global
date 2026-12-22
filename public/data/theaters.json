@@ -1,0 +1,1704 @@
+[
+  {
+    "id": "gaza-levant",
+    "name": "Gaza & Levant Theater",
+    "region": "Middle East",
+    "countries": [
+      "Palestine",
+      "Israel",
+      "Lebanon",
+      "Syria",
+      "Gaza",
+      "West Bank"
+    ],
+    "center": [
+      35.2,
+      32.1
+    ],
+    "factions": [
+      "Israel Defense Forces (IDF)",
+      "Hamas",
+      "Hezbollah",
+      "Syrian Armed Factions"
+    ],
+    "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
+    "event_count": 28,
+    "fatalities_est": 0,
+    "activity_level": "HIGH",
+    "by_type": {
+      "battle": 14,
+      "airstrike": 9,
+      "thermal": 0,
+      "humanitarian": 5
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 7,
+      "UNVERIFIED": 21
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 9
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 19
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Eisenkot trump meeting explainer",
+        "source": "GDELT",
+        "url": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "Lieberman accuses netanyahu of issuing illegal iran strike order that would have cost thousands of israeli lives",
+        "source": "GDELT",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640017/lieberman-accuses-netanyahu-of-issuing-illegal-iran-strike-order-that-would-have-cost-thousands-of-israeli-lives.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "Us drone strike iraq kills militia commander iranians",
+        "source": "GDELT",
+        "url": "https://www.hngn.com/articles/274198/20261221/us-drone-strike-iraq-kills-militia-commander-iranians.htm",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "War and civil liberties",
+        "source": "GDELT",
+        "url": "https://www.pressenza.com/2026/12/war-and-civil-liberties/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "Israeli drone kills three palestinians in gaza city",
+        "source": "GDELT",
+        "url": "https://wrp.org.uk/news/israeli-drone-kills-three-palestinians-in-gaza-city/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      },
+      {
+        "title": "Israel torn apart as netanyahu calls for violent overthrow of eisenkot government",
+        "source": "GDELT",
+        "url": "https://wrp.org.uk/editorials/israel-torn-apart-as-netanyahu-calls-for-violent-overthrow-of-eisenkot-government/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": "ukraine-russia",
+    "name": "Ukraine–Russia Front",
+    "region": "Eastern Europe",
+    "countries": [
+      "Ukraine",
+      "Russia",
+      "Crimea"
+    ],
+    "center": [
+      35.2,
+      48.5
+    ],
+    "factions": [
+      "Armed Forces of Ukraine (AFU)",
+      "Russian Armed Forces (AFRF)"
+    ],
+    "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
+    "event_count": 24,
+    "fatalities_est": 0,
+    "activity_level": "HIGH",
+    "by_type": {
+      "battle": 9,
+      "airstrike": 7,
+      "thermal": 4,
+      "humanitarian": 4
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 1,
+      "UNVERIFIED": 23
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 13
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 11
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Missing 81 year old moscow woman found dead near her home",
+        "source": "GDELT",
+        "url": "https://pullmanradio.com/missing-81-year-old-moscow-woman-found-dead-near-her-home/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "War and civil liberties",
+        "source": "GDELT",
+        "url": "https://www.pressenza.com/2026/12/war-and-civil-liberties/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": ".nhs urges christmas kindness lonely older people",
+        "source": "GDELT",
+        "url": "https://www.midweekherald.co.uk/news/26833774.nhs-urges-christmas-kindness-lonely-older-people/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      },
+      {
+        "title": "Zelenskiy warns russia is preparing massive strikes",
+        "source": "GDELT",
+        "url": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      },
+      {
+        "title": "Poland detains four suspected of russia linked arson plots",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:00:00Z"
+      },
+      {
+        "title": "Moab rotary ukraine convoy getz fryer",
+        "source": "GDELT",
+        "url": "https://moabsunnews.com/2026/12/21/moab-rotary-ukraine-convoy-getz-fryer/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "red-sea-yemen",
+    "name": "Red Sea & Yemen Maritime",
+    "region": "Arabian Peninsula / Maritime",
+    "countries": [
+      "Yemen",
+      "Red Sea",
+      "Gulf of Aden"
+    ],
+    "center": [
+      43.5,
+      14.8
+    ],
+    "factions": [
+      "Ansar Allah (Houthis)",
+      "Yemeni Government Forces",
+      "Coalition Naval Task Forces"
+    ],
+    "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
+    "event_count": 17,
+    "fatalities_est": 0,
+    "activity_level": "ELEVATED",
+    "by_type": {
+      "battle": 10,
+      "airstrike": 7,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 17
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 8
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 9
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Houthi strike saudi jazan port kills filipino worker",
+        "source": "GDELT",
+        "url": "https://www.hngn.com/articles/274197/20261221/houthi-strike-saudi-jazan-port-kills-filipino-worker.htm",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:30:00Z"
+      },
+      {
+        "title": "Conventional military clash — Al-Qari, ?ajjah, Yemen",
+        "source": "GDELT",
+        "url": "https://www.khabaragency.net/news257536.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      },
+      {
+        "title": "Filipino worker killed attack saudi arabias jazan port",
+        "source": "GDELT",
+        "url": "https://www.philstar.com/headlines/2026/12/22/2578476/filipino-worker-killed-attack-saudi-arabias-jazan-port",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:15:00Z"
+      },
+      {
+        "title": "Yemeni forces claim they repelled houthi attacks on taiz",
+        "source": "GDELT",
+        "url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T16:30:00Z"
+      },
+      {
+        "title": "Likely houthi attack kills 1 at saudi port 2 vessels struck in hormuz",
+        "source": "GDELT",
+        "url": "https://www.dailysabah.com/world/mid-east/likely-houthi-attack-kills-1-at-saudi-port-2-vessels-struck-in-hormuz",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T12:30:00Z"
+      },
+      {
+        "title": "West asia conflict 2 vessels carrying 40 indian seafarers attacked minister sonowal confirms safety no casualities",
+        "source": "GDELT",
+        "url": "https://organiser.org/2026/12/21/433807/world/west-asia-conflict-2-vessels-carrying-40-indian-seafarers-attacked-minister-sonowal-confirms-safety-no-casualities/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T12:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "sahel-insurgency",
+    "name": "Sahel Insurgency",
+    "region": "West Africa",
+    "countries": [
+      "Mali",
+      "Burkina Faso",
+      "Niger",
+      "Chad"
+    ],
+    "center": [
+      -1.5,
+      14.5
+    ],
+    "factions": [
+      "Alliance of Sahel States (AES Forces)",
+      "JNIM",
+      "ISGS"
+    ],
+    "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
+    "event_count": 10,
+    "fatalities_est": 0,
+    "activity_level": "ELEVATED",
+    "by_type": {
+      "battle": 5,
+      "airstrike": 1,
+      "thermal": 0,
+      "humanitarian": 4
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 10
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 6
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 4
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Ethnic / sectarian violence — White House, District of Columbia, United States",
+        "source": "GDELT",
+        "url": "https://www.rawstory.com/marco-rubio-2678811022/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T03:30:00Z"
+      },
+      {
+        "title": "Nigeria closes border crossings with niger after an influx of arab nomads,",
+        "source": "GDELT",
+        "url": "http://www.sitkasentinel.com/stories/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads,194765",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T00:30:00Z"
+      },
+      {
+        "title": "Mra issues report on attacks on female journalists demands urgent action",
+        "source": "GDELT",
+        "url": "https://theeagleonline.com.ng/mra-issues-report-on-attacks-on-female-journalists-demands-urgent-action/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T20:30:00Z"
+      },
+      {
+        "title": "Acipa documents 6 54m displaced persons in north says over 80 live outside camps",
+        "source": "GDELT",
+        "url": "https://www.thisdaylive.com/2026/12/21/acipa-documents-6-54m-displaced-persons-in-north-says-over-80-live-outside-camps/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T16:30:00Z"
+      },
+      {
+        "title": "Sss frees two suspects including one arrested five years ago over alleged ipob esn links",
+        "source": "GDELT",
+        "url": "https://www.premiumtimesng.com/news/headlines/933868-sss-frees-two-suspects-including-one-arrested-five-years-ago-over-alleged-ipob-esn-links.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T12:30:00Z"
+      },
+      {
+        "title": "Territorial occupation / incursion — Mali",
+        "source": "GDELT",
+        "url": "https://www.opennet.ru/kernel/7.4.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T12:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "eastern-drc",
+    "name": "Eastern DRC & Great Lakes",
+    "region": "Central Africa",
+    "countries": [
+      "Democratic Republic of the Congo",
+      "DR Congo",
+      "Congo",
+      "Rwanda"
+    ],
+    "center": [
+      29.2,
+      -1.6
+    ],
+    "factions": [
+      "FARDC",
+      "M23",
+      "ADF",
+      "SAMIDRC Regional Force"
+    ],
+    "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
+    "event_count": 6,
+    "fatalities_est": 0,
+    "activity_level": "ELEVATED",
+    "by_type": {
+      "battle": 6,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 6
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 6
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Report bungoma journalist nelson musungu dies after prolonged battle with kidney failure",
+        "source": "GDELT",
+        "url": "https://kenya-today.com/report-bungoma-journalist-nelson-musungu-dies-after-prolonged-battle-with-kidney-failure-45944/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:00:00Z"
+      },
+      {
+        "title": "Kabila led rebels reportedly seize key dr congo town near uvira",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T04:00:00Z"
+      },
+      {
+        "title": "Congo approves stock market regulator ahead of planned 2027 launch",
+        "source": "GDELT",
+        "url": "https://www.mining.com/web/congo-approves-stock-market-regulator-ahead-of-planned-2027-launch/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T00:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "myanmar-conflict",
+    "name": "Myanmar Civil Conflict",
+    "region": "Southeast Asia",
+    "countries": [
+      "Myanmar",
+      "Burma"
+    ],
+    "center": [
+      96.1,
+      20.5
+    ],
+    "factions": [
+      "Tatmadaw (SAC Junta)",
+      "Three Brotherhood Alliance",
+      "People’s Defense Force (PDF)",
+      "Arakan Army"
+    ],
+    "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
+    "event_count": 1,
+    "fatalities_est": 0,
+    "activity_level": "MONITORED",
+    "by_type": {
+      "battle": 1,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 1
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 1
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 0
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Monique samuels brutally shades gizelle bryant amid rhop feud with karen huger",
+        "source": "GDELT",
+        "url": "https://pagesix.com/2026/12/21/entertainment/monique-samuels-brutally-shades-gizelle-bryant-amid-rhop-feud-with-karen-huger/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-21T16:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "sudan-civil-war",
+    "name": "Sudan Civil War",
+    "region": "Northeast Africa",
+    "countries": [
+      "Sudan",
+      "South Sudan"
+    ],
+    "center": [
+      30.2,
+      15.5
+    ],
+    "factions": [
+      "Sudanese Armed Forces (SAF)",
+      "Rapid Support Forces (RSF)"
+    ],
+    "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
+    "event_count": 0,
+    "fatalities_est": 0,
+    "activity_level": "MONITORED",
+    "by_type": {
+      "battle": 0,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 0
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 0
+      }
+    ],
+    "top_sources": []
+  },
+  {
+    "id": "horn-of-africa",
+    "name": "Horn of Africa / Somalia",
+    "region": "East Africa",
+    "countries": [
+      "Somalia",
+      "Ethiopia"
+    ],
+    "center": [
+      45.3,
+      4.5
+    ],
+    "factions": [
+      "Somali National Army (SNA)",
+      "Al-Shabaab",
+      "AUSSOM / Regional Forces",
+      "Ethiopian National Defense Force"
+    ],
+    "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
+    "event_count": 0,
+    "fatalities_est": 0,
+    "activity_level": "MONITORED",
+    "by_type": {
+      "battle": 0,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 0
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 0
+      }
+    ],
+    "top_sources": []
+  }
+]
