@@ -1,0 +1,42 @@
+name: AEGIS OSINT Data Refresh (30-Min)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-osint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Multi-Source OSINT Ingestion Pipeline
+        env:
+          NASA_FIRMS_MAP_KEY: ${{ secrets.NASA_FIRMS_MAP_KEY }}
+          ACLED_EMAIL: ${{ secrets.ACLED_EMAIL }}
+          ACLED_PASSWORD: ${{ secrets.ACLED_PASSWORD }}
+          RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
+          UCDP_ACCESS_TOKEN: ${{ secrets.UCDP_ACCESS_TOKEN }}
+        run: node scripts/fetch_osint.mjs
+
+      - name: Commit & Push Updated OSINT JSON Feeds
+        run: |
+          git config user.name "aegis-osint-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/events.json public/data/theaters.json public/data/pipeline_meta.json
+          if git diff --staged --quiet; then
+            echo "No new OSINT updates to commit."
+          else
+            git commit -m "chore(osint): refresh global conflict feeds [skip ci-build]"
+            git push
+          fi
