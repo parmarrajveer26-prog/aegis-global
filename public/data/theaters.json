@@ -22,19 +22,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 28,
+    "event_count": 59,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 14,
-      "airstrike": 9,
-      "thermal": 0,
-      "humanitarian": 5
+      "battle": 34,
+      "airstrike": 13,
+      "thermal": 3,
+      "humanitarian": 9
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 7,
-      "UNVERIFIED": 21
+      "CORROBORATED": 14,
+      "UNVERIFIED": 45
     },
     "intensity_30d": [
       {
@@ -180,56 +180,56 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 9
+        "events": 14
       },
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 19
+        "events": 45
       }
     ],
     "top_sources": [
       {
-        "title": "Eisenkot trump meeting explainer",
+        "title": "Congress just missed an opportunity to fix the cou",
         "source": "GDELT",
-        "url": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+        "url": "https://lasvegassun.com/news/2026/dec/22/congress-just-missed-an-opportunity-to-fix-the-cou/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:30:00Z"
+      },
+      {
+        "title": "Michael ruiz nancy guthrie among 3 haunting mysteries stumped investigators 2026",
+        "source": "GDELT",
+        "url": "https://www.whmi.com/news/fox/michael-ruiz-nancy-guthrie-among-3-haunting-mysteries-stumped-investigators-2026",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:15:00Z"
+      },
+      {
+        "title": "Physical assault / armed attack — Israel",
+        "source": "GDELT",
+        "url": "https://dublinpeople.com/news/dublin/articles/2026/12/22/ulm5-letter/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-22T04:30:00Z"
+        "timestamp": "2026-12-22T12:15:00Z"
       },
       {
-        "title": "Lieberman accuses netanyahu of issuing illegal iran strike order that would have cost thousands of israeli lives",
+        "title": "Conventional military clash — Iran",
         "source": "GDELT",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2640017/lieberman-accuses-netanyahu-of-issuing-illegal-iran-strike-order-that-would-have-cost-thousands-of-israeli-lives.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
-      },
-      {
-        "title": "Us drone strike iraq kills militia commander iranians",
-        "source": "GDELT",
-        "url": "https://www.hngn.com/articles/274198/20261221/us-drone-strike-iraq-kills-militia-commander-iranians.htm",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
-      },
-      {
-        "title": "War and civil liberties",
-        "source": "GDELT",
-        "url": "https://www.pressenza.com/2026/12/war-and-civil-liberties/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
-      },
-      {
-        "title": "Israeli drone kills three palestinians in gaza city",
-        "source": "GDELT",
-        "url": "https://wrp.org.uk/news/israeli-drone-kills-three-palestinians-in-gaza-city/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:15:00Z"
-      },
-      {
-        "title": "Israel torn apart as netanyahu calls for violent overthrow of eisenkot government",
-        "source": "GDELT",
-        "url": "https://wrp.org.uk/editorials/israel-torn-apart-as-netanyahu-calls-for-violent-overthrow-of-eisenkot-government/",
+        "url": "https://www.gdnonline.com:443/Details/1416596",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-22T04:15:00Z"
+        "timestamp": "2026-12-22T12:15:00Z"
+      },
+      {
+        "title": "Trump due to meet with new israeli leader eisenkot in florida and other mideast news",
+        "source": "GDELT",
+        "url": "https://www.durangoherald.com/articles/associated-press/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T12:15:00Z"
+      },
+      {
+        "title": "Trump israels eisenkot to meet for first time with iran and gaza on agenda",
+        "source": "GDELT",
+        "url": "https://tribune.com.pk/story/2646844/trump-israels-eisenkot-to-meet-for-first-time-with-iran-and-gaza-on-agenda",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T12:15:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 24,
+    "event_count": 47,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 9,
-      "airstrike": 7,
-      "thermal": 4,
+      "battle": 18,
+      "airstrike": 16,
+      "thermal": 9,
       "humanitarian": 4
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 1,
-      "UNVERIFIED": 23
+      "CORROBORATED": 6,
+      "UNVERIFIED": 41
     },
     "intensity_30d": [
       {
@@ -409,286 +409,56 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 13
+        "events": 15
       },
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 11
+        "events": 32
       }
     ],
     "top_sources": [
       {
-        "title": "Missing 81 year old moscow woman found dead near her home",
+        "title": "Ukraine blasts russian target first",
         "source": "GDELT",
-        "url": "https://pullmanradio.com/missing-81-year-old-moscow-woman-found-dead-near-her-home/",
+        "url": "https://www.express.co.uk/news/world/2276176/ukraine-blasts-russian-target-first",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
+        "timestamp": "2026-12-22T12:30:00Z"
       },
       {
-        "title": "War and civil liberties",
+        "title": "Zelenskyy claims first successful strike on russian target using ukrainian made ballistic missile",
         "source": "GDELT",
-        "url": "https://www.pressenza.com/2026/12/war-and-civil-liberties/",
+        "url": "https://economictimes.indiatimes.com/news/defence/zelenskyy-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/articleshow/136950158.cms",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
+        "timestamp": "2026-12-22T12:30:00Z"
       },
       {
-        "title": ".nhs urges christmas kindness lonely older people",
+        "title": "Sweden russia europe security talks trump envoy",
         "source": "GDELT",
-        "url": "https://www.midweekherald.co.uk/news/26833774.nhs-urges-christmas-kindness-lonely-older-people/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:15:00Z"
+        "url": "https://www.ibtimes.co.uk/sweden-russia-europe-security-talks-trump-envoy-1840262",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T12:30:00Z"
       },
       {
-        "title": "Zelenskiy warns russia is preparing massive strikes",
+        "title": ".zelensky claims first successful strike using ukrainian made ballistic missile",
         "source": "GDELT",
-        "url": "https://www.standard.net.au/story/9412989/zelenskiy-warns-russia-is-preparing-massive-strikes/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:15:00Z"
+        "url": "https://www.london-now.co.uk/news/national/26839148.zelensky-claims-first-successful-strike-using-ukrainian-made-ballistic-missile/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T12:15:00Z"
       },
       {
-        "title": "Poland detains four suspected of russia linked arson plots",
+        "title": "War zone courland latvia",
         "source": "GDELT",
-        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:00:00Z"
+        "url": "https://www.military-history.org/feature/war-zone-courland-latvia.htm",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-22T12:15:00Z"
       },
       {
-        "title": "Moab rotary ukraine convoy getz fryer",
+        "title": "Abduction / hostage taking — New Delhi, Delhi, India",
         "source": "GDELT",
-        "url": "https://moabsunnews.com/2026/12/21/moab-rotary-ukraine-convoy-getz-fryer/",
+        "url": "https://www.prokerala.com/news/articles/a1852203.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:00:00Z"
-      }
-    ]
-  },
-  {
-    "id": "red-sea-yemen",
-    "name": "Red Sea & Yemen Maritime",
-    "region": "Arabian Peninsula / Maritime",
-    "countries": [
-      "Yemen",
-      "Red Sea",
-      "Gulf of Aden"
-    ],
-    "center": [
-      43.5,
-      14.8
-    ],
-    "factions": [
-      "Ansar Allah (Houthis)",
-      "Yemeni Government Forces",
-      "Coalition Naval Task Forces"
-    ],
-    "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 17,
-    "fatalities_est": 0,
-    "activity_level": "ELEVATED",
-    "by_type": {
-      "battle": 10,
-      "airstrike": 7,
-      "thermal": 0,
-      "humanitarian": 0
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 17
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-23",
-        "label": "11-23",
-        "events": 0
-      },
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
-      {
-        "date": "2026-11-25",
-        "label": "11-25",
-        "events": 0
-      },
-      {
-        "date": "2026-11-26",
-        "label": "11-26",
-        "events": 0
-      },
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
-      {
-        "date": "2026-11-28",
-        "label": "11-28",
-        "events": 0
-      },
-      {
-        "date": "2026-11-29",
-        "label": "11-29",
-        "events": 0
-      },
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 8
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 9
-      }
-    ],
-    "top_sources": [
-      {
-        "title": "Houthi strike saudi jazan port kills filipino worker",
-        "source": "GDELT",
-        "url": "https://www.hngn.com/articles/274197/20261221/houthi-strike-saudi-jazan-port-kills-filipino-worker.htm",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:30:00Z"
-      },
-      {
-        "title": "Conventional military clash — Al-Qari, ?ajjah, Yemen",
-        "source": "GDELT",
-        "url": "https://www.khabaragency.net/news257536.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:15:00Z"
-      },
-      {
-        "title": "Filipino worker killed attack saudi arabias jazan port",
-        "source": "GDELT",
-        "url": "https://www.philstar.com/headlines/2026/12/22/2578476/filipino-worker-killed-attack-saudi-arabias-jazan-port",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:15:00Z"
-      },
-      {
-        "title": "Yemeni forces claim they repelled houthi attacks on taiz",
-        "source": "GDELT",
-        "url": "https://www.arabnews.com/middle-east/yemeni-forces-claim-they-repelled-houthi-attacks-on-taiz-3017301",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T16:30:00Z"
-      },
-      {
-        "title": "Likely houthi attack kills 1 at saudi port 2 vessels struck in hormuz",
-        "source": "GDELT",
-        "url": "https://www.dailysabah.com/world/mid-east/likely-houthi-attack-kills-1-at-saudi-port-2-vessels-struck-in-hormuz",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T12:30:00Z"
-      },
-      {
-        "title": "West asia conflict 2 vessels carrying 40 indian seafarers attacked minister sonowal confirms safety no casualities",
-        "source": "GDELT",
-        "url": "https://organiser.org/2026/12/21/433807/world/west-asia-conflict-2-vessels-carrying-40-indian-seafarers-attacked-minister-sonowal-confirms-safety-no-casualities/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T12:30:00Z"
+        "timestamp": "2026-12-22T12:15:00Z"
       }
     ]
   },
@@ -712,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 10,
+    "event_count": 29,
     "fatalities_est": 0,
-    "activity_level": "ELEVATED",
+    "activity_level": "HIGH",
     "by_type": {
-      "battle": 5,
+      "battle": 18,
       "airstrike": 1,
       "thermal": 0,
-      "humanitarian": 4
+      "humanitarian": 10
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 10
+      "UNVERIFIED": 29
     },
     "intensity_30d": [
       {
@@ -875,51 +645,504 @@
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 4
+        "events": 23
       }
     ],
     "top_sources": [
       {
-        "title": "Ethnic / sectarian violence — White House, District of Columbia, United States",
+        "title": "Indonesias military justice law reform who commands justice by amriandie",
         "source": "GDELT",
-        "url": "https://www.rawstory.com/marco-rubio-2678811022/",
+        "url": "https://www.opinionnigeria.com/indonesias-military-justice-law-reform-who-commands-justice-by-amriandie/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T03:30:00Z"
+        "timestamp": "2026-12-22T12:30:00Z"
       },
       {
-        "title": "Nigeria closes border crossings with niger after an influx of arab nomads,",
+        "title": "Nigerian army repels boko haram attack in adamawa over 20 insurgents reportedly killed",
         "source": "GDELT",
-        "url": "http://www.sitkasentinel.com/stories/nigeria-closes-border-crossings-with-niger-after-an-influx-of-arab-nomads,194765",
+        "url": "http://silverbirdtv.com/nigerian-army-repels-boko-haram-attack-in-adamawa-over-20-insurgents-reportedly-killed/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T00:30:00Z"
+        "timestamp": "2026-12-22T12:15:00Z"
       },
       {
-        "title": "Mra issues report on attacks on female journalists demands urgent action",
+        "title": "Police rescue abducted boy in kano",
         "source": "GDELT",
-        "url": "https://theeagleonline.com.ng/mra-issues-report-on-attacks-on-female-journalists-demands-urgent-action/",
+        "url": "https://dailytrust.com/police-rescue-abducted-boy-in-kano/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T20:30:00Z"
+        "timestamp": "2026-12-22T10:30:00Z"
       },
       {
-        "title": "Acipa documents 6 54m displaced persons in north says over 80 live outside camps",
+        "title": "Ndume to fg make rescue of abducted",
         "source": "GDELT",
-        "url": "https://www.thisdaylive.com/2026/12/21/acipa-documents-6-54m-displaced-persons-in-north-says-over-80-live-outside-camps/",
+        "url": "https://www.nigerianeye.com/2026/12/ndume-to-fg-make-rescue-of-abducted.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T10:30:00Z"
+      },
+      {
+        "title": "Tinubu orders closure of selected",
+        "source": "GDELT",
+        "url": "https://www.nigerianeye.com/2026/12/tinubu-orders-closure-of-selected.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T10:30:00Z"
+      },
+      {
+        "title": "Nigerian newspapers 10 things you need to know tuesday morning",
+        "source": "GDELT",
+        "url": "https://dailypost.ng/2026/12/22/nigerian-newspapers-10-things-you-need-to-know-tuesday-morning-1797917056669/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T06:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "red-sea-yemen",
+    "name": "Red Sea & Yemen Maritime",
+    "region": "Arabian Peninsula / Maritime",
+    "countries": [
+      "Yemen",
+      "Red Sea",
+      "Gulf of Aden"
+    ],
+    "center": [
+      43.5,
+      14.8
+    ],
+    "factions": [
+      "Ansar Allah (Houthis)",
+      "Yemeni Government Forces",
+      "Coalition Naval Task Forces"
+    ],
+    "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
+    "event_count": 26,
+    "fatalities_est": 0,
+    "activity_level": "HIGH",
+    "by_type": {
+      "battle": 14,
+      "airstrike": 12,
+      "thermal": 0,
+      "humanitarian": 0
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 26
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 9
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 17
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Yemen s houthis say 13 killed in saudi strike on sanaa outskirts",
+        "source": "GDELT",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/yemen-s-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:30:00Z"
+      },
+      {
+        "title": "Us approves possible 12 billion military equipment sale to saudi arabia amid houthi attacks article",
+        "source": "GDELT",
+        "url": "https://www.moneycontrol.com/world/us-approves-possible-12-billion-military-equipment-sale-to-saudi-arabia-amid-houthi-attacks-article-14109505.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:30:00Z"
+      },
+      {
+        "title": "Physical assault / armed attack — Stammheim, Baden-Wüberg, Germany",
+        "source": "GDELT",
+        "url": "https://dublinpeople.com/news/dublin/articles/2026/12/22/ulm5-letter/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:15:00Z"
+      },
+      {
+        "title": "Saudi port attacked as houthis step up strikes on",
+        "source": "GDELT",
+        "url": "https://www.newstribune.com/news/2026/dec/22/saudi-port-attacked-as-houthis-step-up-strikes-on/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T11:45:00Z"
+      },
+      {
+        "title": "Over dozen killed 41 others injured in saudi strikes across yemeni capitalyemen",
+        "source": "GDELT",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/22/783801/over-dozen-killed-41-others-injured-in-saudi-strikes-across-yemeni-capitalyemen",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T11:45:00Z"
+      },
+      {
+        "title": "Houthis attack pier at jazan port",
+        "source": "GDELT",
+        "url": "https://tribune.com.pk/story/2646778/houthis-attack-pier-at-jazan-port",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T08:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "myanmar-conflict",
+    "name": "Myanmar Civil Conflict",
+    "region": "Southeast Asia",
+    "countries": [
+      "Myanmar",
+      "Burma"
+    ],
+    "center": [
+      96.1,
+      20.5
+    ],
+    "factions": [
+      "Tatmadaw (SAC Junta)",
+      "Three Brotherhood Alliance",
+      "People’s Defense Force (PDF)",
+      "Arakan Army"
+    ],
+    "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
+    "event_count": 10,
+    "fatalities_est": 0,
+    "activity_level": "ELEVATED",
+    "by_type": {
+      "battle": 3,
+      "airstrike": 2,
+      "thermal": 0,
+      "humanitarian": 5
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 10
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 1
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 9
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Chinakuri mine blast coal minister g kishan reddy writes to all cms seeks review of mine safety arrangements",
+        "source": "GDELT",
+        "url": "https://www.moneycontrol.com/news/business/chinakuri-mine-blast-coal-minister-g-kishan-reddy-writes-to-all-cms-seeks-review-of-mine-safety-arrangements-14109483.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:30:00Z"
+      },
+      {
+        "title": "Intense fighting and airstrikes displace thousands near katha tigyaing border",
+        "source": "GDELT",
+        "url": "https://www.bnionline.net/en/news/intense-fighting-and-airstrikes-displace-thousands-near-katha-tigyaing-border",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T11:45:00Z"
+      },
+      {
+        "title": "Mayfair private members club ordered shut spiking robberies",
+        "source": "GDELT",
+        "url": "https://www.dailymail.com/news/article-16387819/Mayfair-private-members-club-ordered-shut-spiking-robberies.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T11:30:00Z"
+      },
+      {
+        "title": "Thailand sentences two men death raping murdering foreign tourist 22 killing teen brother party resort",
+        "source": "GDELT",
+        "url": "https://www.dailymail.com/news/article-16387705/Thailand-sentences-two-men-death-raping-murdering-foreign-tourist-22-killing-teen-brother-party-resort.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T08:30:00Z"
+      },
+      {
+        "title": "Monique samuels brutally shades gizelle bryant amid rhop feud with karen huger",
+        "source": "GDELT",
+        "url": "https://pagesix.com/2026/12/21/entertainment/monique-samuels-brutally-shades-gizelle-bryant-amid-rhop-feud-with-karen-huger/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-21T16:30:00Z"
-      },
-      {
-        "title": "Sss frees two suspects including one arrested five years ago over alleged ipob esn links",
-        "source": "GDELT",
-        "url": "https://www.premiumtimesng.com/news/headlines/933868-sss-frees-two-suspects-including-one-arrested-five-years-ago-over-alleged-ipob-esn-links.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T12:30:00Z"
-      },
-      {
-        "title": "Territorial occupation / incursion — Mali",
-        "source": "GDELT",
-        "url": "https://www.opennet.ru/kernel/7.4.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T12:30:00Z"
       }
     ]
   },
@@ -1135,24 +1358,231 @@
     ]
   },
   {
-    "id": "myanmar-conflict",
-    "name": "Myanmar Civil Conflict",
-    "region": "Southeast Asia",
+    "id": "sudan-civil-war",
+    "name": "Sudan Civil War",
+    "region": "Northeast Africa",
     "countries": [
-      "Myanmar",
-      "Burma"
+      "Sudan",
+      "South Sudan"
     ],
     "center": [
-      96.1,
-      20.5
+      30.2,
+      15.5
     ],
     "factions": [
-      "Tatmadaw (SAC Junta)",
-      "Three Brotherhood Alliance",
-      "People’s Defense Force (PDF)",
-      "Arakan Army"
+      "Sudanese Armed Forces (SAF)",
+      "Rapid Support Forces (RSF)"
     ],
-    "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
+    "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
+    "event_count": 3,
+    "fatalities_est": 0,
+    "activity_level": "MONITORED",
+    "by_type": {
+      "battle": 2,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 1
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 3
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-23",
+        "label": "11-23",
+        "events": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11-24",
+        "events": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 3
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Gold mine collapse kills dozens in sudan",
+        "source": "GDELT",
+        "url": "http://www.bignewsnetwork.com/news/279518502/gold-mine-collapse-kills-dozens-in-sudan",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:15:00Z"
+      },
+      {
+        "title": "Leer schoolgirl defeats teenage pregnancy",
+        "source": "GDELT",
+        "url": "https://www.radiotamazuj.org/en/news/article/leer-schoolgirl-defeats-teenage-pregnancy",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T12:00:00Z"
+      },
+      {
+        "title": "Famine to hit several areas of south sudan imminently experts warn",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-22T08:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "horn-of-africa",
+    "name": "Horn of Africa / Somalia",
+    "region": "East Africa",
+    "countries": [
+      "Somalia",
+      "Ethiopia"
+    ],
+    "center": [
+      45.3,
+      4.5
+    ],
+    "factions": [
+      "Somali National Army (SNA)",
+      "Al-Shabaab",
+      "AUSSOM / Regional Forces",
+      "Ethiopian National Defense Force"
+    ],
+    "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
     "event_count": 1,
     "fatalities_est": 0,
     "activity_level": "MONITORED",
@@ -1311,394 +1741,22 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 0
+        "events": 1
       }
     ],
     "top_sources": [
       {
-        "title": "Monique samuels brutally shades gizelle bryant amid rhop feud with karen huger",
+        "title": "Diageo kenya assets sale completion delayed to 2027",
         "source": "GDELT",
-        "url": "https://pagesix.com/2026/12/21/entertainment/monique-samuels-brutally-shades-gizelle-bryant-amid-rhop-feud-with-karen-huger/",
+        "url": "https://www.esmmagazine.com/drinks/diageo-kenya-assets-sale-completion-delayed-to-2027-329031",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-21T16:30:00Z"
+        "timestamp": "2026-12-22T12:00:00Z"
       }
     ]
-  },
-  {
-    "id": "sudan-civil-war",
-    "name": "Sudan Civil War",
-    "region": "Northeast Africa",
-    "countries": [
-      "Sudan",
-      "South Sudan"
-    ],
-    "center": [
-      30.2,
-      15.5
-    ],
-    "factions": [
-      "Sudanese Armed Forces (SAF)",
-      "Rapid Support Forces (RSF)"
-    ],
-    "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 0,
-    "fatalities_est": 0,
-    "activity_level": "MONITORED",
-    "by_type": {
-      "battle": 0,
-      "airstrike": 0,
-      "thermal": 0,
-      "humanitarian": 0
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 0
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-23",
-        "label": "11-23",
-        "events": 0
-      },
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
-      {
-        "date": "2026-11-25",
-        "label": "11-25",
-        "events": 0
-      },
-      {
-        "date": "2026-11-26",
-        "label": "11-26",
-        "events": 0
-      },
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
-      {
-        "date": "2026-11-28",
-        "label": "11-28",
-        "events": 0
-      },
-      {
-        "date": "2026-11-29",
-        "label": "11-29",
-        "events": 0
-      },
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 0
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 0
-      }
-    ],
-    "top_sources": []
-  },
-  {
-    "id": "horn-of-africa",
-    "name": "Horn of Africa / Somalia",
-    "region": "East Africa",
-    "countries": [
-      "Somalia",
-      "Ethiopia"
-    ],
-    "center": [
-      45.3,
-      4.5
-    ],
-    "factions": [
-      "Somali National Army (SNA)",
-      "Al-Shabaab",
-      "AUSSOM / Regional Forces",
-      "Ethiopian National Defense Force"
-    ],
-    "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
-    "event_count": 0,
-    "fatalities_est": 0,
-    "activity_level": "MONITORED",
-    "by_type": {
-      "battle": 0,
-      "airstrike": 0,
-      "thermal": 0,
-      "humanitarian": 0
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 0
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-23",
-        "label": "11-23",
-        "events": 0
-      },
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
-      {
-        "date": "2026-11-25",
-        "label": "11-25",
-        "events": 0
-      },
-      {
-        "date": "2026-11-26",
-        "label": "11-26",
-        "events": 0
-      },
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
-      {
-        "date": "2026-11-28",
-        "label": "11-28",
-        "events": 0
-      },
-      {
-        "date": "2026-11-29",
-        "label": "11-29",
-        "events": 0
-      },
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 0
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 0
-      }
-    ],
-    "top_sources": []
   }
 ]
