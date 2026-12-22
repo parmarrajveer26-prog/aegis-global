@@ -1,5 +1,6 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
+import { EVENT_TYPE_META } from '../utils/formatters';
 
 const DARK_RASTER_STYLE = {
   version: 8,
@@ -63,23 +64,34 @@ export default function TacticalMap({
   const eventsRef = useRef(events);
   eventsRef.current = events;
 
-  // Initialize MapLibre GL JS v5
+  const [webglUnavailable, setWebglUnavailable] = useState(false);
+
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
 
-    const map = new maplibregl.Map({
-      container: containerRef.current,
-      style: DARK_RASTER_STYLE,
-      center: [32, 24],
-      zoom: 2.1,
-      minZoom: 1.2,
-      maxZoom: 16,
-      attributionControl: true
-    });
+    let map;
+    try {
+      map = new maplibregl.Map({
+        container: containerRef.current,
+        style: DARK_RASTER_STYLE,
+        center: [32, 24],
+        zoom: 2.1,
+        minZoom: 1.2,
+        maxZoom: 16,
+        attributionControl: true
+      });
+    } catch {
+      setWebglUnavailable(true);
+      return;
+    }
 
     map.addControl(new maplibregl.NavigationControl({ showCompass: true }), 'bottom-right');
 
     let pulseFrameId = null;
+
+    map.on('error', () => {
+      // Keep UI resilient if a tile temporarily fails
+    });
 
     map.on('load', () => {
       readyRef.current = true;
@@ -97,7 +109,6 @@ export default function TacticalMap({
         clusterRadius: 42
       });
 
-      // Cluster outer ring
       map.addLayer({
         id: 'cluster-halo',
         type: 'circle',
@@ -117,7 +128,6 @@ export default function TacticalMap({
         }
       });
 
-      // Cluster core
       map.addLayer({
         id: 'clusters',
         type: 'circle',
@@ -139,7 +149,6 @@ export default function TacticalMap({
         }
       });
 
-      // Cluster count text
       map.addLayer({
         id: 'cluster-count',
         type: 'symbol',
@@ -154,7 +163,6 @@ export default function TacticalMap({
         }
       });
 
-      // Animated severity pulse ring for unclustered points
       map.addLayer({
         id: 'event-pulse',
         type: 'circle',
@@ -179,7 +187,6 @@ export default function TacticalMap({
         }
       });
 
-      // Core tactical marker
       map.addLayer({
         id: 'event-points',
         type: 'circle',
@@ -212,7 +219,6 @@ export default function TacticalMap({
         }
       });
 
-      // Subtle 60 FPS GPU-friendly pulse animation
       const start = performance.now();
       const animatePulse = (ts) => {
         if (!mapRef.current) return;
@@ -227,7 +233,6 @@ export default function TacticalMap({
       };
       pulseFrameId = requestAnimationFrame(animatePulse);
 
-      // Cluster click -> smooth zoom
       map.on('click', 'clusters', async (e) => {
         const features = map.queryRenderedFeatures(e.point, { layers: ['clusters'] });
         const clusterId = features[0]?.properties?.cluster_id;
@@ -241,7 +246,6 @@ export default function TacticalMap({
         }
       });
 
-      // Event pin click -> open intelligence detail
       map.on('click', 'event-points', (e) => {
         const id = e.features?.[0]?.properties?.id;
         if (!id) return;
@@ -264,12 +268,15 @@ export default function TacticalMap({
     return () => {
       if (pulseFrameId) cancelAnimationFrame(pulseFrameId);
       readyRef.current = false;
-      map.remove();
+      try {
+        map.remove();
+      } catch {
+        // ignore cleanup errors
+      }
       mapRef.current = null;
     };
   }, []);
 
-  // Update GeoJSON data reactively
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
@@ -277,31 +284,32 @@ export default function TacticalMap({
     if (src) src.setData(eventsToGeoJSON(events));
   }, [events]);
 
-  // Smooth 3D Globe <-> 2D Mercator projection switch
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current) return;
     try {
       map.setProjection({ type: mapMode });
     } catch {
-      // ignore if not supported
+      // ignore if unsupported
     }
   }, [mapMode]);
 
-  // Fly camera when theater or event selected
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !flyTarget) return;
-    map.flyTo({
-      center: flyTarget.center,
-      zoom: flyTarget.zoom || 5.5,
-      speed: 1.3,
-      curve: 1.35,
-      essential: true
-    });
+    try {
+      map.flyTo({
+        center: flyTarget.center,
+        zoom: flyTarget.zoom || 5.5,
+        speed: 1.3,
+        curve: 1.35,
+        essential: true
+      });
+    } catch {
+      // ignore
+    }
   }, [flyTarget]);
 
-  // Highlight selected event ring
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current || !map.getLayer('event-points')) return;
@@ -318,6 +326,51 @@ export default function TacticalMap({
       1.5
     ]);
   }, [selectedEventId]);
+
+  if (webglUnavailable) {
+    return (
+      <div className="relative w-full h-full bg-[#05070b] flex items-center justify-center overflow-hidden">
+        <svg viewBox="0 0 1000 500" className="w-full h-full max-w-6xl opacity-95">
+          <defs>
+            <pattern id="tacticalGrid" width="50" height="50" patternUnits="userSpaceOnUse">
+              <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(6,182,212,0.12)" strokeWidth="0.7" />
+            </pattern>
+          </defs>
+          <rect width="1000" height="500" fill="url(#tacticalGrid)" />
+          <line x1="0" y1="250" x2="1000" y2="250" stroke="rgba(6,182,212,0.22)" strokeDasharray="4 4" />
+          <line x1="500" y1="0" x2="500" y2="500" stroke="rgba(6,182,212,0.22)" strokeDasharray="4 4" />
+          {events.map((ev) => {
+            const x = ((ev.lng + 180) / 360) * 1000;
+            const y = ((90 - ev.lat) / 180) * 500;
+            const color = EVENT_TYPE_META[ev.event_type]?.color || '#ef4444';
+            return (
+              <g
+                key={ev.id}
+                onClick={() => onSelectEvent(ev)}
+                style={{ cursor: 'pointer' }}
+              >
+                <circle cx={x} cy={y} r={9} fill={color} opacity={0.22} />
+                <circle
+                  cx={x}
+                  cy={y}
+                  r={selectedEventId === ev.id ? 6 : 4}
+                  fill={color}
+                  stroke={selectedEventId === ev.id ? '#ffffff' : '#05070b'}
+                  strokeWidth={1.5}
+                >
+                  <title>{`${ev.country}: ${ev.title}`}</title>
+                </circle>
+              </g>
+            );
+          })}
+        </svg>
+        <div className="absolute top-3 right-3 px-2.5 py-1 rounded bg-slate-900/90 border border-slate-700 text-[10px] font-mono text-slate-400">
+          2D TACTICAL FALLBACK (ENABLE WEBGL FOR 3D GLOBE)
+        </div>
+        <div className="scanline-overlay absolute inset-0" />
+      </div>
+    );
+  }
 
   return (
     <div className="relative w-full h-full bg-[#05070b]">
