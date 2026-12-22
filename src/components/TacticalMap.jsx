@@ -1,11 +1,33 @@
 import React, { useEffect, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
+import { Layers } from 'lucide-react';
 import { EVENT_TYPE_META } from '../utils/formatters';
 
-const DARK_RASTER_STYLE = {
+const AEGIS_MAP_STYLE = {
   version: 8,
-  name: 'AEGIS Obsidian Dark',
+  name: 'AEGIS Satellite & Obsidian',
+  projection: { type: 'globe' },
+  sky: {
+    'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 0.85, 5, 0.55, 7, 0]
+  },
   sources: {
+    'esri-satellite': {
+      type: 'raster',
+      tiles: [
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
+      ],
+      tileSize: 256,
+      maxzoom: 18,
+      attribution: 'Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics'
+    },
+    'esri-labels': {
+      type: 'raster',
+      tiles: [
+        'https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}'
+      ],
+      tileSize: 256,
+      maxzoom: 18
+    },
     'carto-dark': {
       type: 'raster',
       tiles: [
@@ -21,11 +43,33 @@ const DARK_RASTER_STYLE = {
   },
   layers: [
     {
+      id: 'bg-space',
+      type: 'background',
+      paint: { 'background-color': '#03060c' }
+    },
+    {
+      id: 'esri-satellite-layer',
+      type: 'raster',
+      source: 'esri-satellite',
+      layout: { visibility: 'visible' },
+      paint: {
+        'raster-brightness-max': 0.92,
+        'raster-contrast': 0.12,
+        'raster-saturation': 0.08
+      }
+    },
+    {
+      id: 'esri-labels-layer',
+      type: 'raster',
+      source: 'esri-labels',
+      layout: { visibility: 'visible' },
+      paint: { 'raster-opacity': 0.85 }
+    },
+    {
       id: 'carto-dark-layer',
       type: 'raster',
       source: 'carto-dark',
-      minzoom: 0,
-      maxzoom: 19
+      layout: { visibility: 'none' }
     }
   ]
 };
@@ -65,6 +109,7 @@ export default function TacticalMap({
   eventsRef.current = events;
 
   const [webglUnavailable, setWebglUnavailable] = useState(false);
+  const [basemap, setBasemap] = useState('satellite');
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
@@ -73,10 +118,10 @@ export default function TacticalMap({
     try {
       map = new maplibregl.Map({
         container: containerRef.current,
-        style: DARK_RASTER_STYLE,
-        center: [32, 24],
-        zoom: 2.1,
-        minZoom: 1.2,
+        style: AEGIS_MAP_STYLE,
+        center: [32, 22],
+        zoom: 1.85,
+        minZoom: 1.1,
         maxZoom: 16,
         attributionControl: true
       });
@@ -95,6 +140,8 @@ export default function TacticalMap({
 
     map.on('load', () => {
       readyRef.current = true;
+      requestAnimationFrame(() => map.resize());
+
       try {
         map.setProjection({ type: mapMode });
       } catch {
@@ -118,11 +165,11 @@ export default function TacticalMap({
           'circle-color': [
             'step',
             ['get', 'point_count'],
-            'rgba(6, 182, 212, 0.22)',
+            'rgba(6, 182, 212, 0.28)',
             8,
-            'rgba(245, 158, 11, 0.25)',
+            'rgba(245, 158, 11, 0.30)',
             20,
-            'rgba(239, 68, 68, 0.28)'
+            'rgba(239, 68, 68, 0.34)'
           ],
           'circle-radius': ['step', ['get', 'point_count'], 22, 8, 28, 20, 34]
         }
@@ -144,8 +191,8 @@ export default function TacticalMap({
             '#dc2626'
           ],
           'circle-radius': ['step', ['get', 'point_count'], 14, 8, 18, 20, 22],
-          'circle-stroke-width': 1.5,
-          'circle-stroke-color': '#05070b'
+          'circle-stroke-width': 2,
+          'circle-stroke-color': '#ffffff'
         }
       });
 
@@ -183,7 +230,7 @@ export default function TacticalMap({
             '#06b6d4',
             '#ef4444'
           ],
-          'circle-opacity': 0.24
+          'circle-opacity': 0.28
         }
       });
 
@@ -196,10 +243,10 @@ export default function TacticalMap({
           'circle-radius': [
             'case',
             ['==', ['get', 'verification_tier'], 'VERIFIED'],
-            7.5,
+            8,
             ['==', ['get', 'verification_tier'], 'CORROBORATED'],
-            6.5,
-            5.5
+            7,
+            6
           ],
           'circle-color': [
             'match',
@@ -214,8 +261,8 @@ export default function TacticalMap({
             '#06b6d4',
             '#ef4444'
           ],
-          'circle-stroke-width': 1.5,
-          'circle-stroke-color': '#05070b'
+          'circle-stroke-width': 1.8,
+          'circle-stroke-color': '#ffffff'
         }
       });
 
@@ -223,8 +270,8 @@ export default function TacticalMap({
       const animatePulse = (ts) => {
         if (!mapRef.current) return;
         const t = ((ts - start) % 2400) / 2400;
-        const radius = 8 + t * 13;
-        const opacity = Math.max(0.02, 0.34 * (1 - t));
+        const radius = 9 + t * 14;
+        const opacity = Math.max(0.03, 0.38 * (1 - t));
         if (map.getLayer('event-pulse')) {
           map.setPaintProperty('event-pulse', 'circle-radius', radius);
           map.setPaintProperty('event-pulse', 'circle-opacity', opacity);
@@ -296,6 +343,21 @@ export default function TacticalMap({
 
   useEffect(() => {
     const map = mapRef.current;
+    if (!map || !readyRef.current) return;
+    const isSat = basemap === 'satellite';
+    if (map.getLayer('esri-satellite-layer')) {
+      map.setLayoutProperty('esri-satellite-layer', 'visibility', isSat ? 'visible' : 'none');
+    }
+    if (map.getLayer('esri-labels-layer')) {
+      map.setLayoutProperty('esri-labels-layer', 'visibility', isSat ? 'visible' : 'none');
+    }
+    if (map.getLayer('carto-dark-layer')) {
+      map.setLayoutProperty('carto-dark-layer', 'visibility', isSat ? 'none' : 'visible');
+    }
+  }, [basemap]);
+
+  useEffect(() => {
+    const map = mapRef.current;
     if (!map || !flyTarget) return;
     try {
       map.flyTo({
@@ -316,29 +378,47 @@ export default function TacticalMap({
     map.setPaintProperty('event-points', 'circle-stroke-color', [
       'case',
       ['==', ['get', 'id'], selectedEventId || ''],
-      '#ffffff',
-      '#05070b'
+      '#22d3ee',
+      '#ffffff'
     ]);
     map.setPaintProperty('event-points', 'circle-stroke-width', [
       'case',
       ['==', ['get', 'id'], selectedEventId || ''],
-      2.8,
-      1.5
+      3,
+      1.8
     ]);
   }, [selectedEventId]);
 
   if (webglUnavailable) {
     return (
-      <div className="relative w-full h-full bg-[#05070b] flex items-center justify-center overflow-hidden">
-        <svg viewBox="0 0 1000 500" className="w-full h-full max-w-6xl opacity-95">
+      <div className="relative w-full h-full bg-[#030916] flex items-center justify-center overflow-hidden">
+        <svg viewBox="0 0 1000 500" className="w-full h-full max-w-6xl">
           <defs>
+            <radialGradient id="oceanGrad" cx="50%" cy="50%" r="60%">
+              <stop offset="0%" stopColor="#0c2440" />
+              <stop offset="100%" stopColor="#040c1a" />
+            </radialGradient>
             <pattern id="tacticalGrid" width="50" height="50" patternUnits="userSpaceOnUse">
-              <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(6,182,212,0.12)" strokeWidth="0.7" />
+              <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(56,189,248,0.12)" strokeWidth="0.7" />
             </pattern>
           </defs>
+          <rect width="1000" height="500" fill="url(#oceanGrad)" />
           <rect width="1000" height="500" fill="url(#tacticalGrid)" />
-          <line x1="0" y1="250" x2="1000" y2="250" stroke="rgba(6,182,212,0.22)" strokeDasharray="4 4" />
-          <line x1="500" y1="0" x2="500" y2="500" stroke="rgba(6,182,212,0.22)" strokeDasharray="4 4" />
+          {/* Stylized Continent Outlines */}
+          <g fill="#163028" stroke="#2d5a4c" strokeWidth="1.2">
+            {/* North America */}
+            <path d="M 90 70 L 210 60 L 285 95 L 250 155 L 220 205 L 185 215 L 145 170 L 110 120 Z" />
+            {/* South America */}
+            <path d="M 245 235 L 315 265 L 325 320 L 290 420 L 265 435 L 245 340 L 230 275 Z" />
+            {/* Europe */}
+            <path d="M 465 80 L 560 70 L 590 115 L 545 145 L 485 145 L 460 120 Z" />
+            {/* Africa */}
+            <path d="M 465 165 L 555 165 L 605 225 L 580 345 L 535 385 L 495 325 L 470 250 L 445 210 Z" />
+            {/* Asia */}
+            <path d="M 575 75 L 795 75 L 860 130 L 820 210 L 755 245 L 685 235 L 635 200 L 585 160 Z" />
+            {/* Australia */}
+            <path d="M 785 305 L 880 315 L 890 385 L 810 395 L 775 355 Z" />
+          </g>
           {events.map((ev) => {
             const x = ((ev.lng + 180) / 360) * 1000;
             const y = ((90 - ev.lat) / 180) * 500;
@@ -349,14 +429,14 @@ export default function TacticalMap({
                 onClick={() => onSelectEvent(ev)}
                 style={{ cursor: 'pointer' }}
               >
-                <circle cx={x} cy={y} r={9} fill={color} opacity={0.22} />
+                <circle cx={x} cy={y} r={9} fill={color} opacity={0.25} />
                 <circle
                   cx={x}
                   cy={y}
-                  r={selectedEventId === ev.id ? 6 : 4}
+                  r={selectedEventId === ev.id ? 6 : 4.2}
                   fill={color}
-                  stroke={selectedEventId === ev.id ? '#ffffff' : '#05070b'}
-                  strokeWidth={1.5}
+                  stroke="#ffffff"
+                  strokeWidth={1.3}
                 >
                   <title>{`${ev.country}: ${ev.title}`}</title>
                 </circle>
@@ -364,8 +444,8 @@ export default function TacticalMap({
             );
           })}
         </svg>
-        <div className="absolute top-3 right-3 px-2.5 py-1 rounded bg-slate-900/90 border border-slate-700 text-[10px] font-mono text-slate-400">
-          2D TACTICAL FALLBACK (ENABLE WEBGL FOR 3D GLOBE)
+        <div className="absolute top-3 right-3 px-2.5 py-1 rounded bg-slate-900/90 border border-slate-700 text-[10px] font-mono text-slate-300">
+          2D FALLBACK (ENABLE WEBGL FOR 3D SATELLITE EARTH)
         </div>
         <div className="scanline-overlay absolute inset-0" />
       </div>
@@ -373,8 +453,17 @@ export default function TacticalMap({
   }
 
   return (
-    <div className="relative w-full h-full bg-[#05070b]">
+    <div className="relative w-full h-full bg-[#03060c]">
       <div ref={containerRef} className="w-full h-full" />
+      <button
+        type="button"
+        onClick={() => setBasemap((b) => (b === 'satellite' ? 'dark' : 'satellite'))}
+        className="glass-panel absolute top-3 right-3 z-10 flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-[11px] font-mono text-cyan-200 hover:bg-slate-800/90 border border-cyan-500/40 transition"
+        title="Switch between Satellite Earth Imagery and Obsidian Dark Basemap"
+      >
+        <Layers className="w-3.5 h-3.5 text-cyan-400" />
+        <span>{basemap === 'satellite' ? 'SATELLITE EARTH' : 'OBSIDIAN DARK'}</span>
+      </button>
       <div className="scanline-overlay absolute inset-0" />
     </div>
   );
