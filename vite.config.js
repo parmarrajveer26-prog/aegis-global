@@ -7,15 +7,6 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     sourcemap: false,
-    chunkSizeWarningLimit: 1200,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          maplibre: ['maplibre-gl'],
-          recharts: ['recharts'],
-          lucide: ['lucide-react']
-        }
-      }
-    }
+    chunkSizeWarningLimit: 2500
   }
 });
