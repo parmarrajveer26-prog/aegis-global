@@ -17,26 +17,21 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 160,
+    "event_count": 159,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 51,
+      "battle": 53,
       "airstrike": 60,
-      "thermal": 35,
-      "humanitarian": 14
+      "thermal": 34,
+      "humanitarian": 12
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 15,
-      "UNVERIFIED": 145
+      "CORROBORATED": 16,
+      "UNVERIFIED": 143
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -170,61 +165,66 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 14
+        "events": 3
       },
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 70
+        "events": 69
       },
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 76
+        "events": 77
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 10
       }
     ],
     "top_sources": [
       {
-        "title": "Two thai men face execution",
+        "title": "Ukraine premieres christmas eve ballet at theater hit by russian drone",
         "source": "GDELT",
-        "url": "https://www.dailystar.co.uk/news/world-news/two-thai-men-face-execution-38008085",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T20:15:00Z"
-      },
-      {
-        "title": "Russia strikes ukraine ahead of christmas ceasefire what happened to donald trumps promise of peace",
-        "source": "GDELT",
-        "url": "https://openthemagazine.com/world/russia-strikes-ukraine-ahead-of-christmas-ceasefire-what-happened-to-donald-trumps-promise-of-peace",
+        "url": "https://hot96.com/2026/12/23/ukraine-premieres-christmas-eve-ballet-at-theater-hit-by-russian-drone/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-23T20:15:00Z"
+        "timestamp": "2026-12-24T00:00:00Z"
       },
       {
-        "title": "Nvidia chips iranian drones us forces",
+        "title": "Kyiv zaporizhzhia hit by deadly russian attacks",
         "source": "GDELT",
-        "url": "https://www.ibtimes.co.uk/nvidia-chips-iranian-drones-us-forces-1840702",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T20:15:00Z"
-      },
-      {
-        "title": "Suspicious drone intercepted shot down finland airspace",
-        "source": "GDELT",
-        "url": "https://www.washingtonexaminer.com/news/world/4843476/suspicious-drone-intercepted-shot-down-finland-airspace/",
+        "url": "http://www.oklahomacitysun.com/news/279521123/kyiv-zaporizhzhia-hit-by-deadly-russian-attacks",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-23T20:00:00Z"
+        "timestamp": "2026-12-24T00:00:00Z"
       },
       {
-        "title": "Todays top news haiti occupied palestinian territory sudan ukraine afghanistan fiji",
+        "title": "Russian missile strikes kill civilians in three ukrainian cities",
         "source": "GDELT",
-        "url": "https://www.unocha.org:443/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:45:00Z"
+        "url": "http://www.thailandnews.net/news/279521123/russian-missile-strikes-kill-civilians-in-three-ukrainian-cities",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-24T00:00:00Z"
       },
       {
-        "title": "Finland shoots down unidentified object as russian bombards ukraine p61ol7",
+        "title": "Holiday giving christmas ukraine gaza donations aid groups",
         "source": "GDELT",
-        "url": "https://www.brisbanetimes.com.au/world/europe/finland-shoots-down-unidentified-object-as-russian-bombards-ukraine-20261224-p61ol7.html",
+        "url": "https://www.inquirer.com/opinion/holiday-giving-christmas-ukraine-gaza-donations-aid-groups-20261223.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:45:00Z"
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Russian barrage on eve of christmas ceasefire kills 17",
+        "source": "GDELT",
+        "url": "https://www.singletonargus.com.au/story/9413801/russian-barrage-on-eve-of-christmas-ceasefire-kills-17/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Ukraine ready to extend ceasefire past holidays zelensky tells axios",
+        "source": "GDELT",
+        "url": "https://www.arabnews.com/world/ukraine-ready-to-extend-ceasefire-past-holidays-zelensky-tells-axios-3017582",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T20:45:00Z"
       }
     ]
   },
@@ -251,26 +251,21 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 134,
+    "event_count": 150,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 75,
-      "airstrike": 35,
+      "battle": 84,
+      "airstrike": 39,
       "thermal": 5,
-      "humanitarian": 19
+      "humanitarian": 22
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 24,
-      "UNVERIFIED": 110
+      "UNVERIFIED": 126
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -404,61 +399,66 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 12
+        "events": 6
       },
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 65
+        "events": 61
       },
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 57
+        "events": 78
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 5
       }
     ],
     "top_sources": [
+      {
+        "title": "Tehran blame game iranian hardliners turn on president over missing intelligence minister after killings",
+        "source": "GDELT",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640781/tehran-blame-game-iranian-hardliners-turn-on-president-over-missing-intelligence-minister-after-killings.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Iran war day 299 trump says no immediate plan for new iran strikes",
+        "source": "GDELT",
+        "url": "https://www.theamericanconservative.com/iran-war-day-299-trump-says-no-immediate-plan-for-new-iran-strikes/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Saudi overture riyadh reportedly willing to host eisenkot and abbas for peace talks",
+        "source": "GDELT",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2640667/saudi-overture-riyadh-reportedly-willing-to-host-eisenkot-and-abbas-for-peace-talks.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Impose blockade / restrict movement — Jerusalem, Israel (general), Israel",
+        "source": "GDELT",
+        "url": "http://www.jpost.com/israel-news/crime-in-israel/article-919188",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-23T22:45:00Z"
+      },
+      {
+        "title": "Ndma sends 100 ton aid consignment to gaza bringing pakistans total above 3000 tons",
+        "source": "GDELT",
+        "url": "https://newsmakers.pk/ndma-sends-100-ton-aid-consignment-to-gaza-bringing-pakistans-total-above-3000-tons/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T20:45:00Z"
+      },
       {
         "title": "Nepal honors four un peacekeepers killed in israeli strike in syria",
         "source": "GDELT",
         "url": "https://indianewengland.com/nepal-honors-four-un-peacekeepers-killed-in-israeli-strike-in-syria/",
         "verification_tier": "CORROBORATED",
         "timestamp": "2026-12-23T20:15:00Z"
-      },
-      {
-        "title": "Conventional military clash — Gaza, Israel (general), Israel",
-        "source": "GDELT",
-        "url": "https://www.algemeiner.com/2026/12/23/784712/",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-23T20:00:00Z"
-      },
-      {
-        "title": "Middle east conflict update for uae residents trump iran tanker attacks and israel strikes 1.",
-        "source": "GDELT",
-        "url": "https://gulfnews.com/world/mena/middle-east-conflict-update-for-uae-residents-trump-iran-tanker-attacks-and-israel-strikes-1.500794368",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:45:00Z"
-      },
-      {
-        "title": "What to know about the meeting between trump and israels eisenkot",
-        "source": "GDELT",
-        "url": "https://www.newindianexpress.com/world/2026/Dec/23/what-to-know-about-the-meeting-between-trump-and-israels-eisenkot",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:45:00Z"
-      },
-      {
-        "title": "Article b10dece9 5906 42ea b276 761edb3a7510",
-        "source": "GDELT",
-        "url": "https://www.tribune242.com/news/walker-we-are-still-watching-still-listening-and-still-preparing/article_b10dece9-5906-42ea-b276-761edb3a7510.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:30:00Z"
-      },
-      {
-        "title": "Physical assault / armed attack — Damascus, Dimashq, Syria",
-        "source": "GDELT",
-        "url": "https://sana.sy/en/syria/2371109/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:30:00Z"
       }
     ]
   },
@@ -482,26 +482,21 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 93,
+    "event_count": 97,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 66,
-      "airstrike": 1,
-      "thermal": 1,
-      "humanitarian": 25
+      "battle": 72,
+      "airstrike": 0,
+      "thermal": 2,
+      "humanitarian": 23
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 1,
-      "UNVERIFIED": 92
+      "UNVERIFIED": 96
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -635,7 +630,7 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 9
+        "events": 4
       },
       {
         "date": "2026-12-22",
@@ -645,23 +640,28 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 32
+        "events": 41
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
       }
     ],
     "top_sources": [
+      {
+        "title": "Africa year review nigeria trump dangote kenya democracy ethiopia tigray",
+        "source": "GDELT",
+        "url": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T23:45:00Z"
+      },
       {
         "title": "Apc speaks on shooting disruption of ndc rally in enugu",
         "source": "GDELT",
         "url": "https://www.premiumtimesng.com/regional/ssouth-east/934445-apc-speaks-on-shooting-disruption-of-ndc-rally-in-enugu.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-23T20:00:00Z"
-      },
-      {
-        "title": "Mr president look at what happened to this woman",
-        "source": "GDELT",
-        "url": "https://www.ghanamma.com/2026/12/23/mr-president-look-at-what-happened-to-this-woman/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T19:45:00Z"
       },
       {
         "title": "Federal lawsuit seeks to block trumps somali refugee removal plan as mullin sets february 15 deadline",
@@ -712,26 +712,21 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 58,
+    "event_count": 52,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 34,
-      "airstrike": 23,
+      "battle": 29,
+      "airstrike": 22,
       "thermal": 1,
       "humanitarian": 0
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 58
+      "UNVERIFIED": 52
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -865,7 +860,7 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 11
+        "events": 3
       },
       {
         "date": "2026-12-22",
@@ -875,10 +870,22 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 12
+        "events": 14
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
       }
     ],
     "top_sources": [
+      {
+        "title": "Cliff booth star jb tadena ending",
+        "source": "GDELT",
+        "url": "https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T20:45:00Z"
+      },
       {
         "title": "Taiz hospitals days from running out of fuel medicine officials warn as houthi siege tightens",
         "source": "GDELT",
@@ -908,18 +915,11 @@
         "timestamp": "2026-12-23T13:30:00Z"
       },
       {
-        "title": "Us approves missile warning equipment sale to saudi arabia",
+        "title": "Us approves possible defense package sale to saudi arabia",
         "source": "GDELT",
-        "url": "http://www.middleeaststar.com/news/279519990/us-approves-missile-warning-equipment-sale-to-saudi-arabia",
+        "url": "https://www.surinametimes.com/artikel/us-approves-possible-defense-package-sale-to-saudi-arabia",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T10:15:00Z"
-      },
-      {
-        "title": "Turkish shipyard proposes building two u s navy frigates in istanbul",
-        "source": "GDELT",
-        "url": "https://maritime-executive.com/article/turkish-shipyard-proposes-building-two-u-s-navy-frigates-in-istanbul",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T04:30:00Z"
+        "timestamp": "2026-12-23T12:45:00Z"
       }
     ]
   },
@@ -942,26 +942,21 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 21,
+    "event_count": 22,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
       "battle": 12,
       "airstrike": 2,
-      "thermal": 0,
+      "thermal": 1,
       "humanitarian": 7
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 21
+      "UNVERIFIED": 22
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -1095,7 +1090,7 @@
       {
         "date": "2026-12-21",
         "label": "12-21",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-22",
@@ -1105,7 +1100,12 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 6
+        "events": 8
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
       }
     ],
     "top_sources": [
@@ -1115,6 +1115,20 @@
         "url": "https://www.dailystar.co.uk/news/world-news/two-thai-men-face-execution-38008085",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-23T20:15:00Z"
+      },
+      {
+        "title": "Myanmars military backed leader announces 36 hour unilateral ceasefire for christmas",
+        "source": "GDELT",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/23/myanmars-military-backed-leader-announces-36-hour-unilateral-ceasefire-for-christmas",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T16:45:00Z"
+      },
+      {
+        "title": "Kohima final electoral roll 2026 records electors up by 1140",
+        "source": "GDELT",
+        "url": "https://www.sentinelassam.com/north-east-india-news/nagaland-news/kohima-final-electoral-roll-2026-records-99327-electors-up-by-1140",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T08:45:00Z"
       },
       {
         "title": "Balaji telefilms firing case main shooter himanshu goswami planned to escape to myanmar but assam police foiled it 3 rana gang mem",
@@ -1136,20 +1150,238 @@
         "url": "https://nationalpost.com/news/canada/man-who-abducted-killed-five-year-old-girl-in-2001-denied-day-parole/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-23T02:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "eastern-drc",
+    "name": "Eastern DRC & Great Lakes",
+    "region": "Central Africa",
+    "countries": [
+      "Democratic Republic of the Congo",
+      "DR Congo",
+      "Congo",
+      "Rwanda"
+    ],
+    "center": [
+      29.2,
+      -1.6
+    ],
+    "factions": [
+      "FARDC",
+      "M23",
+      "ADF",
+      "SAMIDRC Regional Force"
+    ],
+    "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
+    "event_count": 12,
+    "fatalities_est": 0,
+    "activity_level": "ELEVATED",
+    "by_type": {
+      "battle": 11,
+      "airstrike": 0,
+      "thermal": 0,
+      "humanitarian": 1
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 12
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-25",
+        "label": "11-25",
+        "events": 0
       },
       {
-        "title": "Article71846582.ece",
-        "source": "GDELT",
-        "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T20:15:00Z"
+        "date": "2026-11-26",
+        "label": "11-26",
+        "events": 0
       },
       {
-        "title": "Kia to unveil vision for future mobility at ces 2027",
+        "date": "2026-11-27",
+        "label": "11-27",
+        "events": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11-28",
+        "events": 0
+      },
+      {
+        "date": "2026-11-29",
+        "label": "11-29",
+        "events": 0
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 6
+      },
+      {
+        "date": "2026-12-23",
+        "label": "12-23",
+        "events": 5
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 1
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "San jose fatal police shooting da report davis sacramento hollister crime spree",
         "source": "GDELT",
-        "url": "https://ai-online.com/2026/12/kia-to-unveil-vision-for-future-mobility-at-ces-2027/",
+        "url": "https://www.cbsnews.com/sacramento/news/san-jose-fatal-police-shooting-da-report-davis-sacramento-hollister-crime-spree/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T18:45:00Z"
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
+      {
+        "title": "Kenya declared ebola free 42",
+        "source": "GDELT",
+        "url": "https://www.aol.co.uk/articles/kenya-declared-ebola-free-42-153644000.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T16:15:00Z"
+      },
+      {
+        "title": "Nigerian government declares country ebola free after 42 days with no new infections",
+        "source": "GDELT",
+        "url": "https://naharnet.com/stories/en/324265-nigerian-government-declares-country-ebola-free-after-42-days-with-no-new-infections",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T14:00:00Z"
+      },
+      {
+        "title": "Ebola tops 11 000 cases in congo s deadliest outbreak",
+        "source": "GDELT",
+        "url": "https://naharnet.com/stories/en/323701-ebola-tops-11-000-cases-in-congo-s-deadliest-outbreak",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T14:00:00Z"
+      },
+      {
+        "title": "Ruzizi iii dam taken hostage by war, art",
+        "source": "GDELT",
+        "url": "https://www.africaintelligence.com/central-africa/2026/12/23/ruzizi-iii-dam-taken-hostage-by-war,111002663-art",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T08:45:00Z"
+      },
+      {
+        "title": "Doh alerts public to gomacro recall of cherries berries macrobars and breakfast variety packs",
+        "source": "GDELT",
+        "url": "https://mauinow.com/2026/12/22/doh-alerts-public-to-gomacro-recall-of-cherries-berries-macrobars-and-breakfast-variety-packs/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-23T04:45:00Z"
       }
     ]
   },
@@ -1170,11 +1402,11 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 10,
+    "event_count": 11,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 7,
+      "battle": 8,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 3
@@ -1182,14 +1414,9 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 10
+      "UNVERIFIED": 11
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -1334,9 +1561,21 @@
         "date": "2026-12-23",
         "label": "12-23",
         "events": 3
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 1
       }
     ],
     "top_sources": [
+      {
+        "title": "Un names caretaker secretary general after failing to agree on permanent leader for first time",
+        "source": "GDELT",
+        "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/23/un-names-caretaker-secretary-general-after-failing-to-agree-on-permanent-leader-for-first-time/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-24T00:00:00Z"
+      },
       {
         "title": "Conventional military clash — Darfur, Gharb Darfur, Sudan",
         "source": "GDELT",
@@ -1371,245 +1610,6 @@
         "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-mother-daughter-slain-in-eastern-chad-axe-attack",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-22T19:15:00Z"
-      },
-      {
-        "title": "Gold mine collapse kills dozens in sudan",
-        "source": "GDELT",
-        "url": "http://www.bignewsnetwork.com/news/279518502/gold-mine-collapse-kills-dozens-in-sudan",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T12:15:00Z"
-      }
-    ]
-  },
-  {
-    "id": "eastern-drc",
-    "name": "Eastern DRC & Great Lakes",
-    "region": "Central Africa",
-    "countries": [
-      "Democratic Republic of the Congo",
-      "DR Congo",
-      "Congo",
-      "Rwanda"
-    ],
-    "center": [
-      29.2,
-      -1.6
-    ],
-    "factions": [
-      "FARDC",
-      "M23",
-      "ADF",
-      "SAMIDRC Regional Force"
-    ],
-    "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 9,
-    "fatalities_est": 0,
-    "activity_level": "ELEVATED",
-    "by_type": {
-      "battle": 9,
-      "airstrike": 0,
-      "thermal": 0,
-      "humanitarian": 0
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 9
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
-      {
-        "date": "2026-11-25",
-        "label": "11-25",
-        "events": 0
-      },
-      {
-        "date": "2026-11-26",
-        "label": "11-26",
-        "events": 0
-      },
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
-      {
-        "date": "2026-11-28",
-        "label": "11-28",
-        "events": 0
-      },
-      {
-        "date": "2026-11-29",
-        "label": "11-29",
-        "events": 0
-      },
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 0
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 6
-      },
-      {
-        "date": "2026-12-23",
-        "label": "12-23",
-        "events": 3
-      }
-    ],
-    "top_sources": [
-      {
-        "title": "Kenya declared ebola free 42",
-        "source": "GDELT",
-        "url": "https://www.aol.co.uk/articles/kenya-declared-ebola-free-42-153644000.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T16:15:00Z"
-      },
-      {
-        "title": "Nigerian government declares country ebola free after 42 days with no new infections",
-        "source": "GDELT",
-        "url": "https://naharnet.com/stories/en/324265-nigerian-government-declares-country-ebola-free-after-42-days-with-no-new-infections",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T14:00:00Z"
-      },
-      {
-        "title": "Ebola tops 11 000 cases in congo s deadliest outbreak",
-        "source": "GDELT",
-        "url": "https://naharnet.com/stories/en/323701-ebola-tops-11-000-cases-in-congo-s-deadliest-outbreak",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-23T14:00:00Z"
-      },
-      {
-        "title": "Report bungoma journalist nelson musungu dies after prolonged battle with kidney failure",
-        "source": "GDELT",
-        "url": "https://kenya-today.com/report-bungoma-journalist-nelson-musungu-dies-after-prolonged-battle-with-kidney-failure-45944/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:00:00Z"
-      },
-      {
-        "title": "Kabila led rebels reportedly seize key dr congo town near uvira",
-        "source": "GDELT",
-        "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T04:00:00Z"
-      },
-      {
-        "title": "Congo approves stock market regulator ahead of planned 2027 launch",
-        "source": "GDELT",
-        "url": "https://www.mining.com/web/congo-approves-stock-market-regulator-ahead-of-planned-2027-launch/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T00:30:00Z"
       }
     ]
   },
@@ -1647,11 +1647,6 @@
       "UNVERIFIED": 7
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-24",
-        "label": "11-24",
-        "events": 0
-      },
       {
         "date": "2026-11-25",
         "label": "11-25",
@@ -1796,6 +1791,11 @@
         "date": "2026-12-23",
         "label": "12-23",
         "events": 1
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
       }
     ],
     "top_sources": [
