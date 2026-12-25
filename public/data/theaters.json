@@ -22,19 +22,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 165,
+    "event_count": 164,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 101,
-      "airstrike": 37,
+      "battle": 106,
+      "airstrike": 33,
       "thermal": 3,
-      "humanitarian": 24
+      "humanitarian": 22
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 23,
-      "UNVERIFIED": 142
+      "CORROBORATED": 20,
+      "UNVERIFIED": 144
     },
     "intensity_30d": [
       {
@@ -170,66 +170,66 @@
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 2
+        "events": 0
       },
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 76
+        "events": 65
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 59
+        "events": 60
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 28
+        "events": 39
       }
     ],
     "top_sources": [
       {
-        "title": "Territorial occupation / incursion — Israel",
+        "title": "Eastenders experts 2027 predictions",
         "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/439530",
+        "url": "https://www.dailystar.co.uk/tv/eastenders-experts-2027-predictions--38002890",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:45:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Abduction / hostage taking — Gaza, Israel (general), Israel",
+        "title": "Italian senate hearing eu muslim brotherhood strategy",
         "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/439529",
+        "url": "https://www.ibtimes.com.au/italian-senate-hearing-eu-muslim-brotherhood-strategy-1881861",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-25T07:45:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Humanitarian aid operation — Egypt",
+        "title": "Article 88ec9bd7 fb9b 5351 a16e 32113e9084d0",
         "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/439524",
+        "url": "http://www.idahostatejournal.com/news/israel-says-soldier-was-likely-killed-by-its-strikes-early-in-gaza-war-and-other/article_88ec9bd7-fb9b-5351-a16e-32113e9084d0.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:45:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Artc idf finds hostage tamir nimrodi likely killed in israeli airstrike two days after october 7 in investigation",
+        "title": "3fca42eebe76f34017d905e028e1c84a",
         "source": "GDELT",
-        "url": "https://www.i24news.tv/en/news/israel-at-war/artc-idf-finds-hostage-tamir-nimrodi-likely-killed-in-israeli-airstrike-two-days-after-october-7-in-investigation",
+        "url": "https://isp.netscape.com:443/pf/story/0001/20261225/3fca42eebe76f34017d905e028e1c84a",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:15:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Artc ex mossad chief barnea reveals pager op secrets near strike on nasrallah days after october 7",
+        "title": "Politics and diplomacy",
         "source": "GDELT",
-        "url": "https://www.i24news.tv/en/news/israel/artc-ex-mossad-chief-barnea-reveals-pager-op-secrets-near-strike-on-nasrallah-days-after-october-7",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:15:00Z"
+        "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919310",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-25T15:00:00Z"
       },
       {
-        "title": "Artc they won t be around very long trump warns iran on christmas eve to behave live blog",
+        "title": "Antisemitism after bondi terror attack delicate balance how will australia achieve it in 2027 ntwnfb",
         "source": "GDELT",
-        "url": "https://www.i24news.tv/en/news/international/artc-they-won-t-be-around-very-long-trump-warns-iran-on-christmas-eve-to-behave-live-blog",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/antisemitism-after-bondi-terror-attack-delicate-balance-how-will-australia-achieve-it-in-2027-ntwnfb",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:15:00Z"
+        "timestamp": "2026-12-25T15:00:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 153,
+    "event_count": 158,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 42,
-      "airstrike": 59,
-      "thermal": 37,
-      "humanitarian": 15
+      "battle": 49,
+      "airstrike": 55,
+      "thermal": 40,
+      "humanitarian": 14
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 21,
-      "UNVERIFIED": 132
+      "CORROBORATED": 20,
+      "UNVERIFIED": 138
     },
     "intensity_30d": [
       {
@@ -399,66 +399,66 @@
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 2
+        "events": 0
       },
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 82
+        "events": 67
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 48
+        "events": 54
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 21
+        "events": 37
       }
     ],
     "top_sources": [
       {
-        "title": "Increase brown bear attacks many",
+        "title": "Downed object was likely a russian cruise missile finnish president says",
         "source": "GDELT",
-        "url": "https://www.aol.co.uk/articles/increase-brown-bear-attacks-many-070046000.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:45:00Z"
-      },
-      {
-        "title": "Putin slows down on the extension of the christmas truce and returns to attacking zelensky he is not entitled to sign the peace",
-        "source": "GDELT",
-        "url": "https://www.thevermilion.com/putin-slows-down-on-the-extension-of-the-christmas-truce-and-returns-to-attacking-zelensky-he-is-not-entitled-to-sign-the-peace/article_24277/",
+        "url": "https://www.manilatimes.net/2026/12/25/world/americas-emea/downed-object-was-likely-a-russian-cruise-missile-finnish-president-says/2497595",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-25T07:45:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "2026 12 25 zelensky and putin say truce largely holding as ukraine and allies call for extension",
+        "title": "Putin wages war words against",
         "source": "GDELT",
-        "url": "https://www.the-star.co.ke/news/world/2026-12-25-zelensky-and-putin-say-truce-largely-holding-as-ukraine-and-allies-call-for-extension",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:45:00Z"
-      },
-      {
-        "title": "Russia and ukraine accuse each other of breaching fragile christmas ceasefire putin says i",
-        "source": "GDELT",
-        "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+        "url": "https://www.dailystar.co.uk/news/latest-news/putin-wages-war-words-against-38012601",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-25T07:45:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Peace must not be a reward for aggression ukraines perspective",
+        "title": "The revolutionary message of christmas",
         "source": "GDELT",
-        "url": "https://www.arabnews.com/the-space/peace-must-not-be-a-reward-for-aggression-ukraines-perspective-3017706",
+        "url": "https://www.americanthinker.com/articles/2026/12/the-revolutionary-message-of-christmas/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T07:30:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
       },
       {
-        "title": "Afghanistan seeks domestic and foreign investment to build central south asia rail corridor",
+        "title": "Russia ukraine accuse each other of violating christmas ceasefire",
         "source": "GDELT",
-        "url": "https://www.newscentralasia.net/2026/12/25/afghanistan-seeks-domestic-and-foreign-investment-to-build-central-south-asia-rail-corridor/",
+        "url": "http://www.bignewsnetwork.com/news/279524819/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-25T07:15:00Z"
+        "timestamp": "2026-12-25T15:15:00Z"
+      },
+      {
+        "title": "Article71856784.ece",
+        "source": "GDELT",
+        "url": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T15:00:00Z"
+      },
+      {
+        "title": "Finnish president says downed object was highly likely a russian cruise missile",
+        "source": "GDELT",
+        "url": "https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T15:00:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 78,
+    "event_count": 81,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 57,
+      "battle": 61,
       "airstrike": 0,
       "thermal": 4,
-      "humanitarian": 17
+      "humanitarian": 16
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 76
+      "UNVERIFIED": 79
     },
     "intensity_30d": [
       {
@@ -630,25 +630,39 @@
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 2
+        "events": 0
       },
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 48
+        "events": 43
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 24
+        "events": 30
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 4
+        "events": 8
       }
     ],
     "top_sources": [
+      {
+        "title": "Small arms & light weapons engagement — Lake Chad, Nigeria (general), Nigeria",
+        "source": "GDELT",
+        "url": "https://www.prokerala.com/news/articles/a1853563.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T14:45:00Z"
+      },
+      {
+        "title": "Troops kill four terrorists rescue 25 kidnap victims in niger",
+        "source": "GDELT",
+        "url": "https://pmnewsnigeria.com/2026/12/25/troops-kill-four-terrorists-rescue-25-kidnap-victims-in-niger/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T13:45:00Z"
+      },
       {
         "title": "Nigerian newspapers 10 things you need to know friday morning",
         "source": "GDELT",
@@ -671,25 +685,11 @@
         "timestamp": "2026-12-25T01:00:00Z"
       },
       {
-        "title": "Ikwerre lga chairman gives amaechi 24 hours to apologise or face legal action",
+        "title": "The year began with a bang political upheavals and a shocker in media",
         "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/ikwerre-lga-chairman-gives-amaechi-24-hours-to-apologise-or-face-legal-action/",
+        "url": "https://www.cnc3.co.tt/the-year-began-with-a-bang-political-upheavals-and-a-shocker-in-media/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T21:15:00Z"
-      },
-      {
-        "title": "Nigerian court jails seven chinese two firms over illegal lithium operations",
-        "source": "GDELT",
-        "url": "https://pmnewsnigeria.com/2026/12/24/nigerian-court-jails-seven-chinese-two-firms-over-illegal-lithium-operations/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T20:15:00Z"
-      },
-      {
-        "title": "Fact check team new study paints a different picture of religion around the world christian adults muslims",
-        "source": "GDELT",
-        "url": "https://wwmt.com/news/nation-world/fact-check-team-new-study-paints-a-different-picture-of-religion-around-the-world-christian-adults-muslims",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-24T19:45:00Z"
+        "timestamp": "2026-12-24T23:45:00Z"
       }
     ]
   },
@@ -712,11 +712,11 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 40,
+    "event_count": 38,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 26,
+      "battle": 24,
       "airstrike": 13,
       "thermal": 0,
       "humanitarian": 1
@@ -724,7 +724,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 40
+      "UNVERIFIED": 38
     },
     "intensity_30d": [
       {
@@ -865,7 +865,7 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 14
+        "events": 10
       },
       {
         "date": "2026-12-24",
@@ -875,10 +875,17 @@
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 11
+        "events": 13
       }
     ],
     "top_sources": [
+      {
+        "title": "Dawn of yemen combat missions continue against houthis",
+        "source": "GDELT",
+        "url": "https://www.arabnews.com/middle-east/dawn-of-yemen-combat-missions-continue-against-houthis-3017757",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T13:45:00Z"
+      },
       {
         "title": "Simultaneous houthi attacks thwarted on multiple taiz fronts",
         "source": "GDELT",
@@ -913,13 +920,6 @@
         "url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-25T00:45:00Z"
-      },
-      {
-        "title": "Yemen houthis claim strategic gains as battle for taiz intensifies",
-        "source": "GDELT",
-        "url": "http://www.bignewsnetwork.com/news/279523543/yemen-houthis-claim-strategic-gains-as-battle-for-taiz-intensifies",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T19:45:00Z"
       }
     ]
   },
@@ -1176,10 +1176,10 @@
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 11,
+      "battle": 12,
       "airstrike": 4,
       "thermal": 0,
-      "humanitarian": 2
+      "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
@@ -1325,12 +1325,12 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 4
+        "events": 3
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 6
+        "events": 7
       },
       {
         "date": "2026-12-25",
@@ -1339,6 +1339,13 @@
       }
     ],
     "top_sources": [
+      {
+        "title": "Sudan army reports clashes with rsf fighters crossing from ethiopia",
+        "source": "GDELT",
+        "url": "https://www.radiotamazuj.org/en/news/article/sudan-army-reports-clashes-with-rsf-fighters-crossing-from-ethiopia",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T09:45:00Z"
+      },
       {
         "title": "Khartoums christians look to church for hope after years of sudan war",
         "source": "GDELT",
@@ -1352,13 +1359,6 @@
         "url": "https://leadership.ng/ethiopias-prime-minister-warns-sudans-paramilitary-rsf-to-stay-away-from-border/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-25T07:00:00Z"
-      },
-      {
-        "title": "Sudan ethiopia tensions escalate over alleged drone attacks",
-        "source": "GDELT",
-        "url": "https://news.az/news/sudan-ethiopia-tensions-escalate-over-alleged-drone-attacks",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T06:00:00Z"
       },
       {
         "title": "Un names first caretaker secretary general in 65 years after failing to agree on permanent leader",
@@ -1632,19 +1632,19 @@
       "Ethiopian National Defense Force"
     ],
     "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
-    "event_count": 6,
+    "event_count": 4,
     "fatalities_est": 0,
-    "activity_level": "ELEVATED",
+    "activity_level": "MONITORED",
     "by_type": {
       "battle": 4,
       "airstrike": 0,
       "thermal": 0,
-      "humanitarian": 2
+      "humanitarian": 0
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 6
+      "UNVERIFIED": 4
     },
     "intensity_30d": [
       {
@@ -1780,7 +1780,7 @@
       {
         "date": "2026-12-22",
         "label": "12-22",
-        "events": 2
+        "events": 0
       },
       {
         "date": "2026-12-23",
@@ -1819,13 +1819,6 @@
         "url": "https://www.dailysentinel.com/news/record/on_the_record/sunday-on-the-record/article_cdc33582-ae42-5d60-86cb-3b79f3ba87b9.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-23T08:15:00Z"
-      },
-      {
-        "title": "Report kenyan authorities order ethiopian refugees out of moyale schools ahead of january term",
-        "source": "GDELT",
-        "url": "https://kenya-today.com/report-kenyan-authorities-order-ethiopian-refugees-out-of-moyale-schools-ahead-of-january-term-46622/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-22T23:30:00Z"
       }
     ]
   }
