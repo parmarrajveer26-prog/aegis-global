@@ -1,5 +1,1164 @@
 [
   {
+    "id": "gdelt_47d8fe9befbb",
+    "title": "North korea s arms pipeline to russia dries up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lng": 37.6156,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "UNITED KINGDOM",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.livemint.com/news/world/north-korea-s-arms-pipeline-to-russia-dries-up-11798158180664.html",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Kremlin, Moskva, Russia. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_ec9279d1f151",
+    "title": "North korea s arms pipeline to russia dries up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "United Kingdom",
+    "lat": 51.3833,
+    "lng": 0.5167,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "UNITED KINGDOM",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.livemint.com/news/world/north-korea-s-arms-pipeline-to-russia-dries-up-11798158180664.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Chatham, Medway, United Kingdom. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0a9d71d2d568",
+    "title": "5 marvel comics you missed from 2026 that are 10 10",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 60,
+    "lng": 100,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "MAYOR",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://comicbook.com/comics/list/5-marvel-comics-you-missed-from-2026-that-are-10-10/",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Russia. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 7,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_76e0a197114a",
+    "title": "Sudanese army ally claims it inflicted heavy losses on rsf in blue nile state",
+    "conflict_name": "Sudan Civil War",
+    "country": "Sudan",
+    "lat": 11.15,
+    "lng": 34.1,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "ARMY",
+      "SUDAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://aa.com.tr/en/middle-east/sudanese-army-ally-claims-it-inflicted-heavy-losses-on-rsf-in-blue-nile-state/4170513",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Blue Nile, An Nil al Azraq, Sudan. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_d656b48b9ba9",
+    "title": "North korea s arms pipeline to russia dries up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "North Korea",
+    "lat": 39.0194,
+    "lng": 125.755,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NORTH KOREA",
+      "MOSCOW"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.livemint.com/news/world/north-korea-s-arms-pipeline-to-russia-dries-up-11798158180664.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Pyongyang, P'yongyang-si, North Korea. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_caf3d9ecfbd3",
+    "title": "North korea s arms pipeline to russia dries up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 49,
+    "lng": 32,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NORTH KOREA",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.livemint.com/news/world/north-korea-s-arms-pipeline-to-russia-dries-up-11798158180664.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Ukraine. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_67da97819741",
+    "title": "Right wing israeli protesters stage rallies against eisenkot government",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "West Bank",
+    "lat": 31.6667,
+    "lng": 35.25,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "WEST BANK",
+      "JEWISH"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://aa.com.tr/en/middle-east/right-wing-israeli-protesters-stage-rallies-against-eisenkot-government/4170514",
+    "verification_tier": "CORROBORATED",
+    "summary": "Mass killings near West Bank. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_209b7d02e167",
+    "title": "Sudanese army ally claims it inflicted heavy losses on rsf in blue nile state",
+    "conflict_name": "Sudan Civil War",
+    "country": "Sudan",
+    "lat": 11.7891,
+    "lng": 34.3592,
+    "timestamp": "2026-12-25T01:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "SUDANESE",
+      "NILE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://aa.com.tr/en/middle-east/sudanese-army-ally-claims-it-inflicted-heavy-losses-on-rsf-in-blue-nile-state/4170513",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Damazin, An Nil al Azraq, Sudan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_be13951b1d88",
+    "title": "How donald melania trump celebrate christmas at mar a lago",
+    "conflict_name": "Sahel Insurgency",
+    "country": "United States",
+    "lat": 33.8191,
+    "lng": -80.9066,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "MILITARY",
+      "NIGERIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://radaronline.com/p/how-donald-melania-trump-celebrate-christmas-at-mar-a-lago/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near South Carolina, United States. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2a121ae957bf",
+    "title": "Lagos distributes braille digital learning materials to pupils",
+    "conflict_name": "Sahel Insurgency",
+    "country": "Nigeria",
+    "lat": 6.5942,
+    "lng": 3.3375,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "LAGOS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://punchng.com/lagos-distributes-braille-digital-learning-materials-to-pupils/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Ikeja, Lagos, Nigeria. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_656652d9c497",
+    "title": "Article 73cd 5f2c aed3 6892169df326",
+    "conflict_name": "Sudan Civil War",
+    "country": "United States",
+    "lat": 44.5672,
+    "lng": -122.127,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "POLICE OFFICER",
+      "UNITED STATES"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.bakersfield.com/ap/national/family-seeks-answers-after-oregon-police-officer-fatally-shoots-a-young-woman/article_14807578-73cd-5f2c-aed3-6892169df326.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Oregon, United States. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_9bfbe3e2d656",
+    "title": "Report pokot mp gives murkomen tuya twoweek deadline over kadengoi cattle killings",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Kenya",
+    "lat": 1.2333,
+    "lng": 35.1167,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "SETTLEMENT",
+      "KENYA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://kenya-today.com/report-pokot-mp-gives-murkomen-tuya-twoweek-deadline-over-kadengoi-cattle-killings-47297/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Kapenguria, Rift Valley, Kenya. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_fe2c90b9fad7",
+    "title": "Oil steady as iran fears ease eyes 40 annual gain",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Saudi Arabia",
+    "lat": 16.8892,
+    "lng": 42.5511,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAN",
+      "SAUDI ARABIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.thestar.com.my/business/2026/12/25/oil-steady-as-iran-fears-ease-eyes-40-annual-gain",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Jazan, Jizan, Saudi Arabia. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_e5b658d82bd2",
+    "title": "Oil steady as iran fears ease eyes 40 annual gain",
+    "conflict_name": "Global Flashpoints",
+    "country": "Saudi Arabia",
+    "lat": 24.6408,
+    "lng": 46.7728,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "KUWAIT"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.thestar.com.my/business/2026/12/25/oil-steady-as-iran-fears-ease-eyes-40-annual-gain",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Aerial / missile / drone strike near Riyadh, Ar Riya?, Saudi Arabia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_25b1148887cd",
+    "title": "Oil steady as iran fears ease eyes 40 annual gain",
+    "conflict_name": "Global Flashpoints",
+    "country": "Kuwait",
+    "lat": 29.5,
+    "lng": 47.75,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "KUWAIT"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.thestar.com.my/business/2026/12/25/oil-steady-as-iran-fears-ease-eyes-40-annual-gain",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Aerial / missile / drone strike near Kuwait. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_7778840401b3",
+    "title": "780e3e25049a96d957d37eeb27333e64",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Syria",
+    "lat": 33.5,
+    "lng": 36.3,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "GAZA",
+      "ISRAEL"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://isp.netscape.com:443/news/world/story/0001/20261225/780e3e25049a96d957d37eeb27333e64",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Damascus, Dimashq, Syria. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_4fc9d2991405",
+    "title": "Nvidia chip scandal explodes singapore set to criminally charge megaspeed in global probe",
+    "conflict_name": "Global Flashpoints",
+    "country": "Singapore",
+    "lat": 1.3667,
+    "lng": 103.8,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NEW YORK",
+      "NVIDIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.southeastasiapost.com/news/279523466/nvidia-chip-scandal-explodes-singapore-set-to-criminally-charge-megaspeed-in-global-probe",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Singapore. Tracked across 2 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_18efe27a87ca",
+    "title": "Nvidia chip scandal explodes singapore set to criminally charge megaspeed in global probe",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 42.1497,
+    "lng": -74.9384,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NEW YORK",
+      "NVIDIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.southeastasiapost.com/news/279523466/nvidia-chip-scandal-explodes-singapore-set-to-criminally-charge-megaspeed-in-global-probe",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near New York, United States. Tracked across 2 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0a0eb65cba40",
+    "title": "Nvidia chip scandal explodes singapore set to criminally charge megaspeed in global probe",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "timestamp": "2026-12-25T01:00:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NEW YORK",
+      "NVIDIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.southeastasiapost.com/news/279523466/nvidia-chip-scandal-explodes-singapore-set-to-criminally-charge-megaspeed-in-global-probe",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Washington, District of Columbia, United States. Tracked across 2 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_68686cc44b77",
+    "title": "Rwanda backed rebels close key congolese city",
+    "conflict_name": "Eastern DRC & Great Lakes",
+    "country": "Burundi",
+    "lat": -3.8137,
+    "lng": 30.0025,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "battle",
+    "actors": [
+      "BURUNDI"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Territorial occupation / incursion near Gihanga, Rutana, Burundi. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2a60f7d72fa2",
+    "title": "Rwanda backed rebels close key congolese city",
+    "conflict_name": "Eastern DRC & Great Lakes",
+    "country": "Burundi",
+    "lat": -2.8441,
+    "lng": 30.1731,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "battle",
+    "actors": [
+      "BURUNDI"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Territorial occupation / incursion near Ruzizi, Muyinga, Burundi. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_ea8ac60dd5e4",
+    "title": "Rwanda backed rebels close key congolese city",
+    "conflict_name": "Eastern DRC & Great Lakes",
+    "country": "France",
+    "lat": 47.3343,
+    "lng": 2.1574,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "THE UN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Military protection / peacekeeping near Sange, Centre, France. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_d5457144d597",
+    "title": "Rwanda backed rebels close key congolese city",
+    "conflict_name": "Eastern DRC & Great Lakes",
+    "country": "Rwanda",
+    "lat": -2.631,
+    "lng": 29.5048,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "THE UN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Military protection / peacekeeping near Kivu, Sud, Rwanda. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_561672e9d113",
+    "title": "Nato state scrambles fighter jets to down suspected ukrainian drone media",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 50.4333,
+    "lng": 30.5167,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "AIR FORCE",
+      "FINNISH"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523566/nato-state-scrambles-fighter-jets-to-down-suspected-ukrainian-drone-media",
+    "verification_tier": "CORROBORATED",
+    "summary": "Artillery & tank bombardment near Kiev, Ukraine (general), Ukraine. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 11,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_95440c7cda53",
+    "title": "Nato state scrambles fighter jets to down suspected ukrainian drone media",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Finland",
+    "lat": 62.2833,
+    "lng": 26.7333,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "AIR FORCE",
+      "FINLAND"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523566/nato-state-scrambles-fighter-jets-to-down-suspected-ukrainian-drone-media",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Artillery & tank bombardment near Pyhajarvi, Landskapet Sodra Savolax, Finland. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_80b6750e7bab",
+    "title": "Yemen houthis claim strikes on saudi refineries power plant",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Saudi Arabia",
+    "lat": 25.7256,
+    "lng": 49.4284,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "SAUDI ARABIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Shedgum, Ash Sharqiyah, Saudi Arabia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_5157073bf9fd",
+    "title": "Yemen houthis claim strikes on saudi refineries power plant",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Yemen",
+    "lat": 15.3547,
+    "lng": 44.2067,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "SAUDI ARABIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_a96365ba4fc0",
+    "title": "Yemen houthis claim strikes on saudi refineries power plant",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Saudi Arabia",
+    "lat": 24.6408,
+    "lng": 46.7728,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "SAUDI ARABIA",
+      "YEMEN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Artillery & tank bombardment near Riyadh, Ar Riya?, Saudi Arabia. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_304f96ee33b5",
+    "title": "Yemen houthis claim strikes on saudi refineries power plant",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Yemen",
+    "lat": 15.3547,
+    "lng": 44.2067,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "THE US",
+      "ISRAELI"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_ce46347be698",
+    "title": "Yemen houthis claim strikes on saudi refineries power plant",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iran",
+    "lat": 32,
+    "lng": 53,
+    "timestamp": "2026-12-25T00:45:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "THE US",
+      "ISRAELI"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.kenyastar.com/news/279523707/yemen-houthis-claim-strikes-on-saudi-refineries-power-plant",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Iran. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_369a3bd5cfa4",
+    "title": "BRVEBGOA2M5FLDK6UXUCKPCZOA",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 35.6411,
+    "lng": -79.8431,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "POLICE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.wokv.com/news/national/police-officer-shot/BRVEBGOA2M5FLDK6UXUCKPCZOA/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near North Carolina, United States. Tracked across 2 source(s) / 20 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_cd2229e35ad3",
+    "title": "BRVEBGOA2M5FLDK6UXUCKPCZOA",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 35.5001,
+    "lng": -80.8451,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "POLICE",
+      "NORTH CAROLINA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.wokv.com/news/national/police-officer-shot/BRVEBGOA2M5FLDK6UXUCKPCZOA/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Davidson College, North Carolina, United States. Tracked across 2 source(s) / 12 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_b93305d66599",
+    "title": "Article 0e0e2d0d 3144 5565 a972 b0779fcbdbc1",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iraq",
+    "lat": 33.3386,
+    "lng": 44.3939,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAN",
+      "IRAQ"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Baghdad, Baghdad, Iraq. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_c1fefb92b4cb",
+    "title": "Article 0e0e2d0d 3144 5565 a972 b0779fcbdbc1",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iran",
+    "lat": 35.75,
+    "lng": 51.5148,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAQI",
+      "IRANIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Unconventional violence / assault near Tehran, Tehran, Iran. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_f8b86a3f1322",
+    "title": "Article 0e0e2d0d 3144 5565 a972 b0779fcbdbc1",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iraq",
+    "lat": 32.5979,
+    "lng": 44.0165,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAQI",
+      "IRANIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Unconventional violence / assault near Karbala, Karbala', Iraq. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_6cf2004394b9",
+    "title": "Article 0e0e2d0d 3144 5565 a972 b0779fcbdbc1",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Saudi Arabia",
+    "lat": 24.6408,
+    "lng": 46.7728,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "MILITARY",
+      "RIYADH"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Aerial / missile / drone strike near Riyadh, Ar Riya?, Saudi Arabia. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_c3f493140194",
+    "title": "Article 0e0e2d0d 3144 5565 a972 b0779fcbdbc1",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 31.4167,
+    "lng": 34.3333,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "GAZA",
+      "ISRAELI"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.dailyadvance.com/news/national/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/article_0e0e2d0d-3144-5565-a972-b0779fcbdbc1.html",
+    "verification_tier": "CORROBORATED",
+    "summary": "Physical assault / armed attack near Gaza, Israel (general), Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 10,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_f566b097a19b",
+    "title": "Conventional military clash — Pakistan",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Pakistan",
+    "lat": 30,
+    "lng": 70,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "battle",
+    "actors": [
+      "EXPATRIATE",
+      "PAKISTAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://sana.sy/en/syria/2371430/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Pakistan. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_840fbe1102de",
+    "title": "Christmas ceasefire between russia and ukraine marred by accusations of violations",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 48.723,
+    "lng": 37.5563,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "thermal",
+    "actors": [
+      "RUSSIA",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.hindustantimes.com/world-news/christmas-ceasefire-between-russia-and-ukraine-marred-by-accusations-of-violations-101798155190261.html",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Kramatorsk, Donets'ka Oblast', Ukraine. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_68d6d3b2ff3d",
+    "title": "Christmas ceasefire between russia and ukraine marred by accusations of violations",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lng": 37.6156,
+    "timestamp": "2026-12-25T00:30:00Z",
+    "event_type": "thermal",
+    "actors": [
+      "RUSSIA",
+      "RUSSIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.hindustantimes.com/world-news/christmas-ceasefire-between-russia-and-ukraine-marred-by-accusations-of-violations-101798155190261.html",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Moscow, Moskva, Russia. Tracked across 2 source(s) / 12 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_823e8c17ed7d",
+    "title": "Bombing / explosive strike — Jaramana, Dimashq, Syria",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Syria",
+    "lat": 33.4881,
+    "lng": 36.3408,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "DAMASCUS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.gdnonline.com:443/Details/1416838",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Bombing / explosive strike near Jaramana, Dimashq, Syria. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_b1dfb3f1b80c",
+    "title": "Aerial / missile / drone strike — Kabul, Kabol, Afghanistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Afghanistan",
+    "lat": 34.5167,
+    "lng": 69.1833,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "KABUL",
+      "CIVILIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.gdnonline.com:443/Details/1416819",
+    "verification_tier": "CORROBORATED",
+    "summary": "Aerial / missile / drone strike near Kabul, Kabol, Afghanistan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0decadb7496d",
+    "title": "Ukrainian front line soldiers welcome holiday ceasefire but call it a brief respite",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lng": 37.6156,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "IRANIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.straitstimes.com/world/europe/ukrainian-front-line-soldiers-welcome-holiday-ceasefire-but-call-it-a-brief-respite",
+    "verification_tier": "CORROBORATED",
+    "summary": "Artillery & tank bombardment near Moscow, Moskva, Russia. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 8,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_3a28cbb9f5e9",
+    "title": "Sources close kataeb hezbollah report drone strikes inside iraqi",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iraq",
+    "lat": 33,
+    "lng": 44,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "IRAQ"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/sources-close-kataeb-hezbollah-report-drone-strikes-inside-iraqi",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Iraq. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_00013d93b9b6",
+    "title": "Aerial / missile / drone strike — Islamabad, Islamabad, Pakistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Pakistan",
+    "lat": 33.7,
+    "lng": 73.1667,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "PAKISTAN",
+      "AFGHANISTAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.gdnonline.com:443/Details/1416819",
+    "verification_tier": "CORROBORATED",
+    "summary": "Aerial / missile / drone strike near Islamabad, Islamabad, Pakistan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0341782d7fdb",
+    "title": "Asean news headlines as at 10pm on thursday dec 24",
+    "conflict_name": "Global Flashpoints",
+    "country": "South Korea",
+    "lat": 37.5664,
+    "lng": 127,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "SUICIDE BOMBER",
+      "PAKISTAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/asean-news-headlines-as-at-10pm-on-thursday-dec-24",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Bombing / explosive strike near Seoul, Soul-t'ukpyolsi, South Korea. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_e6d2a3b8b30e",
+    "title": "Conventional military clash — Kyiv, Kyyiv, Misto, Ukraine",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 50.4333,
+    "lng": 30.5167,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "RUSSIA",
+      "UKRAINE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.gdnonline.com:443/Details/1416839",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 4,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_ad36918b55c6",
+    "title": "Least five killed attack kataib hezbollah vehicles iraq sources say",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iraq",
+    "lat": 33,
+    "lng": 44,
+    "timestamp": "2026-12-25T00:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "REUTERS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-five-killed-attack-kataib-hezbollah-vehicles-iraq-sources-say",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Iraq. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_03a15082cbd9",
+    "title": ".thousands gather christmas bethlehem cautious hope",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Lebanon",
+    "lat": 33.8719,
+    "lng": 35.5097,
+    "timestamp": "2026-12-24T23:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "DEMONSTRATOR",
+      "POLICE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.northwalespioneer.co.uk/news/national/26846161.thousands-gather-christmas-bethlehem-cautious-hope/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Impose blockade / restrict movement near Beirut, Beyrouth, Lebanon. Tracked across 2 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0438a98d09ac",
+    "title": "Displaced ukrainian war widow brings christmas tree to kyiv memorial for her husband",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 50.4333,
+    "lng": 30.5167,
+    "timestamp": "2026-12-24T23:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "RUSSIA",
+      "BORDER GUARD"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.arabnews.com/world/displaced-ukrainian-war-widow-brings-christmas-tree-to-kyiv-memorial-for-her-husband-3017715",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_06e6326e0507",
+    "title": "Article c056 5338 a125 99786a6cb3d7",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iran",
+    "lat": 32,
+    "lng": 53,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "DEFENSE MINIST",
+      "IRAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.clevelandjewishnews.com/jns/eisenkot-at-mossad-headquarters-israel-has-yet-to-achieve-victory/article_46161841-c056-5338-a125-99786a6cb3d7.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Iran. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_3a6560fc5aa9",
+    "title": "Article c056 5338 a125 99786a6cb3d7",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "United States",
+    "lat": 27.8333,
+    "lng": -81.717,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "DEFENSE MINIST",
+      "IRAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.clevelandjewishnews.com/jns/eisenkot-at-mossad-headquarters-israel-has-yet-to-achieve-victory/article_46161841-c056-5338-a125-99786a6cb3d7.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Florida, United States. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2b21117154a3",
+    "title": "Conventional military clash — Lebanon",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Lebanon",
+    "lat": 33.8333,
+    "lng": 35.8333,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "BATTALION"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.israelnationalnews.com/news/439507",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Lebanon. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_f4c4ef3a5ab0",
+    "title": "Ikwerre lga chairman gives amaechi 24 hours to apologise or face legal action",
+    "conflict_name": "Sahel Insurgency",
+    "country": "Nigeria",
+    "lat": 4.974,
+    "lng": 6.8892,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "GUNMEN",
+      "NIGERIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.opinionnigeria.com/ikwerre-lga-chairman-gives-amaechi-24-hours-to-apologise-or-face-legal-action/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Isiokpo, Rivers, Nigeria. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_d5ff6f1d4980",
+    "title": "Jonas brothers honor frankie valli with cant take my eyes off you tribute in newark",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 40.7357,
+    "lng": -74.1724,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "UNITED STATES"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://sunny943.com/2026/12/24/jonas-brothers-honor-frankie-valli-with-cant-take-my-eyes-off-you-tribute-in-newark/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Newark, New Jersey, United States. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_b2af019e0ee2",
+    "title": "Jonas brothers honor frankie valli with cant take my eyes off you tribute in newark",
+    "conflict_name": "Global Flashpoints",
+    "country": "Jersey",
+    "lat": 49.2167,
+    "lng": -2.1167,
+    "timestamp": "2026-12-24T21:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "JERSEY"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://sunny943.com/2026/12/24/jonas-brothers-honor-frankie-valli-with-cant-take-my-eyes-off-you-tribute-in-newark/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Jersey. Tracked across 2 source(s) / 16 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
     "id": "gdelt_757c006e5fbf",
     "title": "Artillery & tank bombardment — Taipei, T'ai-pei, Taiwan",
     "conflict_name": "Global Flashpoints",
@@ -79,26 +1238,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Artillery & tank bombardment near Makkah, Makkah, Saudi Arabia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_8f76b11cba86",
-    "title": "Territorial occupation / incursion — Jerusalem, Israel (general), Israel",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.7667,
-    "lng": 35.2333,
-    "timestamp": "2026-12-24T20:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "ISRAEL"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.myspiritfm.com/News?view=post&blogid=Catholic%2DNews&articleid=310004",
-    "verification_tier": "CORROBORATED",
-    "summary": "Territorial occupation / incursion near Jerusalem, Israel (general), Israel. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 4,
     "thermal_match_km": null
   },
   {
@@ -184,27 +1323,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_d108e7ceab94",
-    "title": "Aerial / missile / drone strike — Kuwait",
-    "conflict_name": "Global Flashpoints",
-    "country": "Kuwait",
-    "lat": 29.5,
-    "lng": 47.75,
-    "timestamp": "2026-12-24T19:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "KUWAITI",
-      "ARMY"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.prokerala.com/news/articles/a1853291.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Aerial / missile / drone strike near Kuwait. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_7fdf4c228886",
     "title": "Yemen houthis claim strategic gains as battle for taiz intensifies",
     "conflict_name": "Red Sea & Yemen Maritime",
@@ -225,24 +1343,128 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_cb1ad86cb4b8",
-    "title": "Syria saudi military cooperation",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Syria",
-    "lat": 33.5,
-    "lng": 36.3,
-    "timestamp": "2026-12-24T19:45:00Z",
+    "id": "gdelt_39e13e095ebe",
+    "title": "Shyne receives pardon from new york governor for 2001 conviction",
+    "conflict_name": "Global Flashpoints",
+    "country": "Belize",
+    "lat": 17.25,
+    "lng": -88.75,
+    "timestamp": "2026-12-24T19:15:00Z",
     "event_type": "battle",
     "actors": [
-      "SYRIA",
-      "SYRIA"
+      "BELIZEAN",
+      "PRISON"
     ],
     "fatalities_est": 0,
     "source": "GDELT",
-    "source_url": "https://syriadirect.org/syria-saudi-military-cooperation/",
+    "source_url": "https://www.wfnc640am.com/2026/12/24/shyne-receives-pardon-from-new-york-governor-for-2001-conviction/",
     "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Damascus, Dimashq, Syria. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "summary": "Small arms & light weapons engagement near Belize. Tracked across 2 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_3d31b8b67a6d",
+    "title": "Conventional military clash — Tayibe, HaMerkaz, Israel",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 32.2662,
+    "lng": 35.0089,
+    "timestamp": "2026-12-24T19:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "RESIDENTS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.israelnationalnews.com/news/439505",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Tayibe, HaMerkaz, Israel. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_7e3ba26fee1a",
+    "title": "Iraq pledges close displacement file pm’s christmas message",
+    "conflict_name": "Global Flashpoints",
+    "country": "Iraq",
+    "lat": 33.3386,
+    "lng": 44.3939,
+    "timestamp": "2026-12-24T19:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "BAGHDAD",
+      "ARMENIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://middle-east-online.com/en/iraq-pledges-close-displacement-file-pm%e2%80%99s-christmas-message",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Mass killings near Baghdad, Baghdad, Iraq. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_9763c33c8e86",
+    "title": "A new wave of naval soft power in the western indian ocean",
+    "conflict_name": "Sahel Insurgency",
+    "country": "Turkey",
+    "lat": 39.059,
+    "lng": 34.9115,
+    "timestamp": "2026-12-24T19:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "SOMALIA",
+      "AFRICA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://maritime-executive.com/article/a-new-wave-of-naval-soft-power-in-the-western-indian-ocean",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Turkey. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2b054fbe7260",
+    "title": "Todays top news yemen occupied palestinian territory",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Yemen",
+    "lat": 15.3547,
+    "lng": 44.2067,
+    "timestamp": "2026-12-24T19:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "YEMEN",
+      "DISPLACED PEOPLE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.unocha.org:443/news/todays-top-news-yemen-occupied-palestinian-territory",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Physical assault / armed attack near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_a7b167a60883",
+    "title": "Todays top news yemen occupied palestinian territory",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 31.4167,
+    "lng": 34.3333,
+    "timestamp": "2026-12-24T19:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "SANAA",
+      "DISPLACED PEOPLE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.unocha.org:443/news/todays-top-news-yemen-occupied-palestinian-territory",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Gaza, Israel (general), Israel. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
     "thermal_match_km": null
   },
   {
@@ -262,27 +1484,6 @@
     "source_url": "https://www.actionnewsjax.com/news/trending/santa-arrested-suspicion-dui-after-crash/TCFS3GTD4NEOZHECS3JSEO5N44/",
     "verification_tier": "UNVERIFIED",
     "summary": "Territorial occupation / incursion near Washington, United States. Tracked across 2 source(s) / 20 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ec22bf8042c5",
-    "title": ".thousands gather christmas bethlehem cautious hope",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Lebanon",
-    "lat": 33.8719,
-    "lng": 35.5097,
-    "timestamp": "2026-12-24T18:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "POLICE",
-      "DEMONSTRATOR"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.yourlocalguardian.co.uk/news/national/26846161.thousands-gather-christmas-bethlehem-cautious-hope/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Beirut, Beyrouth, Lebanon. Tracked across 2 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 2,
     "thermal_match_km": null
   },
@@ -308,48 +1509,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_a77187d37eb5",
-    "title": "Multiple countries urge citizens stockpile",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 55.7522,
-    "lng": 37.6156,
-    "timestamp": "2026-12-24T18:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "GOVERNMENT",
-      "RUSSIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.aol.com/articles/multiple-countries-urge-citizens-stockpile-174526000.html",
-    "verification_tier": "CORROBORATED",
-    "summary": "Unconventional violence / assault near Moscow, Moskva, Russia. Tracked across 2 source(s) / 20 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 4,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_dc8b12e701ee",
-    "title": "An unusually optimistic christmas in the holy land",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.4167,
-    "lng": 34.3333,
-    "timestamp": "2026-12-24T18:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "ISRAEL",
-      "RESIDENTS"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.newsweek.com/an-unusually-optimistic-christmas-in-the-holy-land-12869284",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Gaza, Israel (general), Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 10,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_4627c70a050f",
     "title": "Aerial / missile / drone strike — Alaska, United States",
     "conflict_name": "Global Flashpoints",
@@ -371,6 +1530,212 @@
     "thermal_match_km": null
   },
   {
+    "id": "gdelt_718602ca7c8d",
+    "title": "Tech and finance leaders back us25m fund to protect asian americans in new york",
+    "conflict_name": "Myanmar Civil Conflict",
+    "country": "China",
+    "lat": 31.3573,
+    "lng": 121.279,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "CHINESE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://canadianinquirer.net/2026/12/24/tech-and-finance-leaders-back-us25m-fund-to-protect-asian-americans-in-new-york/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Peng Zhao, Shanghai, China. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_42d19432a918",
+    "title": "From beirut to baghdad and beyond irans continuing threat to the middle east",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Yemen",
+    "lat": 15.5,
+    "lng": 47.5,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRANIAN",
+      "UNITED KINGDOM"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://honestreporting.com/from-beirut-to-baghdad-and-beyond-irans-continuing-threat-to-the-middle-east/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Yemen. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_52b208500795",
+    "title": "Irgc warns of swift response amid reports of us israel plans to strike iran",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "United States",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "CONGRESS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.bankingnews.gr/diethni/articles/919098/irgc-warns-of-swift-response-amid-reports-of-us-israel-plans-to-strike-iran",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Washington, District of Columbia, United States. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_06310105152d",
+    "title": "Irgc warns of swift response amid reports of us israel plans to strike iran",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 32.0667,
+    "lng": 34.7667,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "CONGRESS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.bankingnews.gr/diethni/articles/919098/irgc-warns-of-swift-response-amid-reports-of-us-israel-plans-to-strike-iran",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Tel Aviv, Tel Aviv, Israel. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_408fd5ab2e76",
+    "title": "Irgc warns of swift response amid reports of us israel plans to strike iran",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iran",
+    "lat": 35.75,
+    "lng": 51.5148,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "CONGRESS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.bankingnews.gr/diethni/articles/919098/irgc-warns-of-swift-response-amid-reports-of-us-israel-plans-to-strike-iran",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Tehran, Tehran, Iran. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_309ce39cd209",
+    "title": "Funeral bombing kills 27 in northwest pakistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Afghanistan",
+    "lat": 32.4167,
+    "lng": 68.75,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "BARA",
+      "PAKISTAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.omanobserver.om/article/1201614/world/asia/funeral-bombing-kills-27-in-northwest-pakistan",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Bombing / explosive strike near Paktika, Paktika, Afghanistan. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_08da27cecee2",
+    "title": "Suicide bomber kills 14 at funeral in Pakistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Pakistan",
+    "lat": 34.0078,
+    "lng": 71.5733,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "PESHAWAR",
+      "SUICIDE BOMBER"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://article.wn.com/view/2026/12/24/Suicide_bomber_kills_14_at_funeral_in_Pakistan/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Bombing / explosive strike near Peshawar, North-West Frontier, Pakistan. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_04c52d9f07af",
+    "title": "Russian stuff blowing up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 69.4058,
+    "lng": 86.1778,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "RUSSIAN",
+      "UKRAINE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.dailykos.com/stories/2026/12/24/800146081/community/russian-stuff-blowing-up/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Unconventional violence / assault near Dudinka, Taymyrskiy (Dolgano-Nenetskiy) Avtonomnyy Okrug, Russia. Tracked across 1 source(s) / 7 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_d1805f88bb68",
+    "title": "Ukrainians reel as Russian strikes split the city cut power",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 49,
+    "lng": 32,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "UKRAINE",
+      "CIVILIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://article.wn.com/view/2026/12/24/Ukrainians_reel_as_Russian_strikes_split_the_city_cut_power_/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Bombing / explosive strike near Ukraine. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_cad8aea468c3",
+    "title": "Russian stuff blowing up",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 46.6558,
+    "lng": 32.6178,
+    "timestamp": "2026-12-24T17:15:00Z",
+    "event_type": "thermal",
+    "actors": [
+      "UKRAINE",
+      "ROSTOV"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.dailykos.com/stories/2026/12/24/800146081/community/russian-stuff-blowing-up/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Kherson, Khersons'ka Oblast', Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
     "id": "gdelt_018384d7dcf3",
     "title": "Bethlehem celebrates christmas hopes brighter post war future",
     "conflict_name": "Gaza & Levant Theater",
@@ -388,27 +1753,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Humanitarian aid operation near Bethlehem, West Bank (general), West Bank. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_7bb428e18df3",
-    "title": "Article71854037.ece",
-    "conflict_name": "Global Flashpoints",
-    "country": "Afghanistan",
-    "lat": 34.5167,
-    "lng": 69.1833,
-    "timestamp": "2026-12-24T16:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "AFGHANISTAN",
-      "PAKISTAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
-    "verification_tier": "CORROBORATED",
-    "summary": "Aerial / missile / drone strike near Kabul, Kabol, Afghanistan. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
     "thermal_match_km": null
   },
   {
@@ -453,27 +1797,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_d3f4567ddba3",
-    "title": "Suicide bomber kills least 27 northwest pakistan",
-    "conflict_name": "Global Flashpoints",
-    "country": "Afghanistan",
-    "lat": 32.4167,
-    "lng": 68.75,
-    "timestamp": "2026-12-24T16:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "SUICIDE BOMBER",
-      "PAKISTAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Bombing / explosive strike near Paktika, Paktika, Afghanistan. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_5b714b1e798b",
     "title": "Carney mistake could make terminator sequel",
     "conflict_name": "Ukraine–Russia Front",
@@ -492,48 +1815,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Conventional military clash near Toronto, Ontario, Canada. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_e8e34ba51b91",
-    "title": "Carney mistake could make terminator sequel",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 60,
-    "lng": 100,
-    "timestamp": "2026-12-24T16:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "RUSSIA",
-      "CHINA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://edmontonsun.com/opinion/columnists/carney-mistake-could-make-terminator-sequel/",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Russia. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 7,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_e4f0c21216fe",
-    "title": "1 million people in yemens taiz trapped by fighting cut off from supplies un",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Saudi Arabia",
-    "lat": 24.6408,
-    "lng": 46.7728,
-    "timestamp": "2026-12-24T16:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "SAUDI",
-      "KINGDOM"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.pakistantoday.com.pk/2026/12/24/1-million-people-in-yemens-taiz-trapped-by-fighting-cut-off-from-supplies-un",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Riyadh, Ar Riya?, Saudi Arabia. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
     "thermal_match_km": null
   },
   {
@@ -699,27 +1980,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_7e1be91b7097",
-    "title": "Russian missile attacks on Ukraine kill at least 20 people h u",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 60,
-    "lng": 100,
-    "timestamp": "2026-12-24T15:00:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIA",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://article.wn.com/view/2026/12/24/Russian_missile_attacks_on_Ukraine_kill_at_least_20_people_h_u/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Russia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_dab9908e9296",
     "title": "Un extends peacekeeping mission in somalia",
     "conflict_name": "Sahel Insurgency",
@@ -821,27 +2081,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_6907da92aa8f",
-    "title": "Bombing / explosive strike — Islamabad, Islamabad, Pakistan",
-    "conflict_name": "Global Flashpoints",
-    "country": "Pakistan",
-    "lat": 33.7,
-    "lng": 73.1667,
-    "timestamp": "2026-12-24T14:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "AFGHANISTAN",
-      "CIVILIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://sana.sy/en/international/2371301/",
-    "verification_tier": "CORROBORATED",
-    "summary": "Bombing / explosive strike near Islamabad, Islamabad, Pakistan. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 4,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_88179bce48d4",
     "title": "Police arrest suspect over alleged abduction sexual assault of minor",
     "conflict_name": "Sahel Insurgency",
@@ -919,26 +2158,6 @@
     "source_url": "https://thestatesmanonline.com/two-injured-in-nangbagu-collision-between-honda-civic-and-fire-tender/",
     "verification_tier": "UNVERIFIED",
     "summary": "Humanitarian aid operation near Syria. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_0520914ed3f7",
-    "title": "Israel launches airstrikes shells southern lebanon despite withdrawal deal",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.5,
-    "lng": 34.75,
-    "timestamp": "2026-12-24T14:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "ISRAELI"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://aa.com.tr/en/middle-east/israel-launches-airstrikes-shells-southern-lebanon-despite-withdrawal-deal/4169952",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Israel. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
     "thermal_match_km": null
   },
@@ -1026,48 +2245,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_2a378d64478f",
-    "title": "President trump hails christmas truce holding russia charges ukraine major breaches",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 50.4333,
-    "lng": 30.5167,
-    "timestamp": "2026-12-24T14:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIA",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.zerohedge.com/geopolitical/president-trump-hails-christmas-truce-holding-russia-charges-ukraine-major-breaches",
-    "verification_tier": "CORROBORATED",
-    "summary": "Aerial / missile / drone strike near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 11,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_bc517c3779fc",
-    "title": "Russia ukraine trade accusations of violating christmas ceasefire",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 48.723,
-    "lng": 37.5563,
-    "timestamp": "2026-12-24T14:45:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "RUSSIA",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4169745",
-    "verification_tier": "CORROBORATED",
-    "summary": "Ceasefire violation near Kramatorsk, Donets'ka Oblast', Ukraine. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_b543121f0b71",
     "title": "Belgium confirms agreement to transfer 10 f 16 fighter jets to ukraine",
     "conflict_name": "Ukraine–Russia Front",
@@ -1085,27 +2262,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Conventional military clash near Belgium. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_4edab5e50450",
-    "title": "Russia ukraine trade accusations of violating christmas ceasefire",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 55.7522,
-    "lng": 37.6156,
-    "timestamp": "2026-12-24T14:45:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "UKRAINIAN",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4169745",
-    "verification_tier": "CORROBORATED",
-    "summary": "Ceasefire violation near Moscow, Moskva, Russia. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 4,
     "thermal_match_km": null
   },
   {
@@ -1270,27 +2426,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_466f2fc10880",
-    "title": "Sahel alliance leaders push back against eu security and diplomatic moves",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Turkey",
-    "lat": 39.059,
-    "lng": 34.9115,
-    "timestamp": "2026-12-24T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "CHINA",
-      "TURKEY"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://medafricatimes.com/47617-sahel-alliance-leaders-push-back-against-eu-security-and-diplomatic-moves.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Turkey. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_154936c83756",
     "title": "Conventional military clash — Djibouti",
     "conflict_name": "Red Sea & Yemen Maritime",
@@ -1352,26 +2487,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_417b7771d9a5",
-    "title": "As christmas nears texas parents recall spending 71 days at davids house in lebanon",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Lebanon",
-    "lat": 33.8333,
-    "lng": 35.8333,
-    "timestamp": "2026-12-24T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "LEBANON"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://vnews.com/2026/12/24/as-christmas-nears-texas-parents-recall-spending-71-days-at-davids-house-in-lebanon/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Territorial occupation / incursion near Lebanon. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_eb3bc0b77c81",
     "title": "As christmas nears texas parents recall spending 71 days at davids house in lebanon",
     "conflict_name": "Gaza & Levant Theater",
@@ -1413,27 +2528,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_c59eb59e362c",
-    "title": "Bombing / explosive strike — Peshawar, North-West Frontier, Pakistan",
-    "conflict_name": "Global Flashpoints",
-    "country": "Pakistan",
-    "lat": 34.0078,
-    "lng": 71.5733,
-    "timestamp": "2026-12-24T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "SUICIDE BOMBER",
-      "AFGHANISTAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.azernews.az/region/269858.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Bombing / explosive strike near Peshawar, North-West Frontier, Pakistan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_bcc21e2a03b7",
     "title": "Humanitarian aid operation — Moscow, Moskva, Russia",
     "conflict_name": "Ukraine–Russia Front",
@@ -1451,27 +2545,6 @@
     "source_url": "https://www.cubaheadlines.com/articles/349070",
     "verification_tier": "UNVERIFIED",
     "summary": "Humanitarian aid operation near Moscow, Moskva, Russia. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f335d886a7c6",
-    "title": "Why i find little comfort in the christmas truce in ukraine",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 43.5992,
-    "lng": 39.7257,
-    "timestamp": "2026-12-24T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "RUSSIAN",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://thefrontierpost.com/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Sochi, Krasnodarskiy Kray, Russia. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
     "thermal_match_km": null
   },
@@ -1513,27 +2586,6 @@
     "source_url": "http://www.bignewsnetwork.com/news/279521203/landslide-kills-dozens-in-peru-including-5-children",
     "verification_tier": "UNVERIFIED",
     "summary": "Humanitarian aid operation near Huancavelica, Huancavelica, Peru. Tracked across 2 source(s) / 20 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f026f72e70b3",
-    "title": "America is not debating minor details she faces enemies who want her weak poor and self destructive",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 32.0667,
-    "lng": 34.7667,
-    "timestamp": "2026-12-24T14:00:00Z",
-    "event_type": "battle",
-    "actors": [
-      "ISRAEL",
-      "HAMAS"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.americanthinker.com/articles/2026/12/america-is-not-debating-minor-details-she-faces-enemies-who-want-her-weak-poor-and-self-destructive/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Tel Aviv, Tel Aviv, Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 2,
     "thermal_match_km": null
   },
@@ -1621,6 +2673,172 @@
     "thermal_match_km": null
   },
   {
+    "id": "gdelt_98e11fa3356b",
+    "title": "Trump intervention risks even greater disaster in cuba aid leader warns",
+    "conflict_name": "Sahel Insurgency",
+    "country": "Cuba",
+    "lat": 22.4175,
+    "lng": -83.6981,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "JOSE RAMON MACHADO VENTURA",
+      "CUBA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.newsweek.com/trump-intervention-risks-even-greater-disaster-in-cuba-aid-leader-warns-12864998",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Unconventional violence / assault near Pinar Del Rio, Pinar del RíCU, Cuba. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_cb7e2c4c3ba5",
+    "title": "Attacks yemen houthis injure civilians taiz clashes continue saudi led coalition",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Yemen",
+    "lat": 15.3547,
+    "lng": 44.2067,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "CIVILIAN",
+      "YEMEN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_5504e65ece70",
+    "title": "Israeli rabbi proposes horrific massacre french people drive islam out france",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "France",
+    "lat": 46,
+    "lng": 2,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "FRANCE",
+      "FRENCH"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.middleeasteye.net/news/israeli-rabbi-proposes-horrific-massacre-french-people-drive-islam-out-france",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Mass killings near France. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_bdd65786b84f",
+    "title": "Politics and diplomacy",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 32.0667,
+    "lng": 34.7667,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Tel Aviv, Tel Aviv, Israel. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_dabd977ad677",
+    "title": "Physical assault / armed attack — Israel",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 31.5,
+    "lng": 34.75,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "ISRAEL",
+      "INTELLIGENCE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/middle-east/article-919270",
+    "verification_tier": "CORROBORATED",
+    "summary": "Physical assault / armed attack near Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 10,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_5e27d06036de",
+    "title": "Police probe amaechi convoy attack warn against violence in rivers",
+    "conflict_name": "Sahel Insurgency",
+    "country": "Nigeria",
+    "lat": 4.75,
+    "lng": 6.8333,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "NIGERIA",
+      "GUNMEN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://punchng.com/police-probe-amaechi-convoy-attack-warn-against-violence-in-rivers/",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Rivers State, Rivers, Nigeria. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2344030d9793",
+    "title": "Attacks yemen houthis injure civilians taiz clashes continue saudi led coalition",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Saudi Arabia",
+    "lat": 25.7256,
+    "lng": 49.4284,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "SAUDI",
+      "YEMEN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.middleeasteye.net/news/attacks-yemen-houthis-injure-civilians-taiz-clashes-continue-saudi-led-coalition",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Shedgum, Ash Sharqiyah, Saudi Arabia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_7860faa4ef76",
+    "title": "Police kill bus driver after 2 hour expressway chase",
+    "conflict_name": "Myanmar Civil Conflict",
+    "country": "United States",
+    "lat": 32.9866,
+    "lng": -83.6487,
+    "timestamp": "2026-12-24T13:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "K. SHANMUGAM"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.newser.com/story/402217/police-kill-bus-driver-after-2-hour-expressway-chase.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Small arms & light weapons engagement near Georgia, United States. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
     "id": "gdelt_a34380cb289c",
     "title": "Turkmenistan winter aid to ukraine",
     "conflict_name": "Ukraine–Russia Front",
@@ -1638,26 +2856,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Humanitarian aid operation near Ukraine. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_e2d76ca1f06a",
-    "title": "Biggest supermoon of 2026 dazzles skywatchers as decembers full cold moon lights up the night photos",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.5,
-    "lng": 34.75,
-    "timestamp": "2026-12-24T13:00:00Z",
-    "event_type": "battle",
-    "actors": [
-      "LOS ANGELES"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.space.com/stargazing/biggest-supermoon-of-2026-dazzles-skywatchers-as-decembers-full-cold-moon-lights-up-the-night-photos",
-    "verification_tier": "CORROBORATED",
-    "summary": "Small arms & light weapons engagement near Israel. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 10,
     "thermal_match_km": null
   },
   {
@@ -1703,47 +2901,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_e22eb4b73696",
-    "title": "Saudi arabia intercepts houthi missile shoots down 4 drones",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Saudi Arabia",
-    "lat": 25.7256,
-    "lng": 49.4284,
-    "timestamp": "2026-12-24T12:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "SAUDI ARABIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.samaa.tv/2087362817-saudi-arabia-intercepts-houthi-missile-shoots-down-4-drones",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Shedgum, Ash Sharqiyah, Saudi Arabia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_64b69f3be380",
-    "title": "One million trapped by fighting in yemens taiz says un chief",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 15.3547,
-    "lng": 44.2067,
-    "timestamp": "2026-12-24T12:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "THE UN",
-      "CIVILIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thenationalnews.com/news/mena/2026/12/24/one-million-trapped-by-fighting-in-yemens-taiz-says-un-chief/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_65b154867932",
     "title": "During the holidays electricity reaches 7 non electrified houses in moldova for the first time the intelligent energy association ",
     "conflict_name": "Ukraine–Russia Front",
@@ -1762,27 +2919,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Conventional military clash near Moldova. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_527965f895af",
-    "title": "2026 man of the year maj gen antonio aguto",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 50.4333,
-    "lng": 30.5167,
-    "timestamp": "2026-12-24T12:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "COMMANDER",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://freebeacon.com/men-of-the-year/2026-man-of-the-year-maj-gen-antonio-aguto/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
     "thermal_match_km": null
   },
   {
@@ -1931,27 +3067,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_95219f5c146a",
-    "title": "Artillery & tank bombardment — Kremlin, Moskva, Russia",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 55.7522,
-    "lng": 37.6156,
-    "timestamp": "2026-12-24T12:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "UKRAINE",
-      "RUSSIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://el-balad.com/17078818",
-    "verification_tier": "CORROBORATED",
-    "summary": "Artillery & tank bombardment near Kremlin, Moskva, Russia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 8,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_3df16090acaa",
     "title": "Aerial / missile / drone strike — United States",
     "conflict_name": "Global Flashpoints",
@@ -1972,23 +3087,459 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_d1e4297d86f6",
-    "title": "85b9b bomb kills 10 people at a funeral gathering in northwestern pakistan",
+    "id": "gdelt_962f92d4874d",
+    "title": "Aerial / missile / drone strike — Islamabad, Islamabad, Pakistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Pakistan",
+    "lat": 33.7,
+    "lng": 73.1667,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "KABUL",
+      "PAKISTAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/international/article-919210",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Aerial / missile / drone strike near Islamabad, Islamabad, Pakistan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_11ce8c117af0",
+    "title": "B46b21dc89664e849960dfb8b40acfab",
+    "conflict_name": "Global Flashpoints",
+    "country": "Pakistan",
+    "lat": 33.7,
+    "lng": 73.1667,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "POLICE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://english.news.cn/asiapacific/20261224/b46b21dc89664e849960dfb8b40acfab/c.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Territorial occupation / incursion near Islamabad, Islamabad, Pakistan. Tracked across 2 source(s) / 30 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2c47e212a161",
+    "title": "Rights group documents 681 houthi violations 21 civilian deaths taiz",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Yemen",
+    "lat": 15.9995,
+    "lng": 43.1983,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "RESIDENTS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://middle-east-online.com/en/rights-group-documents-681-houthi-violations-21-civilian-deaths-taiz",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Abduction / hostage taking near Kahlan, ?ajjah, Yemen. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_f996457bbbc1",
+    "title": "Russian strikes ukraine christmas truce deaths",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 55.7522,
+    "lng": 37.6156,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "INTERIOR MINIST"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.latintimes.com/russian-strikes-ukraine-christmas-truce-deaths-603367",
+    "verification_tier": "CORROBORATED",
+    "summary": "Unconventional violence / assault near Moscow, Moskva, Russia. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 13,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_8cf562cd78fa",
+    "title": "Impose blockade / restrict movement — Beirut, Beyrouth, Lebanon",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Lebanon",
+    "lat": 33.8719,
+    "lng": 35.5097,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "IRAN",
+      "BEIRUT"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/middle-east/article-919220",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Impose blockade / restrict movement near Beirut, Beyrouth, Lebanon. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_cae1f30930be",
+    "title": "941aa76b2c2a459bb444f7af25c3e916",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 31.5,
+    "lng": 34.75,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "ISRAEL"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
+    "verification_tier": "CORROBORATED",
+    "summary": "Artillery & tank bombardment near Israel. Tracked across 2 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_a6568af1b5e9",
+    "title": "941aa76b2c2a459bb444f7af25c3e916",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Iran",
+    "lat": 35.75,
+    "lng": 51.5148,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "ISRAEL",
+      "TEHRAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Tehran, Tehran, Iran. Tracked across 2 source(s) / 16 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_dfa2e0b3e410",
+    "title": "Conventional military clash — United States",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "United States",
+    "lat": 39.8282,
+    "lng": -98.5795,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "ISRAELI",
+      "JEWISH"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/diaspora/article-919213",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near United States. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_912a2542148c",
+    "title": "Sanaa camp explosion 19 killed children",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Yemen",
+    "lat": 15.6333,
+    "lng": 44.1667,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "GOVERNMENT FORCES"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.latintimes.com/sanaa-camp-explosion-19-killed-children-603345",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Artillery & tank bombardment near Bani Al-Harith, Sana', Yemen. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_962edc83ec65",
+    "title": "Sanaa camp explosion 19 killed children",
+    "conflict_name": "Red Sea & Yemen Maritime",
+    "country": "Yemen",
+    "lat": 14.5427,
+    "lng": 44.4051,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "GOVERNMENT FORCES",
+      "YEMEN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.latintimes.com/sanaa-camp-explosion-19-killed-children-603345",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Artillery & tank bombardment near Dhamar, Dhamar, Yemen. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_e8ee3d1f4484",
+    "title": "How online scams grew into the world s most profitable crime",
+    "conflict_name": "Myanmar Civil Conflict",
+    "country": "Thailand",
+    "lat": 15,
+    "lng": 100,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "MYANMAR",
+      "CHINA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.hindustantimes.com/world-news/how-online-scams-grew-into-the-world-s-most-profitable-crime-101798099281941.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Territorial occupation / incursion near Thailand. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_0de2ac49897b",
+    "title": "Aerial / missile / drone strike — Kabul, Kabol, Afghanistan",
+    "conflict_name": "Global Flashpoints",
+    "country": "Afghanistan",
+    "lat": 34.5167,
+    "lng": 69.1833,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "PAKISTANI",
+      "CIVILIAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/international/article-919210",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Aerial / missile / drone strike near Kabul, Kabol, Afghanistan. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_1334fbe41dad",
+    "title": "Abduction / hostage taking — Gaza City, Israel (general), Israel",
+    "conflict_name": "Gaza & Levant Theater",
+    "country": "Israel",
+    "lat": 31.4167,
+    "lng": 34.3333,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "HAMAS"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "http://www.jpost.com/israel-news/defense-news/article-919207",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Abduction / hostage taking near Gaza City, Israel (general), Israel. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_c2c1bd028ea0",
+    "title": "Bomb kills 10 people at a funeral gathering in northwestern pakistan",
     "conflict_name": "Global Flashpoints",
     "country": "Pakistan",
     "lat": 31.8327,
     "lng": 70.9024,
-    "timestamp": "2026-12-24T11:00:00Z",
+    "timestamp": "2026-12-24T09:15:00Z",
     "event_type": "airstrike",
     "actors": [
-      "SUICIDE BOMBER"
+      "SUICIDE BOMBER",
+      "PAKISTAN"
     ],
     "fatalities_est": 0,
     "source": "GDELT",
-    "source_url": "https://www.wral.com/news/ap/85b9b-bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan/",
+    "source_url": "https://www.brandonsun.com/world/2026/12/24/bomb-kills-10-people-at-a-funeral-gathering-in-northwestern-pakistan",
     "verification_tier": "UNVERIFIED",
-    "summary": "Bombing / explosive strike near Dera Ismail Khan, North-West Frontier, Pakistan. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "summary": "Bombing / explosive strike near Dera Ismail Khan, North-West Frontier, Pakistan. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_76f282197824",
+    "title": "Why i find little comfort in the christmas truce in ukraine",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 48.5,
+    "lng": 38.5,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "RUSSIAN",
+      "UKRAINE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Donbas, Ukraine (general), Ukraine. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_469b1880fc5a",
+    "title": "Singaporean jailed for fighting in ukraine first charged under penal code section 125",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 49,
+    "lng": 32,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "SINGAPORE",
+      "UKRAINE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/singaporean-jailed-for-fighting-in-ukraine-first-charged-under-penal-code-section-125",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_aa5bf770a0f9",
+    "title": "Whats an fp 7 ukraines first indigenously produced ballistic missile",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 50.4333,
+    "lng": 30.5167,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "UKRAINIAN",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
+    "verification_tier": "CORROBORATED",
+    "summary": "Conventional military clash near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 3,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_6c5e860cb103",
+    "title": "Why i find little comfort in the christmas truce in ukraine",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 43.5992,
+    "lng": 39.7257,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "UKRAINE",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near Sochi, Krasnodarskiy Kray, Russia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_2b7950b9572e",
+    "title": "Artillery & tank bombardment — Russia",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Russia",
+    "lat": 60,
+    "lng": 100,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "airstrike",
+    "actors": [
+      "UKRAINE",
+      "A US"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.kyivpost.com/post/93643",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Artillery & tank bombardment near Russia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_58cc8dd5d44e",
+    "title": "941aa76b2c2a459bb444f7af25c3e916",
+    "conflict_name": "Global Flashpoints",
+    "country": "United States",
+    "lat": 39.8282,
+    "lng": -98.5795,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "battle",
+    "actors": [
+      "UNITED STATES",
+      "IRAN"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://english.news.cn/20261224/941aa76b2c2a459bb444f7af25c3e916/c.html",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Conventional military clash near United States. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 2,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_d8b02c3bc8f9",
+    "title": "Military protection / peacekeeping — Kyiv, Kyyiv, Misto, Ukraine",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "Ukraine",
+    "lat": 50.4333,
+    "lng": 30.5167,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "UNITED STATES",
+      "RUSSIA"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.kyivpost.com/post/93831",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Military protection / peacekeeping near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
+    "thermal_match_km": null
+  },
+  {
+    "id": "gdelt_b8f36d93ffcc",
+    "title": "Military protection / peacekeeping — Washington, District of Columbia, United States",
+    "conflict_name": "Ukraine–Russia Front",
+    "country": "United States",
+    "lat": 38.8951,
+    "lng": -77.0364,
+    "timestamp": "2026-12-24T09:15:00Z",
+    "event_type": "humanitarian",
+    "actors": [
+      "UNITED STATES",
+      "UKRAINE"
+    ],
+    "fatalities_est": 0,
+    "source": "GDELT",
+    "source_url": "https://www.kyivpost.com/post/93831",
+    "verification_tier": "UNVERIFIED",
+    "summary": "Military protection / peacekeeping near Washington, District of Columbia, United States. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
+    "corroborating_domains": 1,
     "thermal_match_km": null
   },
   {
@@ -2029,26 +3580,6 @@
     "source_url": "https://www.nigerianeye.com/2026/12/2027-amaechi-escapes-alleged-gunmen.html",
     "verification_tier": "UNVERIFIED",
     "summary": "Small arms & light weapons engagement near Port Harcourt, Rivers, Nigeria. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ba0be0014b5d",
-    "title": "2027 amaechi escapes alleged gunmen",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 4.75,
-    "lng": 6.8333,
-    "timestamp": "2026-12-24T09:00:00Z",
-    "event_type": "battle",
-    "actors": [
-      "JOURNALIST"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.nigerianeye.com/2026/12/2027-amaechi-escapes-alleged-gunmen.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Rivers State, Rivers, Nigeria. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
     "thermal_match_km": null
   },
@@ -2198,27 +3729,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_61b9bd035950",
-    "title": "Finland shoots down suspected drone from russia as nato security concerns intensify",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 49,
-    "lng": 32,
-    "timestamp": "2026-12-24T08:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "FINLAND",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thenews.com.pk/latest/1428856-finland-shoots-down-suspected-drone-from-russia-as-nato-security-concerns-intensify",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_21b4695031ae",
     "title": "Oil prices drop as supply fears recede after trump rules out immediate",
     "conflict_name": "Red Sea & Yemen Maritime",
@@ -2240,26 +3750,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_c68243f6629b",
-    "title": "Israeli forces detain 4 palestinians in west bank raids near tulkarm",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.4167,
-    "lng": 34.3333,
-    "timestamp": "2026-12-24T08:45:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "ISRAELI"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.arabnews.com/middle-east/israeli-forces-detain-4-palestinians-in-west-bank-raids-near-tulkarm-3017613",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Gaza, Israel (general), Israel. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_697019c506f1",
     "title": "Trump denies plans to strike iran after meeting with eisenkot",
     "conflict_name": "Gaza & Levant Theater",
@@ -2278,27 +3768,6 @@
     "verification_tier": "CORROBORATED",
     "summary": "Conventional military clash near Gaza, Israel (general), Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 3,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2a613339fac7",
-    "title": "Trump denies plans to strike iran after meeting with eisenkot",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Iran",
-    "lat": 35.75,
-    "lng": 51.5148,
-    "timestamp": "2026-12-24T08:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "ISRAEL",
-      "IRAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://jowhar.com/trump-denies-plans-to-strike-iran-after-meeting-with-eisenkot/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Tehran, Tehran, Iran. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
     "thermal_match_km": null
   },
   {
@@ -2875,27 +4344,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_c8901b905a4b",
-    "title": "Serbia u s appears to incite hostility to russia",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 49,
-    "lng": 32,
-    "timestamp": "2026-12-24T04:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "RUSSIA",
-      "BUSINESS"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.moonofalabama.org/2026/12/serbia-u-s-appears-to-incite-hostility-to-russia.html/comment-page-2",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Ukraine. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_b9a170ad2f07",
     "title": "Finland shoots down flying object probes suspected airspace violation",
     "conflict_name": "Ukraine–Russia Front",
@@ -3306,26 +4754,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_8ba842fa33ff",
-    "title": "Afghan forces carry out strikes in pakistan",
-    "conflict_name": "Global Flashpoints",
-    "country": "Pakistan",
-    "lat": 33.7,
-    "lng": 73.1667,
-    "timestamp": "2026-12-24T01:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "PAKISTAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.illawarramercury.com.au/story/9413910/afghan-forces-carry-out-strikes-in-pakistan/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Islamabad, Islamabad, Pakistan. Tracked across 2 source(s) / 20 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_5ee93a6d9c89",
     "title": "Israeli defense chief seeks prosecution of netanyahu",
     "conflict_name": "Gaza & Levant Theater",
@@ -3343,27 +4771,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Impose blockade / restrict movement near Tel Aviv, Tel Aviv, Israel. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_0ee4aebae98f",
-    "title": "If lebanon cannot enforce its laws it should trigger the sovereignty initiative",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Lebanon",
-    "lat": 33.8719,
-    "lng": 35.5097,
-    "timestamp": "2026-12-24T00:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "GOVERNMENT",
-      "BEIRUT"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://yalibnan.com/2026/12/24/if-lebanon-cannot-enforce-its-laws-it-should-trigger-the-sovereignty-initiative/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Impose blockade / restrict movement near Beirut, Beyrouth, Lebanon. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
     "thermal_match_km": null
   },
   {
@@ -3405,26 +4812,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Aerial / missile / drone strike near Washington, District of Columbia, United States. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_92aa87d6cd1c",
-    "title": "Us says it disabled ship that tried to violate iran ports blockade",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.5,
-    "lng": 34.75,
-    "timestamp": "2026-12-24T00:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "AMERICAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.hellenicshippingnews.com/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade/",
-    "verification_tier": "CORROBORATED",
-    "summary": "Aerial / missile / drone strike near Israel. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
     "thermal_match_km": null
   },
   {
@@ -3799,27 +5186,6 @@
     "thermal_match_km": null
   },
   {
-    "id": "gdelt_a0cc3be4f698",
-    "title": "20 killed as russia launches over 80 missiles 200 drones at ukraine before christmas ceasefire",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 55.7522,
-    "lng": 37.6156,
-    "timestamp": "2026-12-23T23:00:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIAN",
-      "MILITARY"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.hindustantimes.com/world-news/20-killed-as-russia-launches-over-80-missiles-200-drones-at-ukraine-before-christmas-ceasefire-101798061512571.html",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Kremlin, Moskva, Russia. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 13,
-    "thermal_match_km": null
-  },
-  {
     "id": "gdelt_5702ff8c2bb1",
     "title": "Russian attacks kill 19 in ukraine before christmas ceasefire",
     "conflict_name": "Ukraine–Russia Front",
@@ -3838,27 +5204,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Conventional military clash near Zelenskiy, Astrakhanskaya Oblast', Russia. Tracked across 1 source(s) / 7 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_1216a3e40c9e",
-    "title": "Russian attacks kill 19 in ukraine before christmas ceasefire",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 50.4333,
-    "lng": 30.5167,
-    "timestamp": "2026-12-23T23:00:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "UKRAINE",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.staradvertiser.com/2026/12/23/breaking-news/russian-attacks-kill-19-in-ukraine-before-christmas-ceasefire/",
-    "verification_tier": "CORROBORATED",
-    "summary": "Artillery & tank bombardment near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
     "thermal_match_km": null
   },
   {
@@ -11011,1352 +12356,6 @@
     "verification_tier": "UNVERIFIED",
     "summary": "Artillery & tank bombardment near Ali Al Salem Air Base, Kuwait (general), Kuwait. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
     "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_3bce169bf0fb",
-    "title": "Hezbollahs protests grow as lebanon israel push disarmament",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Lebanon",
-    "lat": 33.8719,
-    "lng": 35.5097,
-    "timestamp": "2026-12-22T17:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "LEBANON"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.dw.com/en/hezbollahs-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Beirut, Beyrouth, Lebanon. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_d70fcf983450",
-    "title": "Christmas meals navy iran war",
-    "conflict_name": "Global Flashpoints",
-    "country": "Iran",
-    "lat": 32,
-    "lng": 53,
-    "timestamp": "2026-12-22T17:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MARINES",
-      "THE US"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.stripes.com/branches/navy/2026-12-22/christmas-meals-navy-iran-war-23832212.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Aerial / missile / drone strike near Iran. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ea6124c3b2fb",
-    "title": "Article71846424.ece",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Germany",
-    "lat": 51.5,
-    "lng": 10.5,
-    "timestamp": "2026-12-22T17:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIAN",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Germany. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_8337ecb76582",
-    "title": "Zelenskiy claims first successful strike using ukrainian made ballistic missile",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 49,
-    "lng": 32,
-    "timestamp": "2026-12-22T17:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "UKRAINE",
-      "UKRAINIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.breakingnews.ie/world/zelenskiy-claims-first-successful-strike-using-ukrainian-made-ballistic-missile-1537071353.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Ukraine. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2b7346f67620",
-    "title": "Airlines threaten to blacklist unruly passengers reject blame for most flight delays",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 5.3806,
-    "lng": 7.8899,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "LAGOS"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.premiumtimesng.com/news/top-news/934156-airlines-threaten-to-blacklist-unruly-passengers-reject-blame-for-most-flight-delays.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Unconventional violence / assault near Ibom, Abia, Nigeria. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_cd33dab17af4",
-    "title": "Airlines threaten to blacklist unruly passengers reject blame for most flight delays",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 6.4531,
-    "lng": 3.3958,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "NIGERIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.premiumtimesng.com/news/top-news/934156-airlines-threaten-to-blacklist-unruly-passengers-reject-blame-for-most-flight-delays.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Unconventional violence / assault near Lagos, Lagos, Nigeria. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_5bb40d13b7f1",
-    "title": "After abuja nigeria moves to turn amr commitments into action",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 9.0833,
-    "lng": 7.5333,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "AFRICA",
-      "NIGERIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://who-africa.africa-newsroom.com/press/after-abuja-nigeria-moves-to-turn-amr-commitments-into-action",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Territorial occupation / incursion near Abuja, Abuja Federal Capital Territory, Nigeria. Tracked across 1 source(s) / 7 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_33a2f67451dc",
-    "title": "Another mobile phone found prison cell.",
-    "conflict_name": "Global Flashpoints",
-    "country": "Malta",
-    "lat": 35.9167,
-    "lng": 14.4333,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MALTA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://timesofmalta.com/article/another-mobile-phone-found-prison-cell.1138959",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Bombing / explosive strike near Malta. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f9169b886d0f",
-    "title": "Article71846214.ece",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 10.9333,
-    "lng": 5.5167,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "NIGER",
-      "NIGER"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thehindu.com/news/international/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks/article71846214.ece",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Abduction / hostage taking near Kadago, Nigeria (general), Nigeria. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_3ed88f7a0a04",
-    "title": "US Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Romania",
-    "lat": 46,
-    "lng": 25,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "RUSSIAN",
-      "ROMANIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://oilprice.com/Geopolitics/Europe/US-Intelligence-Links-Russia-to-Deadly-Blasts-at-Major-European-TNT-Plant.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Romania. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_7a8c3c9078db",
-    "title": "Not ukraine news french company",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 59.8944,
-    "lng": 30.2642,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIAN",
-      "KYIV"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.aol.co.uk/articles/not-ukraine-news-french-company-153656000.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Aerial / missile / drone strike near Saint Petersburg, Sankt-Peterburg, Russia. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_7382dafadba7",
-    "title": "Troops repel ambush kill 14 terrorists in adamawa official",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 11.8464,
-    "lng": 13.1603,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "TERRORIST",
-      "NIGERIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.premiumtimesng.com/news/top-news/934187-troops-repel-ambush-kill-14-terrorists-in-adamawa-official.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Maiduguri, Borno, Nigeria. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2357c62092d6",
-    "title": "Heres why swat team responded lebanon apartment complex",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "United States",
-    "lat": 35.7449,
-    "lng": -86.7489,
-    "timestamp": "2026-12-22T16:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "TENNESSEE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.wsmv.com/2026/12/22/heres-why-swat-team-responded-lebanon-apartment-complex/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Assassination near Tennessee, United States. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_a626e0b2ee24",
-    "title": "Zelenskyy ukraine fp 7 ballistic missile strike",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Poland",
-    "lat": 52,
-    "lng": 20,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MANUFACTURER"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.inquisitr.com/zelenskyy-ukraine-fp-7-ballistic-missile-strike/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Poland. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2aac35c0f7dc",
-    "title": "Territorial occupation / incursion — Beijing, Beijing, China",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "China",
-    "lat": 39.9289,
-    "lng": 116.388,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "CHINA",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.kyivpost.com/post/93678",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Territorial occupation / incursion near Beijing, Beijing, China. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_e774d804e9af",
-    "title": "Kushner ukraine guarantee europe russia deal",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Sweden",
-    "lat": 62,
-    "lng": 15,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "SWEDEN",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.inquisitr.com/kushner-ukraine-guarantee-europe-russia-deal/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Sweden. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_d19a28618f86",
-    "title": "Yemeni forces carry out over 1000 operations against houthi targets says military spokesperson",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 15.6333,
-    "lng": 44.1667,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MILITIA",
-      "YEMEN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Bani Al-Harith, Sana', Yemen. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_3083877f743a",
-    "title": "Yemeni forces carry out over 1000 operations against houthi targets says military spokesperson",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 14.5427,
-    "lng": 44.4051,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MILITIA",
-      "YEMEN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Dhamar, Dhamar, Yemen. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ca11bf32ede7",
-    "title": "Yemeni forces carry out over 1000 operations against houthi targets says military spokesperson",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 14.5427,
-    "lng": 44.4051,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "MILITIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Dhamar, Dhamar, Yemen. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_738499095bec",
-    "title": "Yemeni forces carry out over 1000 operations against houthi targets says military spokesperson",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 15.461,
-    "lng": 45.3253,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "MILITIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.arabnews.com/middle-east/yemeni-forces-carry-out-over-1000-operations-against-houthi-targets-says-military-spokesperson-3017413",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Marib, Ma'rib, Yemen. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_0d72ac3c6a7a",
-    "title": "Us veterans help ukrainian military transition to western standards",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 49.8407,
-    "lng": 24.0305,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "UKRAINIAN",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.voanews.com/a/us-veterans-help-ukrainian-military-transition-to-western-standards/8238378.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Lviv, L'vivs'ka Oblast', Ukraine. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_80f5c7cd9c38",
-    "title": "Trump to meet israels new prime minister eisenkot in florida and other mideast news",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Yemen",
-    "lat": 15.3547,
-    "lng": 44.2067,
-    "timestamp": "2026-12-22T15:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "SANAA",
-      "HEALTH MINIST"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.nydailynews.com/2026/12/22/trump-to-meet-israels-new-prime-minister-eisenkot-in-florida-and-other-mideast-news/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Sanaa, Sana', Yemen. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_08d0470d78b3",
-    "title": ".richard hammonds worrying health battle divorce",
-    "conflict_name": "Global Flashpoints",
-    "country": "United Kingdom",
-    "lat": 51.7823,
-    "lng": -1.314,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "UNITED KINGDOM"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.witneygazette.co.uk/news/26838960.richard-hammonds-worrying-health-battle-divorce/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Oxfordshire, Oxfordshire, United Kingdom. Tracked across 2 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_73a6f577a28e",
-    "title": "Aipac democrats congress israel military aid",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "United States",
-    "lat": 27.8333,
-    "lng": -81.717,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "ISRAEL"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thenation.com/article/politics/aipac-democrats-congress-israel-military-aid/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Territorial occupation / incursion near Florida, United States. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f09e4692e90d",
-    "title": "Boyfriend Citibank boss 43 bludgeoned death London apartment appears court charged murder extradited Kenya",
-    "conflict_name": "Horn of Africa / Somalia",
-    "country": "Kenya",
-    "lat": 1,
-    "lng": 38,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "UNITED KINGDOM",
-      "KENYA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.dailymail.com/news/article-16388341/Boyfriend-Citibank-boss-43-bludgeoned-death-London-apartment-appears-court-charged-murder-extradited-Kenya.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Kenya. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_39667127162e",
-    "title": "Israel camp settlers",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "West Bank",
-    "lat": 31.9026,
-    "lng": 35.1955,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "ISRAEL",
-      "WEST BANK"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.rte.ie/news/middle-east/2026/1222/1603788-israel-camp-settlers/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Ramallah, West Bank (general), West Bank. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_307a4949cbf8",
-    "title": "Gunmen kill 24 abduct at least 40 in northern nigeria attacks",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Nigeria",
-    "lat": 10,
-    "lng": 8,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "GUNMEN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://kathmandupost.com/world/2026/12/22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Nigeria. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f6e78979d334",
-    "title": "Russia sends ukraine dossier german chancellery",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 46.4639,
-    "lng": 30.7386,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "ODESA",
-      "TRADE UNION"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.ibtimes.co.uk/russia-sends-ukraine-dossier-german-chancellery-1840361",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Odesa, Odes'ka Oblast, Ukraine. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ae5afea0708d",
-    "title": "Former news5 meteorologist helps inspire colorado musicians song about hope winter",
-    "conflict_name": "Global Flashpoints",
-    "country": "United States",
-    "lat": 39.0646,
-    "lng": -105.327,
-    "timestamp": "2026-12-22T14:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "COLORADO"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.koaa.com/news/local-news/former-news5-meteorologist-helps-inspire-colorado-musicians-song-about-hope-winter",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Territorial occupation / incursion near Colorado, United States. Tracked across 2 source(s) / 11 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_04f16a401a57",
-    "title": "Measles roars back richer nations",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Romania",
-    "lat": 44.4333,
-    "lng": 26.1,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "ROMANIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.aol.com/articles/measles-roars-back-richer-nations-110534000.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Bucharest, Bucuresti, Romania. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_d8ac5bc0e7d4",
-    "title": "Poland arrests four nationals over alleged sabotage activities on behalf of russian military intelligence",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Poland",
-    "lat": 52.25,
-    "lng": 21,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "UKRAINIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.newdelhitimes.com/poland-arrests-four-nationals-over-alleged-sabotage-activities-on-behalf-of-russian-military-intelligence/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Warsaw, (PL67), Poland. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_3650b4f8acdf",
-    "title": "School bomb shelter in ukraine 9.",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 49.9808,
-    "lng": 36.2527,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "UNICEF",
-      "SCHOOL"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.cbc.ca/news/canada/british-columbia/school-bomb-shelter-in-ukraine-9.7471220",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Aerial / missile / drone strike near Kharkiv, Kharkivs'ka Oblast', Ukraine. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_cd798b9eb0c9",
-    "title": "Trump eisenkot meeting",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Syria",
-    "lat": 32.9049,
-    "lng": 35.8072,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "ISRAEL"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bostonherald.com/2026/12/22/trump-eisenkot-meeting/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Golan Heights, Syria (general), Syria. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2d4204fd98ec",
-    "title": "French foreign minister jean noel barrot visits gaza calls for permanent humanitarian access",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "France",
-    "lat": 46.1026,
-    "lng": 2.7684,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "ISRAELI",
-      "FRENCH"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.newdelhitimes.com/french-foreign-minister-jean-noel-barrot-visits-gaza-calls-for-permanent-humanitarian-access/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Humanitarian aid operation near Barrot, Auvergne, France. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_70582fbf05ec",
-    "title": "Iran us drone strike iraq",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Iraq",
-    "lat": 33.2669,
-    "lng": 44.5794,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "ISRAEL",
-      "IRAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bostonherald.com/2026/12/22/iran-us-drone-strike-iraq/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Mizban, Baghdad, Iraq. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_a1076b654a94",
-    "title": "French foreign minister jean noel barrot visits gaza calls for permanent humanitarian access",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.7883,
-    "lng": 35.1906,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "ISRAEL",
-      "JEWISH"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.newdelhitimes.com/french-foreign-minister-jean-noel-barrot-visits-gaza-calls-for-permanent-humanitarian-access/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Givat Shaul, Yerushalayim, Israel. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_400802894552",
-    "title": "Iran us drone strike iraq",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Iran",
-    "lat": 33.2745,
-    "lng": 50.3911,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "ISRAEL",
-      "MILITARY BASE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bostonherald.com/2026/12/22/iran-us-drone-strike-iraq/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Safadasht, Esfahan, Iran. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f4f330ec8186",
-    "title": "Gazas board of peace ceasefire process stalls amid political deadlock",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Israel",
-    "lat": 31.4167,
-    "lng": 34.3333,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "ISRAEL",
-      "MILITANT"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.dw.com/en/gazas-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Gaza City, Israel (general), Israel. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2a4f8d567405",
-    "title": "Article71844995.ece",
-    "conflict_name": "Global Flashpoints",
-    "country": "India",
-    "lat": 17.7,
-    "lng": 83.3,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "NAVY"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.thehindubusinessline.com/economy/logistics/def-ministry-inks-440-cr-deal-with-bel-to-equip-navy-warships-with-protection-shakti-ew-systems/article71844995.ece",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Artillery & tank bombardment near Visakhapatnam, Andhra Pradesh, India. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_a44dfe1f51fc",
-    "title": "Eisenkot trump meeting to focus on iran saudi relations israel aid cbn",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Mozambique",
-    "lat": -12.9608,
-    "lng": 40.5078,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "MOZAMBIQUE",
-      "CHRISTIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://news.crossmap.com/2026/12/22/eisenkot-trump-meeting-to-focus-on-iran-saudi-relations-israel-aid-cbn/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Pemba, Cabo Delgado, Mozambique. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2b502d1bb17f",
-    "title": "Eisenkot trump meeting to focus on iran saudi relations israel aid cbn",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Australia",
-    "lat": -25,
-    "lng": 135,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "MOZAMBIQUE",
-      "CHRISTIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://news.crossmap.com/2026/12/22/eisenkot-trump-meeting-to-focus-on-iran-saudi-relations-israel-aid-cbn/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Australia. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_057b08a4b6d2",
-    "title": "Iran us drone strike iraq",
-    "conflict_name": "Global Flashpoints",
-    "country": "Iraq",
-    "lat": 33.3386,
-    "lng": 44.3939,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "PROTESTER",
-      "COMMANDER"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bostonherald.com/2026/12/22/iran-us-drone-strike-iraq/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Aerial / missile / drone strike near Baghdad, Baghdad, Iraq. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_9012be178c98",
-    "title": "Drowning them in the dnieper which bridges will the russians destroy zaporizhia surrounded setting up a new front in transnistria",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 47.5673,
-    "lng": 35.7857,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "RUSSIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bankingnews.gr/diethni/articles/918687/drowning-them-in-the-dnieper-which-bridges-will-the-russians-destroy-zaporizhia-surrounded-setting-up-a-new-front-in-transnistria",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Orikhiv, Zaporiz'ka Oblast', Ukraine. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_46ac28a48732",
-    "title": "Cbc news reports air canada and its flight attendants reached a tentative deal to end their strike while the trump administration ",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "United States",
-    "lat": 38.8951,
-    "lng": -77.0364,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIA",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://newsroomamerica.com/a/7R4cSGOPniHJMbh2J5UNLVSJ9d/cbc_news_reports_air_canada_and_its_flight_attendants_reached_a_tentative_deal_to_end_their_strike_while_the_trump_administration_sanctioned_a_canadian_judge_on_the_international_criminal_court.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Washington, District of Columbia, United States. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_db2d7e26557b",
-    "title": "Drowning them in the dnieper which bridges will the russians destroy zaporizhia surrounded setting up a new front in transnistria",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 48.567,
-    "lng": 39.3171,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "thermal",
-    "actors": [
-      "RUSSIAN",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bankingnews.gr/diethni/articles/918687/drowning-them-in-the-dnieper-which-bridges-will-the-russians-destroy-zaporizhia-surrounded-setting-up-a-new-front-in-transnistria",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Luhansk, Luhans'ka Oblast', Ukraine. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_9f2b248f7307",
-    "title": "Cbc news reports air canada and its flight attendants reached a tentative deal to end their strike while the trump administration ",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Canada",
-    "lat": 43.6667,
-    "lng": -79.4167,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "RUSSIA",
-      "UKRAINE"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://newsroomamerica.com/a/7R4cSGOPniHJMbh2J5UNLVSJ9d/cbc_news_reports_air_canada_and_its_flight_attendants_reached_a_tentative_deal_to_end_their_strike_while_the_trump_administration_sanctioned_a_canadian_judge_on_the_international_criminal_court.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Toronto, Ontario, Canada. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_5a841e14448e",
-    "title": "Yemens houthis say 13 killed saudi strike sanaa outskirts",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Saudi Arabia",
-    "lat": 25,
-    "lng": 45,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "SAUDI",
-      "NATIONALS"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-13-killed-saudi-strike-sanaa-outskirts",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Saudi Arabia. Tracked across 1 source(s) / 3 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2cffdfb9a9d5",
-    "title": "Serbian minister claims intelligence services behind campaign to hurt russia ties",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 44.8186,
-    "lng": 20.4681,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "INTELLIGENCE SERVICE",
-      "MINISTER WITHOUT PORTFOLIO"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bankingnews.gr/diethni/articles/918688/serbian-minister-claims-intelligence-services-behind-campaign-to-hurt-russia-ties",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Belgrade, Serbia (general),. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_c2cd1fa588ca",
-    "title": "Serbian minister claims intelligence services behind campaign to hurt russia ties",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Serbia",
-    "lat": 44,
-    "lng": 21,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "INTELLIGENCE SERVICE",
-      "MINISTER WITHOUT PORTFOLIO"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bankingnews.gr/diethni/articles/918688/serbian-minister-claims-intelligence-services-behind-campaign-to-hurt-russia-ties",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Serbia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_b2d07d646c55",
-    "title": "Serbian minister claims intelligence services behind campaign to hurt russia ties",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Russia",
-    "lat": 55.7522,
-    "lng": 37.6156,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "INTELLIGENCE SERVICE",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bankingnews.gr/diethni/articles/918688/serbian-minister-claims-intelligence-services-behind-campaign-to-hurt-russia-ties",
-    "verification_tier": "CORROBORATED",
-    "summary": "Conventional military clash near Moscow, Moskva, Russia. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 3,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_33d34e5deef9",
-    "title": "Trump eisenkot meeting",
-    "conflict_name": "Gaza & Levant Theater",
-    "country": "Syria",
-    "lat": 33.5,
-    "lng": 36.3,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "SYRIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.bostonherald.com/2026/12/22/trump-eisenkot-meeting/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Damascus, Dimashq, Syria. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_23f2a5b3e2aa",
-    "title": "Zelenskiy names ambassadors major diplomatic",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Ukraine",
-    "lat": 50.4333,
-    "lng": 30.5167,
-    "timestamp": "2026-12-22T14:15:00Z",
-    "event_type": "battle",
-    "actors": [
-      "KYIV",
-      "JOE BIDEN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.aol.com/articles/zelenskiy-names-ambassadors-major-diplomatic-105617000.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Kyiv, Kyyiv, Misto, Ukraine. Tracked across 1 source(s) / 8 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_c801264ad200",
-    "title": "Nearly every state saw citizenship approvals fall sharply in 2026",
-    "conflict_name": "Sahel Insurgency",
-    "country": "United States",
-    "lat": 45.7326,
-    "lng": -93.9196,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "PRESIDENT",
-      "NIGERIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.kttn.com/nearly-every-state-saw-citizenship-approvals-fall-sharply-in-2026/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Impose blockade / restrict movement near Minnesota, United States. Tracked across 1 source(s) / 6 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_eff2edaac875",
-    "title": "Nato anti drone equipment romania black sea attacks",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Romania",
-    "lat": 46,
-    "lng": 25,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "GOVERNMENT",
-      "ROMANIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.ibtimes.co.uk/nato-anti-drone-equipment-romania-black-sea-attacks-1840289",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Small arms & light weapons engagement near Romania. Tracked across 1 source(s) / 5 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_7c70d9746b31",
-    "title": "Yemen icrc calls protection medical facilities hostilities strain hospitals",
-    "conflict_name": "Red Sea & Yemen Maritime",
-    "country": "Yemen",
-    "lat": 15.0584,
-    "lng": 43.2851,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "HOSPITAL",
-      "CIVILIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.icrc.org/en/news-release/yemen-icrc-calls-protection-medical-facilities-hostilities-strain-hospitals",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Bajil, Al ?udaydah, Yemen. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_9a51f86e25dd",
-    "title": "Iran blames us for rare drone strike in iraq that killed 3 iranians and an iraqi",
-    "conflict_name": "Global Flashpoints",
-    "country": "Iran",
-    "lat": 33.2745,
-    "lng": 50.3911,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "IRAN",
-      "KUWAIT"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.10news.com/us-news/iran-war/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Safadasht, Esfahan, Iran. Tracked across 2 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_32ce232800cc",
-    "title": "Iran blames us for rare drone strike in iraq that killed 3 iranians and an iraqi",
-    "conflict_name": "Global Flashpoints",
-    "country": "Kuwait",
-    "lat": 29.5,
-    "lng": 47.75,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "airstrike",
-    "actors": [
-      "IRAN",
-      "KUWAITI"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.10news.com/us-news/iran-war/iran-blames-us-for-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Kuwait. Tracked across 2 source(s) / 16 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 2,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_2fca92c1cc76",
-    "title": "Report violence spikes in pre2027 campaign season ordinary kenyans bear the cost",
-    "conflict_name": "Horn of Africa / Somalia",
-    "country": "Kenya",
-    "lat": -0.3786,
-    "lng": 37.5295,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "KENYA",
-      "JOURNALIST"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://kenya-today.com/report-violence-spikes-in-pre2027-campaign-season-ordinary-kenyans-bear-the-cost-46396/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Kanja, Eastern, Kenya. Tracked across 1 source(s) / 4 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_ceaa2f6701ff",
-    "title": "Nearly every state saw citizenship approvals fall sharply in 2026",
-    "conflict_name": "Sahel Insurgency",
-    "country": "United States",
-    "lat": 42.0046,
-    "lng": -93.214,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "NIGERIA",
-      "NIGERIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.kttn.com/nearly-every-state-saw-citizenship-approvals-fall-sharply-in-2026/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Impose blockade / restrict movement near Iowa, United States. Tracked across 1 source(s) / 2 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_280285698693",
-    "title": "Party resort pair sentenced death",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Thailand",
-    "lat": 15.6833,
-    "lng": 102.15,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "RUSSIA",
-      "THAILAND"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.mirror.co.uk/news/world-news/party-resort-pair-sentenced-death-38003362",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Physical assault / armed attack near Huai Yai, Thailand (general), Thailand. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_f7bced032c1f",
-    "title": "The general who came in from the cold will zaluzhny throw down the gauntlet to zelensky",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "United States",
-    "lat": 38.8951,
-    "lng": -77.0364,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "UKRAINE",
-      "RUSSIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "http://www.bignewsnetwork.com/news/279518653/the-general-who-came-in-from-the-cold-will-zaluzhny-throw-down-the-gauntlet-to-zelensky",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Washington, District of Columbia, United States. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_0b2a28dcc72a",
-    "title": "The general who came in from the cold will zaluzhny throw down the gauntlet to zelensky",
-    "conflict_name": "Ukraine–Russia Front",
-    "country": "Germany",
-    "lat": 51.5,
-    "lng": 10.5,
-    "timestamp": "2026-12-22T13:45:00Z",
-    "event_type": "battle",
-    "actors": [
-      "UKRAINE",
-      "VLADIMIR"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "http://www.bignewsnetwork.com/news/279518653/the-general-who-came-in-from-the-cold-will-zaluzhny-throw-down-the-gauntlet-to-zelensky",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Conventional military clash near Germany. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_a9eb5a879a39",
-    "title": "Chinakuri mine blast coal minister g kishan reddy writes to all cms seeks review of mine safety arrangements",
-    "conflict_name": "Myanmar Civil Conflict",
-    "country": "India",
-    "lat": 23.8,
-    "lng": 86.45,
-    "timestamp": "2026-12-22T12:30:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "AUSTRALIAN"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.moneycontrol.com/news/business/chinakuri-mine-blast-coal-minister-g-kishan-reddy-writes-to-all-cms-seeks-review-of-mine-safety-arrangements-14109483.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Humanitarian aid operation near Dhanbad, Jharkhand, India. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_da216b2b66c1",
-    "title": "Chinakuri mine blast coal minister g kishan reddy writes to all cms seeks review of mine safety arrangements",
-    "conflict_name": "Myanmar Civil Conflict",
-    "country": "Australia",
-    "lat": -25,
-    "lng": 135,
-    "timestamp": "2026-12-22T12:30:00Z",
-    "event_type": "humanitarian",
-    "actors": [
-      "AUSTRALIAN",
-      "AUSTRALIA"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.moneycontrol.com/news/business/chinakuri-mine-blast-coal-minister-g-kishan-reddy-writes-to-all-cms-seeks-review-of-mine-safety-arrangements-14109483.html",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Humanitarian aid operation near Australia. Tracked across 1 source(s) / 1 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
-    "thermal_match_km": null
-  },
-  {
-    "id": "gdelt_64d31bfecc7d",
-    "title": "Indonesias military justice law reform who commands justice by amriandie",
-    "conflict_name": "Sahel Insurgency",
-    "country": "Indonesia",
-    "lat": 2.354,
-    "lng": 99.0247,
-    "timestamp": "2026-12-22T12:30:00Z",
-    "event_type": "battle",
-    "actors": [
-      "CIVILIAN",
-      "MILITARY"
-    ],
-    "fatalities_est": 0,
-    "source": "GDELT",
-    "source_url": "https://www.opinionnigeria.com/indonesias-military-justice-law-reform-who-commands-justice-by-amriandie/",
-    "verification_tier": "UNVERIFIED",
-    "summary": "Unconventional violence / assault near Pasaribu, Sumatera Utara, Indonesia. Tracked across 1 source(s) / 10 article(s) via GDELT 2.0 live events stream.",
-    "corroborating_domains": 1,
     "thermal_match_km": null
   }
 ]
