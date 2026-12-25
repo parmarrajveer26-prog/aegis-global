@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T15:37:48.497Z",
+  "last_updated": "2026-12-25T21:11:23.060Z",
   "fallback_used": false,
   "total_events": 600,
   "counts_by_type": {
-    "battle": 317,
-    "airstrike": 168,
-    "thermal": 50,
-    "humanitarian": 65
+    "battle": 318,
+    "airstrike": 166,
+    "thermal": 48,
+    "humanitarian": 68
   },
   "counts_by_tier": {
     "VERIFIED": 0,
@@ -16,7 +16,7 @@
   "sources": {
     "gdelt": {
       "status": "active",
-      "count": 227,
+      "count": 233,
       "keyless": true
     },
     "nasa_firms": {
