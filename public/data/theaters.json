@@ -17,19 +17,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 162,
+    "event_count": 161,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 51,
-      "airstrike": 54,
-      "thermal": 46,
-      "humanitarian": 11
+      "battle": 53,
+      "airstrike": 53,
+      "thermal": 45,
+      "humanitarian": 10
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 19,
-      "UNVERIFIED": 143
+      "UNVERIFIED": 142
     },
     "intensity_30d": [
       {
@@ -165,66 +165,66 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 3
+        "events": 0
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 53
+        "events": 45
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 61
+        "events": 62
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 45
+        "events": 54
       }
     ],
     "top_sources": [
       {
-        "title": "Territorial occupation / incursion — Baku, Baki*, Azerbaijan",
+        "title": "Bombing / explosive strike — Moscow, Moskva, Russia",
         "source": "GDELT",
-        "url": "https://www.kyivpost.com/post/94025",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "url": "https://www.kyivpost.com/post/94031",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T19:15:00Z"
       },
       {
-        "title": "Conventional military clash — Kyiv, Kyyiv, Misto, Ukraine",
+        "title": "3 children woman killed in florida stabbing 3 others hospitalized murder killed deaths homicide investigation deadly attack st pet",
         "source": "GDELT",
-        "url": "https://www.kyivpost.com/opinion/94019",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "url": "https://komonews.com/news/nation-world/3-children-woman-killed-in-florida-stabbing-3-others-hospitalized-murder-killed-deaths-homicide-investigation-deadly-attack-st-petersburg-police-department-true-crime",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T19:15:00Z"
       },
       {
-        "title": "S3NV223EZQYOVK3T4QKTF5RLUY",
+        "title": "Dispute over 91 5 tons of romanian gold moscow warns bucharest it will respond on its own terms",
         "source": "GDELT",
-        "url": "https://www.wsbradio.com/news/world/russia-hits-kyiv/S3NV223EZQYOVK3T4QKTF5RLUY/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "url": "https://albeu.com/english/dispute-over-91-5-tons-of-romanian-gold-moscow-warns-bucharest-it-will-respond-on-its-own-terms/1155803/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T19:15:00Z"
       },
       {
-        "title": "Conventional military clash — Kherson, Khersons'ka Oblast', Ukraine",
+        "title": "Multiple dead including children in florida domestic incident",
         "source": "GDELT",
-        "url": "https://www.kyivpost.com/post/94015",
+        "url": "https://www.1039wvbo.com/2026/12/26/multiple-dead-including-children-in-florida-domestic-incident/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Russia strikes ukraine christmas ceasefire rcna616462",
+        "title": "Christmas truce in ukraine concluded russian bombs on kiev no water woman dead in zaporizhzhia",
         "source": "GDELT",
-        "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+        "url": "https://www.odnako.org/christmas-truce-in-ukraine-concluded-russian-bombs-on-kiev-no-water-woman-dead-in-zaporizhzhia/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T18:45:00Z"
       },
       {
-        "title": "Conventional military clash — Zhytomyr, Zhytomyrs'ka Oblast', Ukraine",
+        "title": "Russia hits kyiv with missile strikes hours after ceasefire ends 5Hjdpwb 2",
         "source": "GDELT",
-        "url": "https://www.kyivpost.com/post/94021",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "url": "https://www.lbc.co.uk/article/russia-hits-kyiv-with-missile-strikes-hours-after-ceasefire-ends-5Hjdpwb_2/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T17:45:00Z"
       }
     ]
   },
@@ -251,18 +251,18 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 143,
+    "event_count": 142,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
       "battle": 94,
-      "airstrike": 28,
-      "thermal": 4,
-      "humanitarian": 17
+      "airstrike": 26,
+      "thermal": 8,
+      "humanitarian": 14
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 16,
+      "CORROBORATED": 15,
       "UNVERIFIED": 127
     },
     "intensity_30d": [
@@ -399,66 +399,66 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 3
+        "events": 0
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 58
+        "events": 41
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 65
+        "events": 69
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 17
+        "events": 32
       }
     ],
     "top_sources": [
       {
-        "title": "Article 99ccb273 2b9c 5947 86a7 851215eecd91",
+        "title": "Opposition to zionism from the jewish left is not new it has a rich history",
         "source": "GDELT",
-        "url": "http://www.dailyadvance.com/news/world/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/article_99ccb273-2b9c-5947-86a7-851215eecd91.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
-      },
-      {
-        "title": "Hafiz naeem blames maryam nawaz for wheat crisis rising flour prices",
-        "source": "GDELT",
-        "url": "https://thefrontierpost.com/hafiz-naeem-blames-maryam-nawaz-for-wheat-crisis-rising-flour-prices/",
+        "url": "https://truthout.org/articles/opposition-to-zionism-from-the-jewish-left-is-not-new-it-has-a-rich-history/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T13:15:00Z"
+        "timestamp": "2026-12-26T19:15:00Z"
       },
       {
-        "title": "Netanyahu issues rallying cry fresh protest",
+        "title": "Article a9b31629 8fdd 4224 b04d 5c1f6f51444d",
         "source": "GDELT",
-        "url": "https://www.dailymail.com/news/article-16394675/Netanyahu-issues-rallying-cry-fresh-protest.html",
+        "url": "https://lancasteronline.com/news/local/flood-watch-in-effect-through-monday-night-forecasters/article_a9b31629-8fdd-4224-b04d-5c1f6f51444d.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T13:15:00Z"
+        "timestamp": "2026-12-26T19:15:00Z"
       },
       {
-        "title": "Israeli forces abduct 3 people in southern Syria state media",
+        "title": "December 26 mideast news",
         "source": "GDELT",
-        "url": "https://article.wn.com/view/2026/12/26/Israeli_forces_abduct_3_people_in_southern_Syria_state_media/",
+        "url": "https://www.chicagotribune.com/2026/12/26/december-26-mideast-news/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Bola ige 25 years zero answers by abiodun komolafe",
+        "title": "Two killed 24 others including indians injured by debris of intercepted missile in saudi arabia",
         "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/bola-ige-25-years-zero-answers-by-abiodun-komolafe/",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T11:15:00Z"
-      },
-      {
-        "title": "Iraqi armed group kataib hezbollah claims attack on us base in kuwait",
-        "source": "GDELT",
-        "url": "http://www.iraqsun.com/news/279525455/iraqi-armed-group-kataib-hezbollah-claims-attack-on-us-base-in-kuwait",
+        "url": "https://www.orissapost.com/two-killed-24-others-including-indians-injured-by-debris-of-intercepted-missile-in-saudi-arabia/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T09:15:00Z"
+        "timestamp": "2026-12-26T18:45:00Z"
+      },
+      {
+        "title": "Israeli fire kills at least 4 people in gaza and other mideast news",
+        "source": "GDELT",
+        "url": "https://www.northernpublicradio.org/2026-12-26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T17:45:00Z"
+      },
+      {
+        "title": "Iranian military media warning ww3",
+        "source": "GDELT",
+        "url": "https://www.express.co.uk/news/world/2277193/iranian-military-media-warning-ww3",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T17:45:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 106,
+    "event_count": 99,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 82,
-      "airstrike": 1,
-      "thermal": 3,
-      "humanitarian": 20
+      "battle": 74,
+      "airstrike": 3,
+      "thermal": 0,
+      "humanitarian": 22
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 2,
-      "UNVERIFIED": 104
+      "CORROBORATED": 5,
+      "UNVERIFIED": 94
     },
     "intensity_30d": [
       {
@@ -630,12 +630,12 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 9
+        "events": 0
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 29
+        "events": 22
       },
       {
         "date": "2026-12-25",
@@ -645,51 +645,51 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 33
+        "events": 42
       }
     ],
     "top_sources": [
       {
-        "title": "Article c8c68aa9 752c 5a02 bbc7 7bded8f0b1b1",
+        "title": "Uae condemns terrorist attack on military patrol in chad",
         "source": "GDELT",
-        "url": "https://www.the-messenger.com/news/world/article_c8c68aa9-752c-5a02-bbc7-7bded8f0b1b1.html",
+        "url": "http://www.bignewsnetwork.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T13:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Bola ige 25 years zero answers by abiodun komolafe",
+        "title": "At least 20 killed in stampede at christmas gathering in northeastern nigeria",
         "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/bola-ige-25-years-zero-answers-by-abiodun-komolafe/",
+        "url": "https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "From bauchi to sokoto to kwara blasphemy thugs are back by abdulkadir salaudeen",
+        "title": "B0ec65319c56489ea65e295350004028",
         "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/from-bauchi-to-sokoto-to-kwara-blasphemy-thugs-are-back-by-abdulkadir-salaudeen/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "url": "https://english.news.cn/africa/20261227/b0ec65319c56489ea65e295350004028/c.html",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T18:45:00Z"
       },
       {
-        "title": "Oyebanji 59 years and miles to go by abiodun komolafe",
+        "title": "Chad vows to pursue boko haram militants who killed 56",
         "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/oyebanji-59-years-and-miles-to-go-by-abiodun-komolafe/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "url": "https://www.westernadvocate.com.au/story/9414173/chad-vows-to-pursue-boko-haram-militants-who-killed-56/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-26T17:45:00Z"
       },
       {
-        "title": "Chad army says boko haram killed 56 soldiers",
+        "title": "Conventional military clash — Nigeria",
         "source": "GDELT",
-        "url": "https://www.riotimesonline.com/chad-army-says-boko-haram-killed-56-soldiers/",
+        "url": "https://pidgin.informationng.com/?p=36692",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "timestamp": "2026-12-26T17:45:00Z"
       },
       {
-        "title": "Chad says 56 soldiers killed in boko haram attack",
+        "title": "Christmas tinubu says reforms are working but admits benefits yet to reach every nigerian urges compassion",
         "source": "GDELT",
-        "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+        "url": "https://www.informationng.com/2026/12/christmas-tinubu-says-reforms-are-working-but-admits-benefits-yet-to-reach-every-nigerian-urges-compassion.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "timestamp": "2026-12-26T17:45:00Z"
       }
     ]
   },
@@ -712,19 +712,19 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 37,
+    "event_count": 45,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 24,
-      "airstrike": 12,
+      "battle": 28,
+      "airstrike": 16,
       "thermal": 0,
       "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 37
+      "UNVERIFIED": 45
     },
     "intensity_30d": [
       {
@@ -860,66 +860,66 @@
       {
         "date": "2026-12-23",
         "label": "12-23",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 15
+        "events": 14
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 16
+        "events": 19
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 5
+        "events": 12
       }
     ],
     "top_sources": [
       {
-        "title": "Saudi arabia shoot down houthi cruise missile bound for riyadh",
+        "title": "Yemen calls for urgent international action to stop houthi attacks on civilians in taiz",
         "source": "GDELT",
-        "url": "https://www.siasat.com/saudi-arabia-shoot-down-houthi-cruise-missile-bound-for-riyadh-3608562/",
+        "url": "https://aa.com.tr/en/middle-east/yemen-calls-for-urgent-international-action-to-stop-houthi-attacks-on-civilians-in-taiz/4172006",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Yemeni forces hit houthi elements positions in 723 targeting operations",
+        "title": "Houthis claim attacks on 2 power stations radar system in saudi arabia",
         "source": "GDELT",
-        "url": "https://www.arabnews.com/middle-east/yemeni-forces-hit-houthi-elements-positions-in-723-targeting-operations-3017847",
+        "url": "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Seven killed in strike on school in yemens taiz medical sources say report",
+        "title": "Two killed 24 others including indians injured by debris of intercepted missile in saudi arabia",
         "source": "GDELT",
-        "url": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+        "url": "https://www.orissapost.com/two-killed-24-others-including-indians-injured-by-debris-of-intercepted-missile-in-saudi-arabia/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T18:45:00Z"
       },
       {
-        "title": "Houthis report airstrikes on 2 red sea ports in western yemen",
+        "title": "Article71859783.ece",
         "source": "GDELT",
-        "url": "https://aa.com.tr/en/middle-east/houthis-report-airstrikes-on-2-red-sea-ports-in-western-yemen/4171477",
+        "url": "https://www.thehindu.com/newsletter/the-evening-wrap/the-hindu-evening-wrap-on-december-26-2026/article71859783.ece",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T09:15:00Z"
+        "timestamp": "2026-12-26T17:45:00Z"
       },
       {
-        "title": "Article71858456.ece",
+        "title": "Iranian military media warning ww3",
         "source": "GDELT",
-        "url": "https://www.thehindu.com/news/national/kerala/uncertainty-over-nimisha-priyas-fate-resurfaces-with-yemeni-family-rejects-reports-of-blood-money-deal/article71858456.ece",
+        "url": "https://www.express.co.uk/news/world/2277193/iranian-military-media-warning-ww3",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T07:15:00Z"
+        "timestamp": "2026-12-26T17:45:00Z"
       },
       {
-        "title": "Taiz faces major houthi offensive battle mount sabr swings back and forth",
+        "title": "Article71859599.ece",
         "source": "GDELT",
-        "url": "https://english.aawsat.com/arab-world/5356865-taiz-faces-major-houthi-offensive-battle-mount-sabr-swings-back-and-forth",
+        "url": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T17:30:00Z"
+        "timestamp": "2026-12-26T15:45:00Z"
       }
     ]
   },
@@ -940,19 +940,19 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 30,
+    "event_count": 34,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 21,
-      "airstrike": 7,
+      "battle": 23,
+      "airstrike": 9,
       "thermal": 0,
       "humanitarian": 2
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 28
+      "UNVERIFIED": 32
     },
     "intensity_30d": [
       {
@@ -1093,7 +1093,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 7
+        "events": 6
       },
       {
         "date": "2026-12-25",
@@ -1103,16 +1103,23 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 13
+        "events": 18
       }
     ],
     "top_sources": [
       {
-        "title": "Ethiopia rejects sudans accusations of supporting rsf attacks",
+        "title": "Nearly 5 000 flee sudanese town on ethiopian border in 1 day un",
         "source": "GDELT",
-        "url": "https://www.arabnews.com/middle-east/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks-3017851",
+        "url": "https://aa.com.tr/en/africa/nearly-5-000-flee-sudanese-town-on-ethiopian-border-in-1-day-un/4172022",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T14:15:00Z"
+        "timestamp": "2026-12-26T19:00:00Z"
+      },
+      {
+        "title": "Ethiopia rejects sudan s accusations of backing rsf attacks",
+        "source": "GDELT",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/26/ethiopia-rejects-sudan-s-accusations-of-backing-rsf-attacks",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T15:45:00Z"
       },
       {
         "title": "Military helicopter crash in south sudan kills 15",
@@ -1122,32 +1129,25 @@
         "timestamp": "2026-12-26T14:15:00Z"
       },
       {
-        "title": "Article71859110.ece",
+        "title": "7c5dc60f3e544ba2a2eab05e8668783f",
         "source": "GDELT",
-        "url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T13:15:00Z"
-      },
-      {
-        "title": "Ethiopia denies backing sudan rsf demands army expel groups",
-        "source": "GDELT",
-        "url": "https://www.riotimesonline.com/ethiopia-denies-backing-sudan-rsf-demands-army-expel-groups/",
+        "url": "https://english.news.cn/africa/20261226/7c5dc60f3e544ba2a2eab05e8668783f/c.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T11:15:00Z"
+        "timestamp": "2026-12-26T13:45:00Z"
       },
       {
-        "title": "Declaration of war whats happening along the sudan ethiopia border",
+        "title": "Article71859164.ece",
         "source": "GDELT",
-        "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T11:15:00Z"
-      },
-      {
-        "title": "Three dead as sudan army says rsf attacked from ethiopia",
-        "source": "GDELT",
-        "url": "https://www.arabnews.com/middle-east/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia-3017810",
+        "url": "https://www.thehindu.com/news/national/top-news-of-the-day-on-december-26-2026/article71859164.ece",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T04:30:00Z"
+        "timestamp": "2026-12-26T13:45:00Z"
+      },
+      {
+        "title": "15 killed as sspdf helicopter explodes mid air",
+        "source": "GDELT",
+        "url": "https://www.radiotamazuj.org/en/news/article/15-killed-as-sspdf-helicopter-explodes-mid-air",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T13:45:00Z"
       }
     ]
   },
@@ -1172,11 +1172,11 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 21,
+    "event_count": 19,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 19,
+      "battle": 17,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 2
@@ -1184,7 +1184,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 21
+      "UNVERIFIED": 19
     },
     "intensity_30d": [
       {
@@ -1325,20 +1325,27 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 15
+        "events": 9
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 4
+        "events": 6
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 2
+        "events": 4
       }
     ],
     "top_sources": [
+      {
+        "title": "Article veterans accuse ottawa denying compensation anti malarial drug",
+        "source": "GDELT",
+        "url": "https://www.theglobeandmail.com/politics/article-veterans-accuse-ottawa-denying-compensation-anti-malarial-drug/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T11:45:00Z"
+      },
       {
         "title": "Chad says 56 soldiers killed in boko haram attack",
         "source": "GDELT",
@@ -1354,6 +1361,13 @@
         "timestamp": "2026-12-26T01:15:00Z"
       },
       {
+        "title": "France 24 reports china called on the us to stop threatening force against cuba and pledged firm support for cuban sovereignty as ",
+        "source": "GDELT",
+        "url": "https://newsroomamerica.com/a/WORcehPs1TwdOyLVYX5LJRHf2wn/france_24_reports_china_called_on_the_us_to_stop_threatening_force_against_cuba_and_pledged_firm_support_for_cuban_sovereignty_as_president_trump_weighs_military_action.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-25T19:45:00Z"
+      },
+      {
         "title": "Rwanda backed rebels close key congolese city",
         "source": "GDELT",
         "url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
@@ -1366,20 +1380,6 @@
         "url": "https://www.arabnews.com/world/chads-exiled-opposition-figures-wary-of-congo-mediation-push-3017663",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-24T15:00:00Z"
-      },
-      {
-        "title": "Drc violence south kivu jeopardises access care thousands people",
-        "source": "GDELT",
-        "url": "https://www.msf.org/drc-violence-south-kivu-jeopardises-access-care-thousands-people",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T15:00:00Z"
-      },
-      {
-        "title": "Islamic state branch reportedly kills 66 including three ebola workers drc attacks christians",
-        "source": "GDELT",
-        "url": "https://www.ibtimes.co.uk/islamic-state-branch-reportedly-kills-66-including-three-ebola-workers-drc-attacks-christians-1840754",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T14:15:00Z"
       }
     ]
   },
@@ -1402,19 +1402,19 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 13,
+    "event_count": 15,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 11,
-      "airstrike": 0,
+      "battle": 12,
+      "airstrike": 1,
       "thermal": 1,
       "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 13
+      "UNVERIFIED": 15
     },
     "intensity_30d": [
       {
@@ -1555,7 +1555,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 6
+        "events": 3
       },
       {
         "date": "2026-12-25",
@@ -1565,10 +1565,31 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 1
+        "events": 6
       }
     ],
     "top_sources": [
+      {
+        "title": "Stephen king movies like the shawshank redemption",
+        "source": "GDELT",
+        "url": "https://screenrant.com/stephen-king-movies-like-the-shawshank-redemption/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T17:45:00Z"
+      },
+      {
+        "title": "Myanmar junta pledges inclusive peace talks yet arakan army remains uninvited",
+        "source": "GDELT",
+        "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T15:45:00Z"
+      },
+      {
+        "title": "Manipur third accused arrested in youth murder case",
+        "source": "GDELT",
+        "url": "https://theshillongtimes.com/2026/12/26/manipur-third-accused-arrested-in-youth-murder-case/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T11:45:00Z"
+      },
       {
         "title": "Meet dorothy karen and travis ai agents sent to catch scammers",
         "source": "GDELT",
@@ -1589,27 +1610,6 @@
         "url": "https://www.breakingnews.ie/world/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reports-1402683137.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-25T19:30:00Z"
-      },
-      {
-        "title": "Manipur ethnic conflict 2026 violence abductions and nrc demands",
-        "source": "GDELT",
-        "url": "https://www.rediff.com/news/report/manipur-ethnic-conflict-2026-violence-abductions-and-nrc-demands/20261225.htm",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T13:30:00Z"
-      },
-      {
-        "title": "Cannabis laughing gas raid at koh phangan hostel sparks nominee probe",
-        "source": "GDELT",
-        "url": "https://www.bangkokpost.com/thailand/general/3378521/cannabis-laughing-gas-raid-at-koh-phangan-hostel-sparks-nominee-probe",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T05:30:00Z"
-      },
-      {
-        "title": "Tech and finance leaders back us25m fund to protect asian americans in new york",
-        "source": "GDELT",
-        "url": "https://canadianinquirer.net/2026/12/24/tech-and-finance-leaders-back-us25m-fund-to-protect-asian-americans-in-new-york/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-24T17:15:00Z"
       }
     ]
   },
@@ -1632,11 +1632,11 @@
       "Ethiopian National Defense Force"
     ],
     "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
-    "event_count": 2,
+    "event_count": 3,
     "fatalities_est": 0,
     "activity_level": "MONITORED",
     "by_type": {
-      "battle": 2,
+      "battle": 3,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 0
@@ -1644,7 +1644,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 2
+      "UNVERIFIED": 3
     },
     "intensity_30d": [
       {
@@ -1795,10 +1795,17 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 0
+        "events": 1
       }
     ],
     "top_sources": [
+      {
+        "title": "Conventional military clash — Ethiopia",
+        "source": "GDELT",
+        "url": "https://www.almontasaf.net/news156201.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T18:45:00Z"
+      },
       {
         "title": "Ruto and the ghosts of june 2024 it is not clarification it is damage control",
         "source": "GDELT",
