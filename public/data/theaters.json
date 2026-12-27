@@ -17,26 +17,21 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 162,
+    "event_count": 160,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 55,
-      "airstrike": 55,
+      "battle": 51,
+      "airstrike": 60,
       "thermal": 45,
-      "humanitarian": 7
+      "humanitarian": 4
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 17,
-      "UNVERIFIED": 145
+      "UNVERIFIED": 143
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -170,61 +165,66 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 36
+        "events": 17
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 62
+        "events": 60
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 64
+        "events": 62
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 21
       }
     ],
     "top_sources": [
       {
-        "title": "Article f216b6c4 75e9 57e8 8e15 17c9683e13d0",
+        "title": "Poland is testing russia red lines will nato back it up",
         "source": "GDELT",
-        "url": "http://www.thegazette.com/news/national/three-children-are-among-4-killed-in-a-stabbing-at-an-apartment-in-florida/article_f216b6c4-75e9-57e8-8e15-17c9683e13d0.html",
+        "url": "http://www.russiaherald.com/news/279526747/poland-is-testing-russia-red-lines-will-nato-back-it-up",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:45:00Z"
+      },
+      {
+        "title": "Unmanned object shot down over finland likely a russian cruise missile finiland president stubb",
+        "source": "GDELT",
+        "url": "https://www.newdelhitimes.com/unmanned-object-shot-down-over-finland-likely-a-russian-cruise-missile-finiland-president-stubb/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:45:00Z"
+      },
+      {
+        "title": "Ukrainerussia war morning day number 1768 merry christmas let the civilian bombing resume",
+        "source": "GDELT",
+        "url": "https://politicaldog101.com/2026/12/ukrainerussia-war-morning-day-number-1768-merry-christmas-let-the-civilian-bombing-resume/comment-page-1/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:45:00Z"
+      },
+      {
+        "title": "Zelenskyy accuses russia of using ceasefire to inflict pain warns of possible massive strikes ahead of new year",
+        "source": "GDELT",
+        "url": "http://www.batonrougepost.com/news/279527120/zelenskyy-accuses-russia-of-using-ceasefire-to-inflict-pain-warns-of-possible-massive-strikes-ahead-of-new-year",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T23:15:00Z"
+        "timestamp": "2026-12-27T02:30:00Z"
       },
       {
-        "title": "Russian strikes kill injure kyiv after christmas ceasefire",
+        "title": "3 children woman killed in florida stabbing 3 others hospitalized murder killed deaths homicide investigation deadly attack st pet",
         "source": "GDELT",
-        "url": "https://www.ibtimes.co.uk/russian-strikes-kill-injure-kyiv-after-christmas-ceasefire-1841053",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T23:15:00Z"
-      },
-      {
-        "title": "Three odessa men killed two vehicle crash business 20 midland county",
-        "source": "GDELT",
-        "url": "https://www.firstalert7.com/2026/12/26/three-odessa-men-killed-two-vehicle-crash-business-20-midland-county/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T23:15:00Z"
-      },
-      {
-        "title": "Two killed Russian forces strike Kyiv",
-        "source": "GDELT",
-        "url": "https://www.dailymail.com/news/article-16395417/Two-killed-Russian-forces-strike-Kyiv.html",
+        "url": "https://fox23maine.com/news/nation-world/3-children-woman-killed-in-florida-stabbing-3-others-hospitalized-murder-killed-deaths-homicide-investigation-deadly-attack-st-petersburg-police-department-true-crime",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T23:00:00Z"
+        "timestamp": "2026-12-27T02:15:00Z"
       },
       {
-        "title": "Burnham vows unlock russian assets for ukraine 5Hjdpwq 2",
+        "title": "Russia ukraine christmas ceasefire attack violations b3108445",
         "source": "GDELT",
-        "url": "https://www.lbc.co.uk/article/burnham-vows-unlock-russian-assets-for-ukraine-5Hjdpwq_2/",
+        "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T22:30:00Z"
-      },
-      {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-        "source": "GDELT",
-        "url": "https://brudirect.com/post/Russia-resumes-strikes-across-Ukraine-after-ceasefire-ends",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T21:30:00Z"
+        "timestamp": "2026-12-27T02:15:00Z"
       }
     ]
   },
@@ -251,26 +251,21 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 149,
+    "event_count": 152,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 100,
-      "airstrike": 28,
-      "thermal": 9,
-      "humanitarian": 12
+      "battle": 98,
+      "airstrike": 32,
+      "thermal": 11,
+      "humanitarian": 11
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 14,
+      "CORROBORATED": 17,
       "UNVERIFIED": 135
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -404,61 +399,66 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 33
+        "events": 21
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 69
+        "events": 68
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 47
+        "events": 39
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 24
       }
     ],
     "top_sources": [
       {
-        "title": "3cd536d2965645699fbae7e314e9c100",
+        "title": "Israel says it targets hezbollah official first strike near lebanese capital months",
         "source": "GDELT",
-        "url": "https://english.news.cn/20261227/3cd536d2965645699fbae7e314e9c100/c.html",
+        "url": "https://www.asiaone.com:443/asia/israel-says-it-targets-hezbollah-official-first-strike-near-lebanese-capital-months",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T23:15:00Z"
+        "timestamp": "2026-12-27T02:45:00Z"
       },
       {
-        "title": "Conventional military clash — Gaza, Israel (general), Israel",
+        "title": "Israel says hezbollah chief of staff bilal abu issa killed in airstrike near beirut",
         "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/439615",
+        "url": "http://www.greekherald.com/news/279527132/israel-says-hezbollah-chief-of-staff-bilal-abu-issa-killed-in-airstrike-near-beirut",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
+      {
+        "title": "Israel says hamas judea and samaria chief shakeeb owewi killed in gaza airstrike",
+        "source": "GDELT",
+        "url": "http://www.bignewsnetwork.com/news/279527134/israel-says-hamas-judea-and-samaria-chief-shakeeb-owewi-killed-in-gaza-airstrike",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
+      {
+        "title": "Small arms & light weapons engagement — Golan Heights, Syria (general), Syria",
+        "source": "GDELT",
+        "url": "https://www.israelnationalnews.com/news/439619",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
+      {
+        "title": "Israeli forces kill 11 gaza including top hamas official",
+        "source": "GDELT",
+        "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T23:15:00Z"
+        "timestamp": "2026-12-27T02:15:00Z"
       },
       {
-        "title": "Article 5f5c7f64 fd07 5d4d 8eff 4c9cc9c123cf",
+        "title": "Bombing / explosive strike — Tehran, Tehran, Iran",
         "source": "GDELT",
-        "url": "https://www.clevelandjewishnews.com/jns/iran-designates-royal-australian-navy-a-terrorist-organization/article_5f5c7f64-fd07-5d4d-8eff-4c9cc9c123cf.html",
+        "url": "https://www.rawstory.com/israel-2678856447/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T23:00:00Z"
-      },
-      {
-        "title": "Israel targets hezbollah military commander in air strike south of beirut",
-        "source": "GDELT",
-        "url": "https://www.thenationalnews.com/news/mena/2026/12/26/israel-targets-hezbollah-military-commander-in-air-strike-south-of-beirut/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T22:45:00Z"
-      },
-      {
-        "title": "Thousands rally in tel aviv against israel s new govt",
-        "source": "GDELT",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/thousands-rally-in-tel-aviv-against-israel-s-new-govt",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T22:30:00Z"
-      },
-      {
-        "title": "Israel says it targets hezbollah official in the first strike near the lebanese capital in months",
-        "source": "GDELT",
-        "url": "https://www.wsls.com/news/world/2026/12/26/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T22:30:00Z"
+        "timestamp": "2026-12-27T02:15:00Z"
       }
     ]
   },
@@ -482,26 +482,21 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 99,
+    "event_count": 108,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 73,
+      "battle": 81,
       "airstrike": 3,
       "thermal": 0,
-      "humanitarian": 23
+      "humanitarian": 24
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 5,
-      "UNVERIFIED": 94
+      "UNVERIFIED": 103
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -635,7 +630,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 16
+        "events": 11
       },
       {
         "date": "2026-12-25",
@@ -645,51 +640,56 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 48
+        "events": 53
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 9
       }
     ],
     "top_sources": [
+      {
+        "title": "Akure agenda 2028 between the quest for power political equity and the road to alagbaka",
+        "source": "GDELT",
+        "url": "https://www.thisdaylive.com/2026/12/27/akure-agenda-2028-between-the-quest-for-power-political-equity-and-the-road-to-alagbaka/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
+      {
+        "title": "Article c64bd481 f7c9 4c0e a4e6 c68fb10c122f",
+        "source": "GDELT",
+        "url": "https://www.mohavedailynews.com/townnews/crime/man-charged-with-durango-skate-park-shooting-of-bullhead-city-man-faces-additional-felony-charges/article_c64bd481-f7c9-4c0e-a4e6-c68fb10c122f.html",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-27T02:00:00Z"
+      },
+      {
+        "title": "Person of the year 2026 hassan sheikh mohamud",
+        "source": "GDELT",
+        "url": "https://www.garoweonline.com/en/news/somalia/politics/person-of-the-year-2026-hassan-sheikh-mohamud",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T01:45:00Z"
+      },
+      {
+        "title": "Digital war banks worldwide under siege as hackers go berserk",
+        "source": "GDELT",
+        "url": "https://thesun.ng/digital-war-banks-worldwide-under-siege-as-hackers-go-berserk/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T01:45:00Z"
+      },
+      {
+        "title": "Prophetic face off ayodele olagunjus new year prophecies throw up similarities surprises confusion",
+        "source": "GDELT",
+        "url": "https://thesun.ng/prophetic-face-off-ayodele-olagunjus-new-year-prophecies-throw-up-similarities-surprises-confusion/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T01:45:00Z"
+      },
       {
         "title": "Calabar stampede otu briefs tinubu gives victims n5m",
         "source": "GDELT",
         "url": "https://punchng.com/calabar-stampede-otu-briefs-tinubu-gives-victims-n5m/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-26T23:00:00Z"
-      },
-      {
-        "title": "Army police dss rescue four abducted girls from bandits in kogi",
-        "source": "GDELT",
-        "url": "https://dailypost.ng/2026/12/26/army-police-dss-rescue-four-abducted-girls-from-bandits-in-kogi/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T21:30:00Z"
-      },
-      {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "source": "GDELT",
-        "url": "https://brudirect.com/post/Boko-Haram-kills-56-Chad-soldiers-near-Niger-border,-army-says",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-26T21:30:00Z"
-      },
-      {
-        "title": "Uae condemns terrorist attack on military patrol in chad",
-        "source": "GDELT",
-        "url": "http://www.bignewsnetwork.com/news/279526707/uae-condemns-terrorist-attack-on-military-patrol-in-chad",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T19:00:00Z"
-      },
-      {
-        "title": "At least 20 killed in stampede at christmas gathering in northeastern nigeria",
-        "source": "GDELT",
-        "url": "https://aa.com.tr/en/africa/at-least-20-killed-in-stampede-at-christmas-gathering-in-northeastern-nigeria/4171957",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T19:00:00Z"
-      },
-      {
-        "title": "Christmas tinubu says reforms are working but admits benefits yet to reach every nigerian urges compassion",
-        "source": "GDELT",
-        "url": "https://www.informationng.com/2026/12/christmas-tinubu-says-reforms-are-working-but-admits-benefits-yet-to-reach-every-nigerian-urges-compassion.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T17:45:00Z"
       }
     ]
   },
@@ -712,26 +712,21 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 45,
+    "event_count": 39,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 26,
-      "airstrike": 16,
+      "battle": 22,
+      "airstrike": 15,
       "thermal": 0,
-      "humanitarian": 3
+      "humanitarian": 2
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 45
+      "CORROBORATED": 3,
+      "UNVERIFIED": 36
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -865,7 +860,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 10
+        "events": 1
       },
       {
         "date": "2026-12-25",
@@ -875,16 +870,28 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 16
+        "events": 15
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 4
       }
     ],
     "top_sources": [
       {
-        "title": "Houthi missile debris kills 2 in saudi capital",
+        "title": "Two killed 24 injured in riyadh after houthi missile attack says saudi dcd",
         "source": "GDELT",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/27/houthi-missile-debris-kills-2-in-saudi-capital",
+        "url": "http://www.bignewsnetwork.com/news/279527131/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudi-dcd",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
+      {
+        "title": "Houthi cruise missile attack riyadh kills two women injures 24",
+        "source": "GDELT",
+        "url": "https://www.zerohedge.com/geopolitical/houthi-cruise-missile-attack-riyadh-kills-two-women-injures-24",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T22:30:00Z"
+        "timestamp": "2026-12-27T01:45:00Z"
       },
       {
         "title": "Trump calls the troops for christmas n2210907",
@@ -894,6 +901,13 @@
         "timestamp": "2026-12-26T21:30:00Z"
       },
       {
+        "title": "Missile debris kills two women in riyadh as yemen fighting intensifies",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T20:45:00Z"
+      },
+      {
         "title": "Yemen calls for urgent international action to stop houthi attacks on civilians in taiz",
         "source": "GDELT",
         "url": "https://aa.com.tr/en/middle-east/yemen-calls-for-urgent-international-action-to-stop-houthi-attacks-on-civilians-in-taiz/4172006",
@@ -901,25 +915,11 @@
         "timestamp": "2026-12-26T19:00:00Z"
       },
       {
-        "title": "Article71859783.ece",
-        "source": "GDELT",
-        "url": "https://www.thehindu.com/newsletter/the-evening-wrap/the-hindu-evening-wrap-on-december-26-2026/article71859783.ece",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T17:45:00Z"
-      },
-      {
         "title": "Iranian military media warning ww3",
         "source": "GDELT",
         "url": "https://www.express.co.uk/news/world/2277193/iranian-military-media-warning-ww3",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-26T17:45:00Z"
-      },
-      {
-        "title": "Houthi drone strike reportedly kills",
-        "source": "GDELT",
-        "url": "https://www.aol.co.uk/articles/houthi-drone-strike-reportedly-kills-162308000.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T17:30:00Z"
       }
     ]
   },
@@ -940,26 +940,21 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 32,
+    "event_count": 29,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
       "battle": 21,
-      "airstrike": 9,
+      "airstrike": 6,
       "thermal": 0,
       "humanitarian": 2
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 30
+      "UNVERIFIED": 27
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -1093,7 +1088,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 4
+        "events": 1
       },
       {
         "date": "2026-12-25",
@@ -1104,6 +1099,11 @@
         "date": "2026-12-26",
         "label": "12-26",
         "events": 18
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 0
       }
     ],
     "top_sources": [
@@ -1122,6 +1122,20 @@
         "timestamp": "2026-12-26T15:45:00Z"
       },
       {
+        "title": "Ethiopia demands sudan end support for anti government armed groups",
+        "source": "GDELT",
+        "url": "https://english.globalarabnetwork.com/2026/12/26/ethiopia-demands-sudan-end-support-for-anti-government-armed-groups/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T14:45:00Z"
+      },
+      {
+        "title": "Conventional military clash — Khartoum, Al Khartum, Sudan",
+        "source": "GDELT",
+        "url": "https://sana.sy/en/international/2371728/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T14:45:00Z"
+      },
+      {
         "title": "Military helicopter crash in south sudan kills 15",
         "source": "GDELT",
         "url": "https://www.arabnews.com/world/military-helicopter-crash-in-south-sudan-kills-15-3017850",
@@ -1132,20 +1146,6 @@
         "title": "7c5dc60f3e544ba2a2eab05e8668783f",
         "source": "GDELT",
         "url": "https://english.news.cn/africa/20261226/7c5dc60f3e544ba2a2eab05e8668783f/c.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T13:45:00Z"
-      },
-      {
-        "title": "Article71859164.ece",
-        "source": "GDELT",
-        "url": "https://www.thehindu.com/news/national/top-news-of-the-day-on-december-26-2026/article71859164.ece",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T13:45:00Z"
-      },
-      {
-        "title": "15 killed as sspdf helicopter explodes mid air",
-        "source": "GDELT",
-        "url": "https://www.radiotamazuj.org/en/news/article/15-killed-as-sspdf-helicopter-explodes-mid-air",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-26T13:45:00Z"
       }
@@ -1170,11 +1170,11 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 17,
+    "event_count": 16,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 13,
+      "battle": 12,
       "airstrike": 1,
       "thermal": 1,
       "humanitarian": 2
@@ -1182,14 +1182,9 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 17
+      "UNVERIFIED": 16
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -1323,17 +1318,22 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 3
+        "events": 1
       },
       {
         "date": "2026-12-25",
         "label": "12-25",
-        "events": 6
+        "events": 5
       },
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 8
+        "events": 10
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 0
       }
     ],
     "top_sources": [
@@ -1359,6 +1359,13 @@
         "timestamp": "2026-12-26T11:45:00Z"
       },
       {
+        "title": "When rama invoked the goddess",
+        "source": "GDELT",
+        "url": "https://openthemagazine.com/india/when-rama-invoked-the-goddess",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-26T10:45:00Z"
+      },
+      {
         "title": "Meet dorothy karen and travis ai agents sent to catch scammers",
         "source": "GDELT",
         "url": "https://www.vindy.com/news/business-news/2026/12/meet-dorothy-karen-and-travis-ai-agents-sent-to-catch-scammers/",
@@ -1366,18 +1373,11 @@
         "timestamp": "2026-12-26T09:15:00Z"
       },
       {
-        "title": "Meghalayas rat hole mines livelihood or death trap",
+        "title": "8 assam workers killed in explosion at illegal rat hole meghalaya coal mine",
         "source": "GDELT",
-        "url": "https://www.rediff.com/news/special/meghalayas-rat-hole-mines-livelihood-or-death-trap/20261226.htm",
+        "url": "https://www.thehitavada.com/Encyc/2026/12/26/8-assam-workers-killed-in-explosion-at-illegal-rat-hole-meghalaya-coal-mine.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-26T03:30:00Z"
-      },
-      {
-        "title": "Territorial occupation / incursion — Bangkok, Krung Thep Mahanakhon, Thailand",
-        "source": "GDELT",
-        "url": "https://bdnews24.com/bangladesh/9ezzefgyf1",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T20:45:00Z"
+        "timestamp": "2026-12-26T06:45:00Z"
       }
     ]
   },
@@ -1402,11 +1402,11 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 14,
+    "event_count": 15,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 12,
+      "battle": 13,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 2
@@ -1414,14 +1414,9 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 14
+      "UNVERIFIED": 15
     },
     "intensity_30d": [
-      {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
       {
         "date": "2026-11-28",
         "label": "11-28",
@@ -1555,7 +1550,7 @@
       {
         "date": "2026-12-24",
         "label": "12-24",
-        "events": 3
+        "events": 2
       },
       {
         "date": "2026-12-25",
@@ -1566,9 +1561,21 @@
         "date": "2026-12-26",
         "label": "12-26",
         "events": 5
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 2
       }
     ],
     "top_sources": [
+      {
+        "title": "Ebola death toll in dr congo tops 7000",
+        "source": "GDELT",
+        "url": "https://www.manilatimes.net/2026/12/27/world/americas-emea/ebola-death-toll-in-dr-congo-tops-7000/2497801",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-27T02:30:00Z"
+      },
       {
         "title": "Ebola death toll in dr congo tops 7 000",
         "source": "GDELT",
@@ -1603,13 +1610,6 @@
         "url": "https://newsroomamerica.com/a/WORcehPs1TwdOyLVYX5LJRHf2wn/france_24_reports_china_called_on_the_us_to_stop_threatening_force_against_cuba_and_pledged_firm_support_for_cuban_sovereignty_as_president_trump_weighs_military_action.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-25T19:45:00Z"
-      },
-      {
-        "title": "Rwanda backed rebels close key congolese city",
-        "source": "GDELT",
-        "url": "https://www.tamilguardian.com/content/rwanda-backed-rebels-close-key-congolese-city",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-25T00:45:00Z"
       }
     ]
   },
@@ -1648,11 +1648,6 @@
     },
     "intensity_30d": [
       {
-        "date": "2026-11-27",
-        "label": "11-27",
-        "events": 0
-      },
-      {
         "date": "2026-11-28",
         "label": "11-28",
         "events": 0
@@ -1796,6 +1791,11 @@
         "date": "2026-12-26",
         "label": "12-26",
         "events": 1
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 0
       }
     ],
     "top_sources": [
