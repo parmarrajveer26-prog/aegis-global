@@ -17,18 +17,18 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 162,
+    "event_count": 163,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 56,
-      "airstrike": 66,
-      "thermal": 34,
-      "humanitarian": 6
+      "battle": 58,
+      "airstrike": 76,
+      "thermal": 22,
+      "humanitarian": 7
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 17,
+      "CORROBORATED": 18,
       "UNVERIFIED": 145
     },
     "intensity_30d": [
@@ -165,12 +165,12 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 3
+        "events": 0
       },
       {
         "date": "2026-12-27",
         "label": "12-27",
-        "events": 83
+        "events": 52
       },
       {
         "date": "2026-12-28",
@@ -180,51 +180,51 @@
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 10
+        "events": 45
       }
     ],
     "top_sources": [
       {
-        "title": "Putin admits russian missile crossed finland unintentional incident rcna616855",
+        "title": "Pakistan closely monitoring developments in cuba after us strikes says fo",
         "source": "GDELT",
-        "url": "https://www.nbcnews.com/world/europe/putin-admits-russian-missile-crossed-finland-unintentional-incident-rcna616855",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
-      },
-      {
-        "title": "China takes every advantage in 2026",
-        "source": "GDELT",
-        "url": "http://www.trinidadtimes.com/news/279530899/china-takes-every-advantage-in-2026",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
-      },
-      {
-        "title": "Conventional military clash — Russia",
-        "source": "GDELT",
-        "url": "https://news.webindia123.com/news/Articles/World/20261229/4537841.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
-      },
-      {
-        "title": "Russia rules out permanent ceasefire ukraine",
-        "source": "GDELT",
-        "url": "https://www.tamilguardian.com/content/russia-rules-out-permanent-ceasefire-ukraine",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
-      },
-      {
-        "title": "Putin admits responsibility missile entering finland",
-        "source": "GDELT",
-        "url": "https://www.philstar.com/world/2026/12/29/2579798/putin-admits-responsibility-missile-entering-finland",
+        "url": "https://www.geo.tv/latest/696875-pakistan-closely-monitoring-developments-in-cuba-after-us-strikes-says-fo",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-29T02:30:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "Russias putin admits finland missile incursion blames technical faul",
+        "title": "Euromania20 pirvulescu romanian democracy has made progress but gains are not irreversible",
         "source": "GDELT",
-        "url": "https://dunyanews.tv/en/World/990680-russias-putin-admits-finland-missile-incursion-blames-technical-faul",
+        "url": "https://www.stiripesurse.ro/euromania20-pirvulescu-romanian-democracy-has-made-progress-but-gains-are-not-irreversible_3947883",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T01:30:00Z"
+        "timestamp": "2026-12-29T12:00:00Z"
+      },
+      {
+        "title": "Cuba military defenses venezuela iran us strikes",
+        "source": "GDELT",
+        "url": "https://www.newsweek.com/cuba-military-defenses-venezuela-iran-us-strikes-12885403",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-29T11:45:00Z"
+      },
+      {
+        "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+        "source": "GDELT",
+        "url": "https://www.dailymirror.lk/international/Ukrainian-pilot-among-four-killed-in-plane-crash-near-Nigerian-airport/107-358244",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T11:45:00Z"
+      },
+      {
+        "title": "Politician by day army soldier by night who is chris coghlan the 46 year old british mp ready to leave parliament to fight in a wa",
+        "source": "GDELT",
+        "url": "https://www.moneycontrol.com/education/politician-by-day-army-soldier-by-night-who-is-chris-coghlan-the-46-year-old-british-mp-ready-to-leave-parliament-to-fight-in-a-war-article-14113106.html",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-29T11:45:00Z"
+      },
+      {
+        "title": "Russia admits cruise missile entered finnish airspace",
+        "source": "GDELT",
+        "url": "https://www.rttnews.com/3725829/russia-admits-cruise-missile-entered-finnish-airspace.aspx",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T11:45:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 145,
+    "event_count": 137,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 89,
-      "airstrike": 31,
-      "thermal": 12,
-      "humanitarian": 13
+      "battle": 87,
+      "airstrike": 30,
+      "thermal": 8,
+      "humanitarian": 12
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 19,
-      "UNVERIFIED": 126
+      "CORROBORATED": 20,
+      "UNVERIFIED": 117
     },
     "intensity_30d": [
       {
@@ -399,66 +399,66 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-27",
         "label": "12-27",
-        "events": 81
+        "events": 45
       },
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 49
+        "events": 54
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 14
+        "events": 38
       }
     ],
     "top_sources": [
       {
-        "title": "Gaza death toll from israeli strikes climbs to officials report",
+        "title": "Conventional military clash — Tehran, Tehran, Iran",
         "source": "GDELT",
-        "url": "https://jowhar.com/gaza-death-toll-from-israeli-strikes-climbs-to-75000-officials-report/",
+        "url": "https://www.israelnationalnews.com/news/439837",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-29T03:30:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "Gaza war death toll reaches health ministry",
+        "title": "Conventional military clash — Ashdod, HaDarom, Israel",
         "source": "GDELT",
-        "url": "https://www.deccanchronicle.com/west-asia/gaza-war-death-toll-reaches-75000-health-ministry-2018291",
+        "url": "https://www.israelnationalnews.com/news/439863",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T12:15:00Z"
+      },
+      {
+        "title": "Gaza war death toll reaches",
+        "source": "GDELT",
+        "url": "https://dailytrust.com/gaza-war-death-toll-reaches-75000/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-29T03:30:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "From peace candidate to warmonger president oped",
+        "title": "Cuba iran ties cited in us airstrike aftermath analyst claims israel has degraded hezbollah",
         "source": "GDELT",
-        "url": "https://www.eurasiareview.com/29122026-from-peace-candidate-to-warmonger-president-oped/",
+        "url": "https://news.crossmap.com/2026/12/29/cuba-iran-ties-cited-in-us-airstrike-aftermath-analyst-claims-israel-has-degraded-hezbollah/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "Israel bombs eastern lebanon day after killing hezbollah commander",
+        "title": "Article 984e072c 4b15 4a7f b1e5 887d13ced8b0",
         "source": "GDELT",
-        "url": "https://www.tamilguardian.com/content/israel-bombs-eastern-lebanon-day-after-killing-hezbollah-commander",
+        "url": "https://trinidadexpress.com/news/local/we-re-not-finished/article_984e072c-4b15-4a7f-b1e5-887d13ced8b0.html",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-29T03:15:00Z"
+        "timestamp": "2026-12-29T11:45:00Z"
       },
       {
-        "title": "Global terror iran accused of recruiting pakistanis to target jews in india and south africa",
+        "title": "Conventional military clash — Tel Hashomer, HaMerkaz, Israel",
         "source": "GDELT",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2641803/global-terror-iran-accused-of-recruiting-pakistanis-to-target-jews-in-india-and-south-africa.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:00:00Z"
-      },
-      {
-        "title": "Article 8f8c31e7 8932 4595 8394 a6e7bf0e2370",
-        "source": "GDELT",
-        "url": "http://www.thegazette.com/news/local/belle-plaine-woman-in-the-giving-spirit-this-christmas/article_8f8c31e7-8932-4595-8394-a6e7bf0e2370.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:00:00Z"
+        "url": "https://www.israelnationalnews.com/news/439849",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-29T11:45:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 127,
+    "event_count": 111,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 94,
-      "airstrike": 7,
+      "battle": 86,
+      "airstrike": 5,
       "thermal": 0,
-      "humanitarian": 26
+      "humanitarian": 20
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 125
+      "UNVERIFIED": 109
     },
     "intensity_30d": [
       {
@@ -635,7 +635,7 @@
       {
         "date": "2026-12-27",
         "label": "12-27",
-        "events": 57
+        "events": 32
       },
       {
         "date": "2026-12-28",
@@ -645,51 +645,51 @@
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 18
+        "events": 27
       }
     ],
     "top_sources": [
       {
-        "title": "2026 consensus arrangement rainbow coalition others dominated issues in apc",
+        "title": "Tinubu condoles with chad over killing of 56 soldiers",
         "source": "GDELT",
-        "url": "https://thesun.ng/2026-consensus-arrangement-rainbow-coalition-others-dominated-issues-in-apc/",
+        "url": "https://dailytrust.com/tinubu-condoles-with-chad-over-killing-of-56-soldiers/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "As tinubu observes annual ritual called budget presentation",
+        "title": "Photos ₦68tn budget tight security as tinubu heads to national assembly",
         "source": "GDELT",
-        "url": "https://punchng.com/as-tinubu-observes-annual-ritual-called-budget-presentation/",
+        "url": "https://punchng.com/photos-%E2%82%A668tn-budget-tight-security-as-tinubu-heads-to-national-assembly/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
+        "timestamp": "2026-12-29T12:15:00Z"
       },
       {
-        "title": "New indictment alex pretti death legal sham",
+        "title": "Humanitarian aid operation — Jebba, Gombe, Nigeria",
         "source": "GDELT",
-        "url": "https://calgarysun.com/opinion/columnists/new-indictment-alex-pretti-death-legal-sham/",
+        "url": "https://allafrica.com/stories/202612290242.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
+        "timestamp": "2026-12-29T11:30:00Z"
       },
       {
-        "title": "From peace candidate to warmonger president oped",
+        "title": "Army police offensive forces bandits to abandon abducted father daughter in kogi",
         "source": "GDELT",
-        "url": "https://www.eurasiareview.com/29122026-from-peace-candidate-to-warmonger-president-oped/",
+        "url": "https://nationalaccordnewspaper.com/army-police-offensive-forces-bandits-to-abandon-abducted-father-daughter-in-kogi/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
+        "timestamp": "2026-12-29T11:30:00Z"
       },
       {
-        "title": "Nigerian professor urges african countries to deploy troops to cuba as trump announces us strike",
+        "title": "Attacks kill 34 christians in mozambique 56 chad troops",
         "source": "GDELT",
-        "url": "https://www.ghanamma.com/2026/12/29/nigerian-professor-urges-african-countries-to-deploy-troops-to-cuba-as-trump-announces-us-strike/",
+        "url": "https://newstodaynet.com/2026/12/29/attacks-kill-34-christians-in-mozambique-56-chad-troops/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T02:45:00Z"
+        "timestamp": "2026-12-29T11:30:00Z"
       },
       {
-        "title": "Us adds 15 nigerians to deportation list total hits 172",
+        "title": "Troops rescue 6 kidnap victims in mariga lga of niger state",
         "source": "GDELT",
-        "url": "https://punchng.com/us-adds-15-nigerians-to-deportation-list-total-hits-172/",
+        "url": "https://nationalaccordnewspaper.com/troops-rescue-6-kidnap-victims-in-mariga-lga-of-niger-state/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T02:30:00Z"
+        "timestamp": "2026-12-29T11:30:00Z"
       }
     ]
   },
@@ -712,18 +712,476 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 23,
+    "event_count": 27,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 8,
-      "airstrike": 14,
+      "battle": 11,
+      "airstrike": 15,
       "thermal": 0,
       "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 1,
+      "UNVERIFIED": 26
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 0
+      },
+      {
+        "date": "2026-12-23",
+        "label": "12-23",
+        "events": 0
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
+      },
+      {
+        "date": "2026-12-25",
+        "label": "12-25",
+        "events": 0
+      },
+      {
+        "date": "2026-12-26",
+        "label": "12-26",
+        "events": 0
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 11
+      },
+      {
+        "date": "2026-12-28",
+        "label": "12-28",
+        "events": 8
+      },
+      {
+        "date": "2026-12-29",
+        "label": "12-29",
+        "events": 8
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "Children in yemens sanaa live in fear of going to school",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T11:15:00Z"
+      },
+      {
+        "title": "Us envoy condemns houthi brutality as fighting rages in taiz",
+        "source": "GDELT",
+        "url": "https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T11:15:00Z"
+      },
+      {
+        "title": "Saudi airstrike on yemeni market kills at least 15 injures dozens",
+        "source": "GDELT",
+        "url": "https://www.presstv.co.uk/Detail/2026/12/29/784336/saudi-airstrike-on-yemeni-market-kills-at-least-15-injures-dozens",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T10:15:00Z"
+      },
+      {
+        "title": "From peace candidate to warmonger president oped",
+        "source": "GDELT",
+        "url": "https://www.eurasiareview.com/29122026-from-peace-candidate-to-warmonger-president-oped/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T03:15:00Z"
+      },
+      {
+        "title": "Conventional military clash — Lahj, La?ij, Yemen",
+        "source": "GDELT",
+        "url": "https://sana.sy/en/international/2372315/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T00:15:00Z"
+      },
+      {
+        "title": "12 killed in airstrike at yemeni market",
+        "source": "GDELT",
+        "url": "https://www.newindianexpress.com/world/2026/Dec/28/12-killed-in-airstrike-at-yemeni-market",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-28T20:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": "sudan-civil-war",
+    "name": "Sudan Civil War",
+    "region": "Northeast Africa",
+    "countries": [
+      "Sudan",
+      "South Sudan"
+    ],
+    "center": [
+      30.2,
+      15.5
+    ],
+    "factions": [
+      "Sudanese Armed Forces (SAF)",
+      "Rapid Support Forces (RSF)"
+    ],
+    "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
+    "event_count": 26,
+    "fatalities_est": 0,
+    "activity_level": "HIGH",
+    "by_type": {
+      "battle": 22,
+      "airstrike": 1,
+      "thermal": 1,
+      "humanitarian": 2
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
+      "UNVERIFIED": 26
+    },
+    "intensity_30d": [
+      {
+        "date": "2026-11-30",
+        "label": "11-30",
+        "events": 0
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12-01",
+        "events": 0
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12-02",
+        "events": 0
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12-03",
+        "events": 0
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12-04",
+        "events": 0
+      },
+      {
+        "date": "2026-12-05",
+        "label": "12-05",
+        "events": 0
+      },
+      {
+        "date": "2026-12-06",
+        "label": "12-06",
+        "events": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "12-07",
+        "events": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "12-08",
+        "events": 0
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12-09",
+        "events": 0
+      },
+      {
+        "date": "2026-12-10",
+        "label": "12-10",
+        "events": 0
+      },
+      {
+        "date": "2026-12-11",
+        "label": "12-11",
+        "events": 0
+      },
+      {
+        "date": "2026-12-12",
+        "label": "12-12",
+        "events": 0
+      },
+      {
+        "date": "2026-12-13",
+        "label": "12-13",
+        "events": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "12-14",
+        "events": 0
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12-15",
+        "events": 0
+      },
+      {
+        "date": "2026-12-16",
+        "label": "12-16",
+        "events": 0
+      },
+      {
+        "date": "2026-12-17",
+        "label": "12-17",
+        "events": 0
+      },
+      {
+        "date": "2026-12-18",
+        "label": "12-18",
+        "events": 0
+      },
+      {
+        "date": "2026-12-19",
+        "label": "12-19",
+        "events": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12-20",
+        "events": 0
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12-21",
+        "events": 0
+      },
+      {
+        "date": "2026-12-22",
+        "label": "12-22",
+        "events": 0
+      },
+      {
+        "date": "2026-12-23",
+        "label": "12-23",
+        "events": 0
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12-24",
+        "events": 0
+      },
+      {
+        "date": "2026-12-25",
+        "label": "12-25",
+        "events": 0
+      },
+      {
+        "date": "2026-12-26",
+        "label": "12-26",
+        "events": 0
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12-27",
+        "events": 7
+      },
+      {
+        "date": "2026-12-28",
+        "label": "12-28",
+        "events": 8
+      },
+      {
+        "date": "2026-12-29",
+        "label": "12-29",
+        "events": 11
+      }
+    ],
+    "top_sources": [
+      {
+        "title": "2026 12 29 msf shuts clinics in south sudan after armed attacks",
+        "source": "GDELT",
+        "url": "https://www.timeslive.co.za/news/africa/2026-12-29-msf-shuts-clinics-in-south-sudan-after-armed-attacks/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T12:15:00Z"
+      },
+      {
+        "title": "Sudan ethiopia aggressor state gallabat border closed rsf",
+        "source": "GDELT",
+        "url": "https://www.newdelhitimes.com/sudan-ethiopia-aggressor-state-gallabat-border-closed-rsf/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T11:15:00Z"
+      },
+      {
+        "title": "Libya condemns attacks sudan eastern border ministry",
+        "source": "GDELT",
+        "url": "https://www.riotimesonline.com/libya-condemns-attacks-sudan-eastern-border-ministry/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T06:15:00Z"
+      },
+      {
+        "title": "10 historic structures moved to remarkable new homes",
+        "source": "GDELT",
+        "url": "https://listverse.com/2026/12/28/10-historic-structures-moved-to-remarkable-new-homes/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T06:15:00Z"
+      },
+      {
+        "title": "Article e37bb42b e47f 5e4d 8b77 e5d9a9988a96",
+        "source": "GDELT",
+        "url": "https://www.bakersfield.com/ap/national/dna-evidence-leads-to-murder-charges-56-years-after-colorado-teen-s-killing/article_e37bb42b-e47f-5e4d-8b77-e5d9a9988a96.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T03:30:00Z"
+      },
+      {
+        "title": "Sudan recalls ambassador and declares ethiopia aggressor state",
+        "source": "GDELT",
+        "url": "https://www.tamilguardian.com/content/sudan-recalls-ambassador-and-declares-ethiopia-aggressor-state",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T03:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": "myanmar-conflict",
+    "name": "Myanmar Civil Conflict",
+    "region": "Southeast Asia",
+    "countries": [
+      "Myanmar",
+      "Burma"
+    ],
+    "center": [
+      96.1,
+      20.5
+    ],
+    "factions": [
+      "Tatmadaw (SAC Junta)",
+      "Three Brotherhood Alliance",
+      "People’s Defense Force (PDF)",
+      "Arakan Army"
+    ],
+    "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
+    "event_count": 22,
+    "fatalities_est": 0,
+    "activity_level": "HIGH",
+    "by_type": {
+      "battle": 15,
+      "airstrike": 2,
+      "thermal": 2,
+      "humanitarian": 3
+    },
+    "by_tier": {
+      "VERIFIED": 0,
+      "CORROBORATED": 0,
       "UNVERIFIED": 22
     },
     "intensity_30d": [
@@ -865,250 +1323,48 @@
       {
         "date": "2026-12-27",
         "label": "12-27",
-        "events": 14
+        "events": 5
       },
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 7
+        "events": 12
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 2
+        "events": 5
       }
     ],
     "top_sources": [
       {
-        "title": "From peace candidate to warmonger president oped",
+        "title": "Conventional military clash — Thailand",
         "source": "GDELT",
-        "url": "https://www.eurasiareview.com/29122026-from-peace-candidate-to-warmonger-president-oped/",
+        "url": "https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261229_12088082.htm",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
+        "timestamp": "2026-12-29T12:00:00Z"
       },
       {
-        "title": "12 killed in airstrike at yemeni market",
+        "title": "Shanghai grumman showcases three firefighting vehicles for supertall buildings in guangzhou",
         "source": "GDELT",
-        "url": "https://www.newindianexpress.com/world/2026/Dec/28/12-killed-in-airstrike-at-yemeni-market",
+        "url": "https://en.antaranews.com/news/451844/shanghai-grumman-showcases-three-firefighting-vehicles-for-supertall-buildings-in-guangzhou",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T20:15:00Z"
+        "timestamp": "2026-12-29T10:15:00Z"
       },
       {
-        "title": "12 killed in airstrike on yemeni market",
+        "title": "A shield against emerging threats bangladeshs acquisition of mrca and indigenous uav capabilities oped",
         "source": "GDELT",
-        "url": "https://mobile.naharnet.com/stories/en/324705-12-killed-in-airstrike-on-yemeni-market",
+        "url": "https://www.eurasiareview.com/28122026-a-shield-against-emerging-threats-bangladeshs-acquisition-of-mrca-and-indigenous-uav-capabilities-oped/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T16:45:00Z"
+        "timestamp": "2026-12-29T06:15:00Z"
       },
       {
-        "title": "12 killed in airstrike at yemeni market and other mideast news",
+        "title": "Will india hand over hasina what extradition treaty says",
         "source": "GDELT",
-        "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/28/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news",
+        "url": "https://www.hngn.com/articles/274268/20261228/will-india-hand-over-hasina-what-extradition-treaty-says.htm",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T14:45:00Z"
+        "timestamp": "2026-12-29T04:15:00Z"
       },
-      {
-        "title": "Saudi led coalition rejects houthi claims it targeted presidential palace in yemens capital",
-        "source": "GDELT",
-        "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital/4172838",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T08:30:00Z"
-      },
-      {
-        "title": "Debris from intercepted missile kills 2 women in saudi capital as houthis are blamed",
-        "source": "GDELT",
-        "url": "https://www.whec.com/ap-top-news/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T03:30:00Z"
-      }
-    ]
-  },
-  {
-    "id": "myanmar-conflict",
-    "name": "Myanmar Civil Conflict",
-    "region": "Southeast Asia",
-    "countries": [
-      "Myanmar",
-      "Burma"
-    ],
-    "center": [
-      96.1,
-      20.5
-    ],
-    "factions": [
-      "Tatmadaw (SAC Junta)",
-      "Three Brotherhood Alliance",
-      "People’s Defense Force (PDF)",
-      "Arakan Army"
-    ],
-    "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 19,
-    "fatalities_est": 0,
-    "activity_level": "HIGH",
-    "by_type": {
-      "battle": 14,
-      "airstrike": 2,
-      "thermal": 0,
-      "humanitarian": 3
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 19
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 0
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 0
-      },
-      {
-        "date": "2026-12-23",
-        "label": "12-23",
-        "events": 0
-      },
-      {
-        "date": "2026-12-24",
-        "label": "12-24",
-        "events": 0
-      },
-      {
-        "date": "2026-12-25",
-        "label": "12-25",
-        "events": 0
-      },
-      {
-        "date": "2026-12-26",
-        "label": "12-26",
-        "events": 0
-      },
-      {
-        "date": "2026-12-27",
-        "label": "12-27",
-        "events": 8
-      },
-      {
-        "date": "2026-12-28",
-        "label": "12-28",
-        "events": 11
-      },
-      {
-        "date": "2026-12-29",
-        "label": "12-29",
-        "events": 0
-      }
-    ],
-    "top_sources": [
       {
         "title": "Ms kwanzaa creator maulana karenga jacob Soboroff interview kidnapping torture criminal",
         "source": "GDELT",
@@ -1122,262 +1378,6 @@
         "url": "http://www.rexburgstandardjournal.com/opinion/opinion-a-light-that-shines-in-the-darkness/article_cd6fe996-9a7f-4e51-ab3f-523494db5cbb.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-28T20:15:00Z"
-      },
-      {
-        "title": "Andaman and nicobar police seize 125 kg methamphetamine",
-        "source": "GDELT",
-        "url": "https://www.rediff.com/news/report/andaman-and-nicobar-police-seize-125-kg-methamphetamine/20261228.htm",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T16:45:00Z"
-      },
-      {
-        "title": "Bangladeshi police officer killed 16 injured in attacks blamed on awami league supporters",
-        "source": "GDELT",
-        "url": "https://www.arabtimesonline.com/news/bangladeshi-police-officer-killed-16-injured-in-attacks-blamed-on-awami-league-supporters/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T09:00:00Z"
-      },
-      {
-        "title": "Meghalaya mine blast smoke odour from two more shafts as ndrf searches 180 feet underground",
-        "source": "GDELT",
-        "url": "https://www.moneycontrol.com/news/india/meghalaya-mine-blast-smoke-odour-from-two-more-shafts-as-ndrf-searches-180-feet-underground-14112440.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T09:00:00Z"
-      },
-      {
-        "title": "Doctor woke up morgue after",
-        "source": "GDELT",
-        "url": "https://www.irishmirror.ie/news/weird-news/doctor-woke-up-morgue-after-37999115",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T07:30:00Z"
-      }
-    ]
-  },
-  {
-    "id": "sudan-civil-war",
-    "name": "Sudan Civil War",
-    "region": "Northeast Africa",
-    "countries": [
-      "Sudan",
-      "South Sudan"
-    ],
-    "center": [
-      30.2,
-      15.5
-    ],
-    "factions": [
-      "Sudanese Armed Forces (SAF)",
-      "Rapid Support Forces (RSF)"
-    ],
-    "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 18,
-    "fatalities_est": 0,
-    "activity_level": "HIGH",
-    "by_type": {
-      "battle": 16,
-      "airstrike": 1,
-      "thermal": 0,
-      "humanitarian": 1
-    },
-    "by_tier": {
-      "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 18
-    },
-    "intensity_30d": [
-      {
-        "date": "2026-11-30",
-        "label": "11-30",
-        "events": 0
-      },
-      {
-        "date": "2026-12-01",
-        "label": "12-01",
-        "events": 0
-      },
-      {
-        "date": "2026-12-02",
-        "label": "12-02",
-        "events": 0
-      },
-      {
-        "date": "2026-12-03",
-        "label": "12-03",
-        "events": 0
-      },
-      {
-        "date": "2026-12-04",
-        "label": "12-04",
-        "events": 0
-      },
-      {
-        "date": "2026-12-05",
-        "label": "12-05",
-        "events": 0
-      },
-      {
-        "date": "2026-12-06",
-        "label": "12-06",
-        "events": 0
-      },
-      {
-        "date": "2026-12-07",
-        "label": "12-07",
-        "events": 0
-      },
-      {
-        "date": "2026-12-08",
-        "label": "12-08",
-        "events": 0
-      },
-      {
-        "date": "2026-12-09",
-        "label": "12-09",
-        "events": 0
-      },
-      {
-        "date": "2026-12-10",
-        "label": "12-10",
-        "events": 0
-      },
-      {
-        "date": "2026-12-11",
-        "label": "12-11",
-        "events": 0
-      },
-      {
-        "date": "2026-12-12",
-        "label": "12-12",
-        "events": 0
-      },
-      {
-        "date": "2026-12-13",
-        "label": "12-13",
-        "events": 0
-      },
-      {
-        "date": "2026-12-14",
-        "label": "12-14",
-        "events": 0
-      },
-      {
-        "date": "2026-12-15",
-        "label": "12-15",
-        "events": 0
-      },
-      {
-        "date": "2026-12-16",
-        "label": "12-16",
-        "events": 0
-      },
-      {
-        "date": "2026-12-17",
-        "label": "12-17",
-        "events": 0
-      },
-      {
-        "date": "2026-12-18",
-        "label": "12-18",
-        "events": 0
-      },
-      {
-        "date": "2026-12-19",
-        "label": "12-19",
-        "events": 0
-      },
-      {
-        "date": "2026-12-20",
-        "label": "12-20",
-        "events": 0
-      },
-      {
-        "date": "2026-12-21",
-        "label": "12-21",
-        "events": 0
-      },
-      {
-        "date": "2026-12-22",
-        "label": "12-22",
-        "events": 0
-      },
-      {
-        "date": "2026-12-23",
-        "label": "12-23",
-        "events": 0
-      },
-      {
-        "date": "2026-12-24",
-        "label": "12-24",
-        "events": 0
-      },
-      {
-        "date": "2026-12-25",
-        "label": "12-25",
-        "events": 0
-      },
-      {
-        "date": "2026-12-26",
-        "label": "12-26",
-        "events": 0
-      },
-      {
-        "date": "2026-12-27",
-        "label": "12-27",
-        "events": 7
-      },
-      {
-        "date": "2026-12-28",
-        "label": "12-28",
-        "events": 6
-      },
-      {
-        "date": "2026-12-29",
-        "label": "12-29",
-        "events": 5
-      }
-    ],
-    "top_sources": [
-      {
-        "title": "Article e37bb42b e47f 5e4d 8b77 e5d9a9988a96",
-        "source": "GDELT",
-        "url": "https://www.bakersfield.com/ap/national/dna-evidence-leads-to-murder-charges-56-years-after-colorado-teen-s-killing/article_e37bb42b-e47f-5e4d-8b77-e5d9a9988a96.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:30:00Z"
-      },
-      {
-        "title": "Sudan recalls ambassador and declares ethiopia aggressor state",
-        "source": "GDELT",
-        "url": "https://www.tamilguardian.com/content/sudan-recalls-ambassador-and-declares-ethiopia-aggressor-state",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
-      },
-      {
-        "title": "Storm to soak kern county bring mountain snow and hazardous travel late week",
-        "source": "GDELT",
-        "url": "https://bakersfieldnow.com/news/local/storm-to-soak-kern-county-bring-mountain-snow-and-hazardous-travel-late-week",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T03:15:00Z"
-      },
-      {
-        "title": "Sudan recalls ambassador to Ethiopia over alleged RSF support",
-        "source": "GDELT",
-        "url": "https://brudirect.com/post/Sudan-recalls-ambassador-to-Ethiopia-over-alleged-RSF-support",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T20:15:00Z"
-      },
-      {
-        "title": "Countries that paid the price for conflicts beyond their borders in 2026 article",
-        "source": "GDELT",
-        "url": "https://www.moneycontrol.com/world/countries-that-paid-the-price-for-conflicts-beyond-their-borders-in-2026-article-14112510.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T11:30:00Z"
-      },
-      {
-        "title": "Western equatoria cepo condemn alleged rape of three girls abduction of 21 people in nagero",
-        "source": "GDELT",
-        "url": "https://eyeradio.org/western-equatoria-cepo-condemn-alleged-rape-of-three-girls-abduction-of-21-people-in-nagero/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-28T09:15:00Z"
       }
     ]
   },
@@ -1402,11 +1402,11 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 11,
+    "event_count": 8,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 10,
+      "battle": 7,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 1
@@ -1414,7 +1414,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 11
+      "UNVERIFIED": 8
     },
     "intensity_30d": [
       {
@@ -1550,12 +1550,12 @@
       {
         "date": "2026-12-26",
         "label": "12-26",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-27",
         "label": "12-27",
-        "events": 5
+        "events": 3
       },
       {
         "date": "2026-12-28",
@@ -1632,19 +1632,19 @@
       "Ethiopian National Defense Force"
     ],
     "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
-    "event_count": 0,
+    "event_count": 1,
     "fatalities_est": 0,
     "activity_level": "MONITORED",
     "by_type": {
       "battle": 0,
-      "airstrike": 0,
+      "airstrike": 1,
       "thermal": 0,
       "humanitarian": 0
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 0
+      "UNVERIFIED": 1
     },
     "intensity_30d": [
       {
@@ -1795,9 +1795,17 @@
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 0
+        "events": 1
       }
     ],
-    "top_sources": []
+    "top_sources": [
+      {
+        "title": "Us strikes havana military sites washington father wins lgbt opt out hallow co founder on porn addiction",
+        "source": "GDELT",
+        "url": "https://www.christianpost.com/podcast/us-strikes-havana-military-sites-washington-father-wins-lgbt-opt-out-hallow-co-founder-on-porn-addiction.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-29T06:15:00Z"
+      }
+    ]
   }
 ]
