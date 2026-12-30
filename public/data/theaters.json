@@ -17,19 +17,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 164,
+    "event_count": 156,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 69,
-      "airstrike": 58,
-      "thermal": 31,
+      "battle": 62,
+      "airstrike": 56,
+      "thermal": 32,
       "humanitarian": 6
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 16,
-      "UNVERIFIED": 148
+      "CORROBORATED": 17,
+      "UNVERIFIED": 139
     },
     "intensity_30d": [
       {
@@ -170,61 +170,61 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 39
+        "events": 7
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 102
+        "events": 104
       },
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 23
+        "events": 45
       }
     ],
     "top_sources": [
       {
-        "title": "Ai agents artificial intelligence automated disinformation",
+        "title": "Russia and ukraine begin final stage of their largest prisoner of war swap russian media say",
         "source": "GDELT",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "url": "https://panow.com/2026/12/30/russia-and-ukraine-begin-final-stage-of-their-largest-prisoner-of-war-swap-russian-media-say/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Ukraine war latest casualties reported as russia strikes kyiv ahead of new year ceasefire",
+        "title": "Small arms & light weapons engagement — Helsinki, Eteläuomen Läi, Finland",
         "source": "GDELT",
-        "url": "https://news.az/news/ukraine-war-latest-casualties-reported-as-russia-strikes-kyiv-ahead-of-new-year-ceasefire",
+        "url": "https://www.azernews.az/analysis/270166.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Russia fires missiles on kyiv hours before new year truce",
+        "title": "Russia and ukraine exchange deadly strikes ahead of new year ceasefire",
         "source": "GDELT",
-        "url": "https://www.newindianexpress.com/world/2026/Dec/30/russia-fires-missiles-on-kyiv-hours-before-new-year-truce",
+        "url": "http://www.bgnes.com/conflicts/russia-and-ukraine-exchange-deadly-strikes-ahead-of-new-year-ceasefire",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T17:00:00Z"
+      },
+      {
+        "title": "Putin russia oligarchs finland apology",
+        "source": "GDELT",
+        "url": "https://www.mirror.co.uk/news/world-news/putin-russia-oligarchs-finland-apology-38024209",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Finland shoots down nuclear capable",
+        "title": "7VLICCA2EU4CXBTT2R2H36JG6U",
         "source": "GDELT",
-        "url": "https://www.aol.com/articles/finland-shoots-down-nuclear-capable-012247000.html",
+        "url": "https://www.wgauradio.com/news/world/russia-hits/7VLICCA2EU4CXBTT2R2H36JG6U/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Putin threatens romania but putin signed an agreement not to threaten romania",
+        "title": "Bulgarias maritime administration agency begins emergency rescue operation to tow stranded tanker kairos",
         "source": "GDELT",
-        "url": "https://www.bursa.ro/putin-threatens-romania-but-putin-signed-an-agreement-not-to-threaten-romania-23795161",
+        "url": "https://sofiaglobe.com/2026/12/30/bulgarias-maritime-administration-agency-begins-emergency-rescue-operation-to-tow-stranded-tanker-kairos/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
-      },
-      {
-        "title": "Humanitarian aid operation — Zhytomyr, Zhytomyrs'ka Oblast', Ukraine",
-        "source": "GDELT",
-        "url": "https://en.interfax.com.ua/news/general/1259641.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 117,
+    "event_count": 120,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 73,
-      "airstrike": 25,
+      "battle": 71,
+      "airstrike": 28,
       "thermal": 10,
-      "humanitarian": 9
+      "humanitarian": 11
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 17,
-      "UNVERIFIED": 100
+      "CORROBORATED": 14,
+      "UNVERIFIED": 106
     },
     "intensity_30d": [
       {
@@ -404,61 +404,61 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 31
+        "events": 6
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 56
+        "events": 57
       },
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 30
+        "events": 57
       }
     ],
     "top_sources": [
       {
-        "title": "Us envoy says theres no date yet for next syria israel talks as he pushes for constructive dialogue",
+        "title": "Donald trump israel intelligence cuba drones",
         "source": "GDELT",
-        "url": "https://www.newindianexpress.com/world/2026/Dec/30/us-envoy-says-theres-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "url": "https://newrepublic.com/post/219437/donald-trump-israel-intelligence-cuba-drones",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Politics and diplomacy",
+        "title": "Palestinian city rawabi israel stranglehold",
         "source": "GDELT",
-        "url": "https://www.jpost.com:443/israel-news/politics-and-diplomacy/article-919770",
+        "url": "https://dailycaller.com/2026/12/30/palestinian-city-rawabi-israel-stranglehold/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Article 0d1a345c 9139 53cf 9348 d2b36284016c",
+        "title": "Trump learned cuba threat israel intelligence report",
         "source": "GDELT",
-        "url": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+        "url": "https://www.washingtonexaminer.com/policy/national-security/4847732/trump-learned-cuba-threat-israel-intelligence-report/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Immigration israel france uk surges 2026 amid persistently high antisemitism",
+        "title": "Iranian media blame israel for scientist s assassination near tehran",
         "source": "GDELT",
-        "url": "https://www.algemeiner.com/2026/12/29/immigration-israel-france-uk-surges-2026-amid-persistently-high-antisemitism/",
+        "url": "https://news.az/news/iranian-media-blame-israel-for-scientist-s-assassination-near-tehran",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:00:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "28 killed by strike in yemen 10 year old palestinian killed in gaza",
+        "title": "Hamas financing spain",
         "source": "GDELT",
-        "url": "https://theshillongtimes.com/2026/12/30/28-killed-by-strike-in-yemen-10-year-old-palestinian-killed-in-gaza/",
+        "url": "https://www.washingtonexaminer.com/op-eds/4845231/hamas-financing-spain/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:00:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Two zimbabweans shot dead in johannesburg",
+        "title": "GLIKCUIN6U4ZLAG4XKGPT2N6IU",
         "source": "GDELT",
-        "url": "https://www.newzimbabwe.com/two-zimbabweans-shot-dead-in-johannesburg/",
+        "url": "https://www.wgauradio.com/news/world/vessel-is-ablaze/GLIKCUIN6U4ZLAG4XKGPT2N6IU/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:00:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 82,
+    "event_count": 75,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 58,
-      "airstrike": 4,
+      "battle": 52,
+      "airstrike": 3,
       "thermal": 0,
       "humanitarian": 20
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 82
+      "UNVERIFIED": 75
     },
     "intensity_30d": [
       {
@@ -635,7 +635,7 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 21
+        "events": 6
       },
       {
         "date": "2026-12-29",
@@ -645,51 +645,51 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 15
+        "events": 23
       }
     ],
     "top_sources": [
+      {
+        "title": "Police team arrives in rivers to probe alleged assassination attempt on amaechi",
+        "source": "GDELT",
+        "url": "https://punchng.com/police-team-arrives-in-rivers-to-probe-alleged-assassination-attempt-on-amaechi/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T17:00:00Z"
+      },
+      {
+        "title": "Eko centennial lions feed 200 indigent residents in ikorodu challenge wealthy nigerians to give",
+        "source": "GDELT",
+        "url": "https://pmnewsnigeria.com/2026/12/30/eko-centennial-lions-feed-200-indigent-residents-in-ikorodu-challenge-wealthy-nigerians-to-give/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T16:45:00Z"
+      },
+      {
+        "title": "Mumbai crime illegal loan recovery call centre busted in goregaon for allegedly misusing credit card holders data 2 detained",
+        "source": "GDELT",
+        "url": "https://www.freepressjournal.in/mumbai/mumbai-crime-illegal-loan-recovery-call-centre-busted-in-goregaon-for-allegedly-misusing-credit-card-holders-data-2-detained",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T16:15:00Z"
+      },
+      {
+        "title": "Sowore campaigns in abia vows to secure nnamdi kanus release",
+        "source": "GDELT",
+        "url": "https://www.premiumtimesng.com/news/top-news/935795-sowore-campaigns-in-abia-vows-to-secure-nnamdi-kanus-release.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T15:00:00Z"
+      },
+      {
+        "title": "Show dem camp have been added to the ynaija masterlist",
+        "source": "GDELT",
+        "url": "https://ynaija.com/show-dem-camp-have-been-added-to-the-ynaija-masterlist/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T11:00:00Z"
+      },
       {
         "title": "Conventional military clash — Kekere, Nigeria (general), Nigeria",
         "source": "GDELT",
         "url": "https://allafrica.com/stories/202612300117.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-30T08:30:00Z"
-      },
-      {
-        "title": "Weaponisation of poverty must nigerians risk their lives to survive",
-        "source": "GDELT",
-        "url": "https://www.thisdaylive.com/2026/12/30/weaponisation-of-poverty-must-nigerians-risk-their-lives-to-survive/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:30:00Z"
-      },
-      {
-        "title": "Before the next settlement no support without limits on the presidency",
-        "source": "GDELT",
-        "url": "https://wardheernews.com/before-the-next-settlement-no-support-without-limits-on-the-presidency/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:30:00Z"
-      },
-      {
-        "title": "Conventional military clash — Sabon Gari, Katsina, Nigeria",
-        "source": "GDELT",
-        "url": "https://allafrica.com/stories/202612300047.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T06:30:00Z"
-      },
-      {
-        "title": "Tinubus n10bn campaign ceiling who pays more by blaise udunze",
-        "source": "GDELT",
-        "url": "https://www.opinionnigeria.com/tinubus-n10bn-campaign-ceiling-who-pays-more-by-blaise-udunze/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T06:30:00Z"
-      },
-      {
-        "title": "Owerri plane crash sole survivor remains in icu nsib recovers black box",
-        "source": "GDELT",
-        "url": "https://www.thisdaylive.com/2026/12/30/owerri-plane-crash-sole-survivor-remains-in-icu-nsib-recovers-black-box/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T04:30:00Z"
       }
     ]
   },
@@ -710,19 +710,19 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 33,
+    "event_count": 42,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 25,
-      "airstrike": 0,
-      "thermal": 1,
-      "humanitarian": 7
+      "battle": 27,
+      "airstrike": 7,
+      "thermal": 0,
+      "humanitarian": 8
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 0,
-      "UNVERIFIED": 33
+      "CORROBORATED": 4,
+      "UNVERIFIED": 38
     },
     "intensity_30d": [
       {
@@ -863,61 +863,61 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 7
+        "events": 0
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 18
+        "events": 19
       },
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 8
+        "events": 23
       }
     ],
     "top_sources": [
       {
-        "title": "Rampant cattle theft prompts 10pm curfew in k NV",
+        "title": "Drone attacks target gedaref el showak and khashm el girba as sites in ethiopia also struck",
         "source": "GDELT",
-        "url": "https://www.newvision.co.ug/category/news/rampant-cattle-theft-prompts-10pm-curfew-in-k-NV_246492_122026",
+        "url": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-target-gedaref-el-showak-and-khashm-el-girba-as-sites-in-ethiopia-also-struck",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Future aid to s sudan will depend on accountability governance reforms us official",
+        "title": "Conditions dire for sudanese refugees in south sudan camps after food aid stops",
         "source": "GDELT",
-        "url": "https://eyeradio.org/future-aid-to-s-sudan-will-depend-on-accountability-governance-reforms-us-official/",
+        "url": "https://www.dabangasudan.org/en/all-news/article/conditions-dire-for-sudanese-refugees-in-south-sudan-camps-after-food-aid-stops",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:30:00Z"
+        "timestamp": "2026-12-30T17:00:00Z"
       },
       {
-        "title": "Msf temporarily closes clinics in south sudan after armed attacks",
+        "title": "Uk rsf gedaref ethiopia",
         "source": "GDELT",
-        "url": "https://www.rnz.co.nz/news/world/3382977/msf-temporarily-closes-clinics-in-south-sudan-after-armed-attacks",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T01:00:00Z"
+        "url": "https://horseedmedia.net/en/uk-rsf-gedaref-ethiopia/429691/",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2026-12-30T16:00:00Z"
       },
       {
-        "title": "Conventional military clash — Gallabat, Al Qa?arif, Sudan",
+        "title": "Rsf steps up offensive with drone attacks in eastern and southern sudan",
         "source": "GDELT",
-        "url": "https://www.thereporterethiopia.com/54335/",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/30/rsf-steps-up-offensive-with-drone-attacks-in-eastern-and-southern-sudan/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T00:45:00Z"
+        "timestamp": "2026-12-30T15:00:00Z"
       },
       {
-        "title": "Ethiopian embassy accuses tplf of operating in sudan and planning advance on addis ababa",
+        "title": "Ethiopia accuses sudans army of trying to drag it into civil war as thousands flee border fighting",
         "source": "GDELT",
-        "url": "https://www.garoweonline.com/en/world/africa/ethiopian-embassy-accuses-tplf-of-operating-in-sudan-and-planning-advance-on-addis-ababa",
+        "url": "https://www.arabnews.com/middle-east/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting-3018263",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T00:30:00Z"
+        "timestamp": "2026-12-30T11:00:00Z"
       },
       {
-        "title": "Two warrap voter centres withhold forms over unpaid wages",
+        "title": "Ethiopia accuses sudans army of trying to drag it into civil war as thousands flee border fighting",
         "source": "GDELT",
-        "url": "https://www.radiotamazuj.org/en/news/article/two-warrap-voter-centres-withhold-forms-over-unpaid-wages",
+        "url": "https://www.winnipegfreepress.com/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T23:30:00Z"
+        "timestamp": "2026-12-30T11:00:00Z"
       }
     ]
   },
@@ -940,19 +940,19 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 28,
+    "event_count": 40,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 15,
-      "airstrike": 13,
-      "thermal": 0,
-      "humanitarian": 0
+      "battle": 20,
+      "airstrike": 17,
+      "thermal": 2,
+      "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 28
+      "UNVERIFIED": 40
     },
     "intensity_30d": [
       {
@@ -1093,61 +1093,61 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 3
+        "events": 0
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 13
+        "events": 14
       },
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 12
+        "events": 26
       }
     ],
     "top_sources": [
       {
-        "title": "Houthis threaten saudi red sea ports",
+        "title": "Bulgarias maritime administration agency begins emergency rescue operation to tow stranded tanker kairos",
         "source": "GDELT",
-        "url": "https://www.khaama.com/houthis-threaten-saudi-red-sea-ports/",
+        "url": "https://sofiaglobe.com/2026/12/30/bulgarias-maritime-administration-agency-begins-emergency-rescue-operation-to-tow-stranded-tanker-kairos/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Tanker at saudi refinery hit projectile maritime agency",
+        "title": "GLIKCUIN6U4ZLAG4XKGPT2N6IU",
         "source": "GDELT",
-        "url": "https://arynews.tv/tanker-at-saudi-refinery-hit-projectile-maritime-agency",
+        "url": "https://www.wgauradio.com/news/world/vessel-is-ablaze/GLIKCUIN6U4ZLAG4XKGPT2N6IU/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:45:00Z"
       },
       {
-        "title": "Article 0d1a345c 9139 53cf 9348 d2b36284016c",
+        "title": "World needs more wisdom and compassion in 2027",
         "source": "GDELT",
-        "url": "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+        "url": "https://www.arabnews.com/opinion/world-needs-more-wisdom-and-compassion-in-2027-3018251",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T08:15:00Z"
+        "timestamp": "2026-12-30T16:30:00Z"
       },
       {
-        "title": "At+Least+35+Killed+In+Massive+Saudi+Strike+On+Red+Sea+Port+City,+Houthis+Say",
+        "title": "Guantanamo yemenis face deportation from oman",
         "source": "GDELT",
-        "url": "https://www.shippingtribune.com/news/shipping/At+Least+35+Killed+In+Massive+Saudi+Strike+On+Red+Sea+Port+City,+Houthis+Say",
+        "url": "https://www.democracynow.org/2026/12/30/guantanamo_yemenis_face_deportation_from_oman",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T07:45:00Z"
+        "timestamp": "2026-12-30T16:15:00Z"
       },
       {
-        "title": "Oil Prices Slip as Massive US Crude Build Overshadows Houthi Attacks",
+        "title": "Duale fires back at gachagua over mass",
         "source": "GDELT",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+        "url": "https://www.kenyan-post.com/2026/12/duale-fires-back-at-gachagua-over-mass.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T07:30:00Z"
+        "timestamp": "2026-12-30T16:15:00Z"
       },
       {
-        "title": "Can Saudi Arabia Secure a Houthi Truce in 2027",
+        "title": "Houthi health ministry says saudi airstrike kills 12 southern yemen",
         "source": "GDELT",
-        "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+        "url": "https://middle-east-online.com/en/houthi-health-ministry-says-saudi-airstrike-kills-12-southern-yemen",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-30T01:00:00Z"
+        "timestamp": "2026-12-30T16:00:00Z"
       }
     ]
   },
@@ -1170,19 +1170,19 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 21,
+    "event_count": 17,
     "fatalities_est": 0,
-    "activity_level": "HIGH",
+    "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 16,
+      "battle": 13,
       "airstrike": 1,
       "thermal": 2,
-      "humanitarian": 2
+      "humanitarian": 1
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 21
+      "UNVERIFIED": 17
     },
     "intensity_30d": [
       {
@@ -1323,20 +1323,27 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 7
+        "events": 1
       },
       {
         "date": "2026-12-29",
         "label": "12-29",
-        "events": 12
+        "events": 13
       },
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 2
+        "events": 3
       }
     ],
     "top_sources": [
+      {
+        "title": "Humanitarian aid operation — Manipur, Uttar Pradesh, India",
+        "source": "GDELT",
+        "url": "https://www.prokerala.com/news/articles/a1855480.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2026-12-30T16:00:00Z"
+      },
       {
         "title": "Tajikistan afghanistan airspace cooperation 2027",
         "source": "GDELT",
@@ -1371,13 +1378,6 @@
         "url": "https://www.bnionline.net/en/news/junta-launches-offensive-and-steps-airstrikes-along-karen-mon-state-border",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-29T19:15:00Z"
-      },
-      {
-        "title": "Article71870054.ece",
-        "source": "GDELT",
-        "url": "https://www.thehindu.com/news/national/congress-neglected-tribals-and-their-leaders-says-minister-jual-oram/article71870054.ece",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-29T18:15:00Z"
       }
     ]
   },
@@ -1402,19 +1402,19 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 14,
+    "event_count": 11,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 12,
+      "battle": 10,
       "airstrike": 1,
       "thermal": 0,
-      "humanitarian": 1
+      "humanitarian": 0
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 14
+      "UNVERIFIED": 11
     },
     "intensity_30d": [
       {
@@ -1555,7 +1555,7 @@
       {
         "date": "2026-12-28",
         "label": "12-28",
-        "events": 3
+        "events": 0
       },
       {
         "date": "2026-12-29",
