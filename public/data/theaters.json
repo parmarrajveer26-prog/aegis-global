@@ -22,19 +22,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 146,
+    "event_count": 148,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 92,
-      "airstrike": 39,
+      "battle": 97,
+      "airstrike": 36,
       "thermal": 6,
       "humanitarian": 9
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 17,
-      "UNVERIFIED": 129
+      "CORROBORATED": 20,
+      "UNVERIFIED": 128
     },
     "intensity_30d": [
       {
@@ -175,7 +175,7 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 67
+        "events": 49
       },
       {
         "date": "2026-12-31",
@@ -185,51 +185,51 @@
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 11
+        "events": 31
       }
     ],
     "top_sources": [
       {
-        "title": "Trump says no attacks imminent but iran is misbehaving 45 76",
+        "title": "How trump can defend his powers as commander in chief",
         "source": "GDELT",
-        "url": "https://myrepublica.com/news/trump-says-no-attacks-imminent-but-iran-is-misbehaving-45-76.html",
+        "url": "https://www.americanthinker.com/articles/2027/01/how-trump-can-defend-his-powers-as-commander-in-chief/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T16:00:00Z"
+      },
+      {
+        "title": "Israeli strikes gaza kill least",
+        "source": "GDELT",
+        "url": "https://www.aol.co.uk/articles/israeli-strikes-gaza-kill-least-150143000.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:45:00Z"
+      },
+      {
+        "title": "Israeli minister who praised killing and torture palestinian children now heads childrens",
+        "source": "GDELT",
+        "url": "https://www.middleeasteye.net/news/israeli-minister-who-praised-killing-and-torture-palestinian-children-now-heads-childrens",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:45:00Z"
+      },
+      {
+        "title": "Unconventional violence / assault — Ramle, HaMerkaz, Israel",
+        "source": "GDELT",
+        "url": "https://www.jpost.com/israel-news/crime-in-israel/article-920051",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:30:00Z"
+      },
+      {
+        "title": "24 security personnel wounded beirut new years eve protests",
+        "source": "GDELT",
+        "url": "https://middle-east-online.com/en/24-security-personnel-wounded-beirut-new-years-eve-protests",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-01T07:30:00Z"
+        "timestamp": "2027-01-01T15:15:00Z"
       },
       {
-        "title": "Conventional military clash — Tehran, Tehran, Iran",
+        "title": "Thousands rally istanbul demand end massacres palestine",
         "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/flashes/702230",
+        "url": "https://middle-east-online.com/en/thousands-rally-istanbul-demand-end-massacres-palestine",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T07:15:00Z"
-      },
-      {
-        "title": "Artillery & tank bombardment — Havana, Ciudad de La Habana, Cuba",
-        "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/440171",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T06:45:00Z"
-      },
-      {
-        "title": "Conventional military clash — Washington, District of Columbia, United States",
-        "source": "GDELT",
-        "url": "https://www.israelnationalnews.com/news/440169",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T06:45:00Z"
-      },
-      {
-        "title": "Israel in cyprus have you got yourself an occupation",
-        "source": "GDELT",
-        "url": "https://cyprus-mail.com/2027/01/01/israel-in-cyprus-have-you-got-yourself-an-occupation",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T03:30:00Z"
-      },
-      {
-        "title": "Hezbollah supporters block roads at several points in Beirut",
-        "source": "GDELT",
-        "url": "https://article.wn.com/view/2026/12/31/Hezbollah_supporters_block_roads_at_several_points_in_Beirut/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T01:30:00Z"
+        "timestamp": "2027-01-01T15:15:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 129,
+    "event_count": 125,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 51,
-      "airstrike": 40,
-      "thermal": 29,
-      "humanitarian": 9
+      "battle": 53,
+      "airstrike": 36,
+      "thermal": 28,
+      "humanitarian": 8
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 16,
-      "UNVERIFIED": 113
+      "CORROBORATED": 15,
+      "UNVERIFIED": 110
     },
     "intensity_30d": [
       {
@@ -404,61 +404,61 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 59
+        "events": 38
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 53
+        "events": 56
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 17
+        "events": 31
       }
     ],
     "top_sources": [
       {
-        "title": "New years day tv suranne jones returns as vengeful doctor foster and shes getting married",
+        "title": "Conventional military clash — Kyiv, Kyyiv, Misto, Ukraine",
         "source": "GDELT",
-        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-years-day-tv-suranne-jones-returns-as-vengeful-doctor-foster-and-shes-getting-married",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T07:00:00Z"
-      },
-      {
-        "title": "20 years on what has the eu done for bulgaria and romania",
-        "source": "GDELT",
-        "url": "https://www.politico.eu/article/20-years-on-what-has-the-eu-done-for-bulgaria-and-romania/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T06:45:00Z"
-      },
-      {
-        "title": "Russia ukraine prisoner exchange uae mediation",
-        "source": "GDELT",
-        "url": "https://www.ibtimes.com.au/russia-ukraine-prisoner-exchange-uae-mediation-1882613",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T06:45:00Z"
-      },
-      {
-        "title": "Russia ukraine mark new year after trading accusations of breaking truce",
-        "source": "GDELT",
-        "url": "https://www.rnz.co.nz/news/world/3397486/russia-ukraine-mark-new-year-after-trading-accusations-of-breaking-truce",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T05:30:00Z"
-      },
-      {
-        "title": "Ukraine training al qaeda linked separatist militants fighting russians in mali",
-        "source": "GDELT",
-        "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T05:30:00Z"
-      },
-      {
-        "title": "Conventional military clash — Moscow, Moskva, Russia",
-        "source": "GDELT",
-        "url": "https://theshillongtimes.com/2027/01/01/world-watch-982/",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-01T05:30:00Z"
+        "timestamp": "2027-01-01T16:00:00Z"
+      },
+      {
+        "title": "2026 lgbtq rights update bright spots in europe despite far right upsurge",
+        "source": "GDELT",
+        "url": "https://76crimes.com/2027/01/01/2026-lgbtq-rights-update-bright-spots-in-europe-despite-far-right-upsurge/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:45:00Z"
+      },
+      {
+        "title": "Latin leaders stand with trump",
+        "source": "GDELT",
+        "url": "https://patriotpost.us/opinion/1003948-latin-leaders-stand-with-trump",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:30:00Z"
+      },
+      {
+        "title": "Message received russia to nato dare to touch kaliningrad harsh retaliation iskanders in position",
+        "source": "GDELT",
+        "url": "https://www.bankingnews.gr/diethni/articles/920359/message-received-russia-to-nato-dare-to-touch-kaliningrad-harsh-retaliation-iskanders-in-position",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:30:00Z"
+      },
+      {
+        "title": "Ukraine russia new year ceasefire six civilians killed kyiv quiet",
+        "source": "GDELT",
+        "url": "https://www.newdelhitimes.com/ukraine-russia-new-year-ceasefire-six-civilians-killed-kyiv-quiet/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:00:00Z"
+      },
+      {
+        "title": "Aerial / missile / drone strike — Russia",
+        "source": "GDELT",
+        "url": "https://antonyloewenstein.com/a-deadly-legacy/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:00:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 70,
+    "event_count": 71,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 43,
-      "airstrike": 5,
-      "thermal": 0,
-      "humanitarian": 22
+      "battle": 41,
+      "airstrike": 11,
+      "thermal": 1,
+      "humanitarian": 18
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 70
+      "UNVERIFIED": 71
     },
     "intensity_30d": [
       {
@@ -635,61 +635,61 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 36
+        "events": 20
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 31
+        "events": 39
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 3
+        "events": 12
       }
     ],
     "top_sources": [
       {
-        "title": "Wfp somalia food aid april",
+        "title": "Article eaeaad4f 86b5 4377 9a8f e998525421a4",
         "source": "GDELT",
-        "url": "https://horseedmedia.net/en/wfp-somalia-food-aid-april/429906/",
+        "url": "https://www.khqa.com/news/local/update-1-dead-from-new-year-s-day-house-fire-in-quincy/article_eaeaad4f-86b5-4377-9a8f-e998525421a4.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T06:30:00Z"
+        "timestamp": "2027-01-01T15:45:00Z"
       },
       {
-        "title": "Former Somali State Minister Urges US Congress to Address Remittance Ban",
+        "title": "Article71880254.ece",
         "source": "GDELT",
-        "url": "https://diplomat.so/articles/1742/Former-Somali-State-Minister-Urges-US-Congress-to-Address-Remittance-Ban",
+        "url": "https://www.thehindu.com/news/national/karnataka/bhima-koregaon-victory-anniversary-observed-in-bidar/article71880254.ece",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T05:30:00Z"
+        "timestamp": "2027-01-01T15:45:00Z"
       },
       {
-        "title": "Letter cbc shortcomings",
+        "title": "Bandits abduct lg councillor in zamfara",
         "source": "GDELT",
-        "url": "https://vernonmorningstar.com/2026/12/31/letter-cbc-shortcomings/",
+        "url": "https://dailypost.ng/2027/01/01/bandits-abduct-lg-councillor-in-zamfara/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T00:00:00Z"
+        "timestamp": "2027-01-01T15:15:00Z"
       },
       {
-        "title": "Patricia heaton slams pope leo xiv over silence on christian beheadings what gives",
+        "title": "Kaduna police nab 241 suspects rescue 133 kidnap victims in 2026",
         "source": "GDELT",
-        "url": "https://globemagazine.com/patricia-heaton-slams-pope-leo-xiv-over-silence-on-christian-beheadings-what-gives/",
+        "url": "https://nationalaccordnewspaper.com/kaduna-police-nab-241-suspects-rescue-133-kidnap-victims-in-2026/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T23:45:00Z"
+        "timestamp": "2027-01-01T15:00:00Z"
       },
       {
-        "title": "Soldiers raid benue bandits camp seize nine rifles",
+        "title": "Ilhan omar probe everything need know case against progressive lawmaker",
         "source": "GDELT",
-        "url": "https://punchng.com/soldiers-raid-benue-bandits-camp-seize-nine-rifles/",
+        "url": "https://www.foxnews.com/politics/ilhan-omar-probe-everything-need-know-case-against-progressive-lawmaker",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T23:15:00Z"
+        "timestamp": "2027-01-01T14:00:00Z"
       },
       {
-        "title": "2027 why nigerians must reject tinubu apc atiku declares pledges 10bn youth fund",
+        "title": "Maharashtra deputy cm sunetra pawar prakash ambedkar lead tributes at punes vijay stambh on 209th koregaon bhima anniversary",
         "source": "GDELT",
-        "url": "https://thesun.ng/2027-why-nigerians-must-reject-tinubu-apc-atiku-declares-pledges-10bn-youth-fund/",
+        "url": "https://www.freepressjournal.in/pune/maharashtra-deputy-cm-sunetra-pawar-prakash-ambedkar-lead-tributes-at-punes-vijay-stambh-on-209th-koregaon-bhima-anniversary",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T18:45:00Z"
+        "timestamp": "2027-01-01T10:00:00Z"
       }
     ]
   },
@@ -712,19 +712,19 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 59,
+    "event_count": 54,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 24,
-      "airstrike": 23,
+      "battle": 21,
+      "airstrike": 21,
       "thermal": 3,
       "humanitarian": 9
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 1,
-      "UNVERIFIED": 58
+      "CORROBORATED": 2,
+      "UNVERIFIED": 52
     },
     "intensity_30d": [
       {
@@ -865,20 +865,41 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 39
+        "events": 27
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 19
+        "events": 21
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 1
+        "events": 6
       }
     ],
     "top_sources": [
+      {
+        "title": "Article f7be0055 6568 5103 b595 00a02666b169",
+        "source": "GDELT",
+        "url": "https://lancasteronline.com/news/world/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/article_f7be0055-6568-5103-b595-00a02666b169.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:45:00Z"
+      },
+      {
+        "title": "C712193b5cc8449f8ae8ec82bb1364ad",
+        "source": "GDELT",
+        "url": "https://english.news.cn/20270101/c712193b5cc8449f8ae8ec82bb1364ad/c.html",
+        "verification_tier": "CORROBORATED",
+        "timestamp": "2027-01-01T15:30:00Z"
+      },
+      {
+        "title": "6 killed in strike on yemeni port houthis blames saudi arabia",
+        "source": "GDELT",
+        "url": "https://www.siasat.com/6-killed-in-strike-on-yemeni-port-houthis-blames-saudi-arabia-3611842/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:00:00Z"
+      },
       {
         "title": "Arab coalition houthi attacks on saudi arabia thwarted",
         "source": "GDELT",
@@ -899,27 +920,6 @@
         "url": "https://openthemagazine.com/india/kashmirs-gurez-avalanche-child-rescued-alive-31-bodies-recovered-search-continues-for-25-missing",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-31T19:30:00Z"
-      },
-      {
-        "title": "Yemen council head says Houthi escalation displaced more tha",
-        "source": "GDELT",
-        "url": "https://article.wn.com/view/2026/12/31/Yemen_council_head_says_Houthi_escalation_displaced_more_tha/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T19:30:00Z"
-      },
-      {
-        "title": "Democrats war powers tantrum cant cancel the constitution",
-        "source": "GDELT",
-        "url": "https://nypost.com/2026/12/31/opinion/democrats-war-powers-tantrum-cant-cancel-the-constitution/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T18:45:00Z"
-      },
-      {
-        "title": "Artillery & tank bombardment — Yemen",
-        "source": "GDELT",
-        "url": "https://www.alsahwa-yemen.net/en/p-101581",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T18:30:00Z"
       }
     ]
   },
@@ -940,18 +940,18 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 46,
+    "event_count": 45,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 24,
+      "battle": 23,
       "airstrike": 13,
       "thermal": 2,
       "humanitarian": 7
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 6,
+      "CORROBORATED": 5,
       "UNVERIFIED": 40
     },
     "intensity_30d": [
@@ -1093,61 +1093,61 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 23
+        "events": 17
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 19
+        "events": 18
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 4
+        "events": 10
       }
     ],
     "top_sources": [
+      {
+        "title": "Report sudan warns rsf assaults in gedaref could spark food crisis as farmers flee",
+        "source": "GDELT",
+        "url": "https://kenya-today.com/report-sudan-warns-rsf-assaults-in-gedaref-could-spark-food-crisis-as-farmers-flee-50008/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:30:00Z"
+      },
+      {
+        "title": "Ethiopias elusive quest for regional hegemony",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:15:00Z"
+      },
+      {
+        "title": "2027 begins east africa spiraling",
+        "source": "GDELT",
+        "url": "https://www.zerohedge.com/geopolitical/2027-begins-east-africa-spiraling",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:00:00Z"
+      },
+      {
+        "title": "Conventional military clash — Khartoum, Al Khartum, Sudan",
+        "source": "GDELT",
+        "url": "https://allafrica.com/stories/202701010023.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T08:00:00Z"
+      },
+      {
+        "title": "Libyan red crescent rescues sudanese migrants after deadly incident at sea",
+        "source": "GDELT",
+        "url": "https://www.channelafrica.co.za/channelafrica/news/libyan-red-crescent-rescues-sudanese-migrants-after-deadly-incident-at-sea/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T08:00:00Z"
+      },
       {
         "title": "Small arms & light weapons engagement — Humera, Tigray, Ethiopia",
         "source": "GDELT",
         "url": "https://www.el-balad.com/17081987",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2027-01-01T07:30:00Z"
-      },
-      {
-        "title": "Sudan raises alarm over ethiopia border attacks seeks ghanas support 154",
-        "source": "GDELT",
-        "url": "https://www.ghanamma.com/2026/12/31/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-154/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T00:00:00Z"
-      },
-      {
-        "title": "Suspected islamic state group loyalist seen with saf in sudan",
-        "source": "GDELT",
-        "url": "https://www.eurasiareview.com/01012027-suspected-islamic-state-group-loyalist-seen-with-saf-in-sudan/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T23:30:00Z"
-      },
-      {
-        "title": "Al jazeera reporter breaks down on air over cameramans killing in sudan",
-        "source": "GDELT",
-        "url": "https://punchng.com/al-jazeera-reporter-breaks-down-on-air-over-cameramans-killing-in-sudan/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T19:30:00Z"
-      },
-      {
-        "title": "Ethiopia says sudanese shelling killed scores of civilians in metema",
-        "source": "GDELT",
-        "url": "https://www.garoweonline.com/en/world/africa/ethiopia-says-sudanese-shelling-killed-scores-of-civilians-in-metema",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T18:30:00Z"
-      },
-      {
-        "title": "Al jazeera cameraman eltayib hassan killed sudan",
-        "source": "GDELT",
-        "url": "https://www.khaama.com/al-jazeera-cameraman-eltayib-hassan-killed-sudan/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T18:15:00Z"
       }
     ]
   },
@@ -1170,19 +1170,19 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 16,
+    "event_count": 15,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 11,
+      "battle": 9,
       "airstrike": 2,
       "thermal": 0,
-      "humanitarian": 3
+      "humanitarian": 4
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 16
+      "UNVERIFIED": 15
     },
     "intensity_30d": [
       {
@@ -1323,20 +1323,41 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 9
+        "events": 5
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 5
+        "events": 6
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 2
+        "events": 4
       }
     ],
     "top_sources": [
+      {
+        "title": "2027 01 01 more than 40 dead and dozens missing in kashmir avalanche that buried village",
+        "source": "GDELT",
+        "url": "https://www.the-star.co.ke/news/world/2027-01-01-more-than-40-dead-and-dozens-missing-in-kashmir-avalanche-that-buried-village",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:15:00Z"
+      },
+      {
+        "title": ".ebbw vale mum jailed smuggling cannabis thailand",
+        "source": "GDELT",
+        "url": "https://www.westerntelegraph.co.uk/news/26859188.ebbw-vale-mum-jailed-smuggling-cannabis-thailand/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T12:00:00Z"
+      },
+      {
+        "title": "Conventional military clash — Champhai, Mizoram, India",
+        "source": "GDELT",
+        "url": "https://www.prokerala.com/news/articles/a1856104.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T10:00:00Z"
+      },
       {
         "title": "Trump signs legislation to ban chinese cars from us market",
         "source": "GDELT",
@@ -1345,11 +1366,11 @@
         "timestamp": "2027-01-01T07:30:00Z"
       },
       {
-        "title": ".ebbw vale mum jailed smuggling cannabis thailand",
+        "title": "Myanmar rohingya muslims stripped of citizenship through decades of discriminatory laws",
         "source": "GDELT",
-        "url": "https://www.southwalesargus.co.uk/news/26858578.ebbw-vale-mum-jailed-smuggling-cannabis-thailand/",
+        "url": "https://en.shafaqna.com/504130/myanmar-rohingya-muslims-stripped-of-citizenship-through-decades-of-discriminatory-laws/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T05:30:00Z"
+        "timestamp": "2026-12-31T20:00:00Z"
       },
       {
         "title": "Unconventional violence / assault — Thailand",
@@ -1357,27 +1378,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm4gg75y3nw9o",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-31T19:30:00Z"
-      },
-      {
-        "title": "China alert ai hackers company bank accounts",
-        "source": "GDELT",
-        "url": "https://thenextweb.com/news/china-alert-ai-hackers-company-bank-accounts",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T15:00:00Z"
-      },
-      {
-        "title": "Chinese mum who funded daughters university degrees via sex work killed by client over us15 fee",
-        "source": "GDELT",
-        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/chinese-mum-who-funded-daughters-university-degrees-via-sex-work-killed-by-client-over-us15-fee",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T12:15:00Z"
-      },
-      {
-        "title": "Student who went missing asia",
-        "source": "GDELT",
-        "url": "https://www.walesonline.co.uk/news/uk-news/student-who-went-missing-asia-35121599",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T11:00:00Z"
       }
     ]
   },
@@ -1402,11 +1402,11 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 15,
+    "event_count": 14,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 11,
+      "battle": 10,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 4
@@ -1414,7 +1414,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 13
+      "UNVERIFIED": 12
     },
     "intensity_30d": [
       {
@@ -1555,7 +1555,7 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 3
+        "events": 2
       },
       {
         "date": "2026-12-31",
@@ -1636,8 +1636,8 @@
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 7,
-      "airstrike": 0,
+      "battle": 6,
+      "airstrike": 1,
       "thermal": 0,
       "humanitarian": 1
     },
@@ -1785,7 +1785,7 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 2
+        "events": 0
       },
       {
         "date": "2026-12-31",
@@ -1795,10 +1795,17 @@
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 1
+        "events": 3
       }
     ],
     "top_sources": [
+      {
+        "title": "Ethiopias elusive quest for regional hegemony",
+        "source": "GDELT",
+        "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T15:15:00Z"
+      },
       {
         "title": "Small arms & light weapons engagement — Humera, Tigray, Ethiopia",
         "source": "GDELT",
@@ -1831,13 +1838,6 @@
         "title": "Conventional military clash — Cairo, Al Qahirah, Egypt",
         "source": "GDELT",
         "url": "https://allafrica.com/stories/202612310075.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T05:30:00Z"
-      },
-      {
-        "title": "Small arms & light weapons engagement — Metema, Amara, Ethiopia",
-        "source": "GDELT",
-        "url": "https://allafrica.com/stories/202612310087.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-31T05:30:00Z"
       }
