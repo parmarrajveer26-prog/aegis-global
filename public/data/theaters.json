@@ -22,19 +22,19 @@
       "Syrian Armed Factions"
     ],
     "humanitarian_context": "Severe civilian displacement, acute medical and food access constraints, and cross-border aerial and rocket exchanges.",
-    "event_count": 173,
+    "event_count": 195,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 87,
-      "airstrike": 67,
-      "thermal": 10,
+      "battle": 90,
+      "airstrike": 85,
+      "thermal": 11,
       "humanitarian": 9
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 37,
-      "UNVERIFIED": 136
+      "CORROBORATED": 43,
+      "UNVERIFIED": 152
     },
     "intensity_30d": [
       {
@@ -170,66 +170,66 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 4
+        "events": 0
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 65
+        "events": 45
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 42
+        "events": 43
       },
       {
         "date": "2027-01-02",
         "label": "01-02",
-        "events": 62
+        "events": 107
       }
     ],
     "top_sources": [
       {
-        "title": "Iran fires missiles towards israel after trump restarts u s israel war",
+        "title": "Explained iranian media report two former nuclear negotiators killed in us israeli strikes who has the final say in tehran",
         "source": "GDELT",
-        "url": "http://www.sierraleonetimes.com/news/279538120/iran-fires-missiles-towards-israel-after-trump-restarts-u-s-israel-war",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "url": "https://openthemagazine.com/world/explained-iranian-media-report-two-former-nuclear-negotiators-killed-in-us-israeli-strikes-who-has-the-final-say-in-tehran",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "Article 708a0e24 a8d7 57a5 9473 0756516f29db",
+        "title": "Iran launches missile and drone attacks after us israel strikes west asia on high alert",
         "source": "GDELT",
-        "url": "http://www.idahopress.com/ap_news/us/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/article_708a0e24-a8d7-57a5-9473-0756516f29db.html",
+        "url": "https://www.heraldgoa.in/globe-nation/iran-launches-missile-and-drone-attacks-after-us-israel-strikes-west-asia-on-high-alert/500852/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "Latest news just in us israel launch new strikes on iran",
+        "title": "Panic Dubai Iran retaliates neighbouring Gulf states",
         "source": "GDELT",
-        "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/latest-news-just-in-us-israel-launch-new-strikes-on-iran/107551196",
+        "url": "https://www.dailymail.com/news/article-16406741/Panic-Dubai-Iran-retaliates-neighbouring-Gulf-states.html",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "The u s and israel have launched new strikes against iran",
+        "title": "US and Israel Reignite Iran War With Massive Wave of Strikes",
         "source": "GDELT",
-        "url": "https://www.wuwf.org/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "000001a2 d414 d295 a7ef dedd1b160000",
+        "title": "Us and israel launch airstrikes against iran evening news bulletin 2 january 2027",
         "source": "GDELT",
-        "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/.premium/idf-officials-iran-offensive-aims-to-further-weaken-regime-nuclear-program/000001a2-d414-d295-a7ef-dedd1b160000",
+        "url": "https://www.sbs.com.au/news/podcast-episode/us-and-israel-launch-airstrikes-against-iran-evening-news-bulletin-2-january-2027/qk5mhp6s8",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "Irans ayatollah targeted in latest strikes by us israel n2689030",
+        "title": "Deadly Airstrikes Sweep Iraq as US Embassy Comes Under Attack",
         "source": "GDELT",
-        "url": "https://townhall.com/news/cameron-arcand/2027/01/01/irans-ayatollah-targeted-in-latest-strikes-by-us-israel-n2689030",
-        "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T03:00:00Z"
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T10:00:00Z"
       }
     ]
   },
@@ -251,19 +251,19 @@
       "Russian Armed Forces (AFRF)"
     ],
     "humanitarian_context": "Sustained artillery, drone, and missile exchanges along eastern and southern fronts; ongoing energy-grid and civilian infrastructure impacts.",
-    "event_count": 108,
+    "event_count": 102,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
       "battle": 45,
-      "airstrike": 28,
-      "thermal": 28,
+      "airstrike": 23,
+      "thermal": 27,
       "humanitarian": 7
     },
     "by_tier": {
       "VERIFIED": 0,
-      "CORROBORATED": 12,
-      "UNVERIFIED": 96
+      "CORROBORATED": 10,
+      "UNVERIFIED": 92
     },
     "intensity_30d": [
       {
@@ -404,61 +404,61 @@
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 55
+        "events": 45
       },
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 47
+        "events": 46
       },
       {
         "date": "2027-01-02",
         "label": "01-02",
-        "events": 6
+        "events": 11
       }
     ],
     "top_sources": [
       {
-        "title": "Best wishes for the new year to all this blogs readers",
+        "title": "Adaptive indomitable ukraine withstands hits from putin russia in 2026",
         "source": "GDELT",
-        "url": "https://freethoughtblogs.com/singham/2027/01/01/best-wishes-for-the-new-year-to-all-this-blogs-readers/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T03:00:00Z"
-      },
-      {
-        "title": "Ceasefire violation — Kyiv, Kyyiv, Misto, Ukraine",
-        "source": "GDELT",
-        "url": "https://www.viveresanbenedetto.it/altrigiornali/7/2700000459-2027",
+        "url": "https://www.dailykos.com/stories/2027/1/1/800149679/community/adaptive-indomitable-ukraine-withstands-10000-hits-from-putin-russia-in-2026/",
         "verification_tier": "CORROBORATED",
-        "timestamp": "2027-01-02T02:30:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "Six die in russian attacks on ukraine",
+        "title": "New year truce ukraine russia ends strikes kyiv Jan2027",
         "source": "GDELT",
-        "url": "https://punchng.com/six-die-in-russian-attacks-on-ukraine/",
+        "url": "https://www.thejournal.ie:443/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:30:00Z"
+        "timestamp": "2027-01-02T10:00:00Z"
       },
       {
-        "title": "Boiling point america brought war to ukraine by stephen kinzer",
+        "title": "China set to overtake russia as worlds second largest arms exporter pentagon",
         "source": "GDELT",
-        "url": "https://www.greanvillepost.com/boiling-point-america-brought-war-to-ukraine-by-stephen-kinzer/",
+        "url": "https://timesofindia.indiatimes.com/defence/international/china-set-to-overtake-russia-as-worlds-second-largest-arms-exporter-pentagon/articleshow/137242434.cms",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:15:00Z"
+        "timestamp": "2027-01-02T09:30:00Z"
       },
       {
-        "title": "Ukraine russia",
+        "title": "Ceasefire violation — Ukraine",
         "source": "GDELT",
-        "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+        "url": "https://en.interfax.com.ua/news/general/1261002.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:00:00Z"
+        "timestamp": "2027-01-02T09:15:00Z"
       },
       {
-        "title": "Ukrainian Keir Starmer arson attacks deported Britain Hungary",
+        "title": "Humanitarian aid operation — Kyiv, Kyyiv, Misto, Ukraine",
         "source": "GDELT",
-        "url": "https://www.dailymail.com/news/article-16406193/Ukrainian-Keir-Starmer-arson-attacks-deported-Britain-Hungary.html",
+        "url": "https://en.interfax.com.ua/news/general/1261012.html",
         "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T23:00:00Z"
+        "timestamp": "2027-01-02T09:15:00Z"
+      },
+      {
+        "title": "Unconventional violence / assault — Karlskrona, Blekinge LäSW, Sweden",
+        "source": "GDELT",
+        "url": "https://www.kyivpost.com/opinion/94150",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T08:00:00Z"
       }
     ]
   },
@@ -482,19 +482,19 @@
       "ISGS"
     ],
     "humanitarian_context": "Escalating insurgent attacks, border-zone instability, and constrained humanitarian access across the Liptako-Gourma tri-border area.",
-    "event_count": 76,
+    "event_count": 75,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 39,
-      "airstrike": 11,
+      "battle": 38,
+      "airstrike": 12,
       "thermal": 5,
-      "humanitarian": 21
+      "humanitarian": 20
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 76
+      "UNVERIFIED": 75
     },
     "intensity_30d": [
       {
@@ -630,12 +630,12 @@
       {
         "date": "2026-12-30",
         "label": "12-30",
-        "events": 1
+        "events": 0
       },
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 39
+        "events": 32
       },
       {
         "date": "2027-01-01",
@@ -645,51 +645,51 @@
       {
         "date": "2027-01-02",
         "label": "01-02",
-        "events": 7
+        "events": 14
       }
     ],
     "top_sources": [
+      {
+        "title": "Irans supreme leader may have been",
+        "source": "GDELT",
+        "url": "https://www.nigerianeye.com/2027/01/irans-supreme-leader-may-have-been.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T09:30:00Z"
+      },
+      {
+        "title": "United nigeria airlines grounds three",
+        "source": "GDELT",
+        "url": "https://www.nigerianeye.com/2027/01/united-nigeria-airlines-grounds-three.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T09:30:00Z"
+      },
+      {
+        "title": "Granada fell bringing all of spain under christian rule",
+        "source": "GDELT",
+        "url": "https://christianhistoryinstitute.org/dailystory/permalink/granada-fell-bringing-all-of-spain-under-christian-rule",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T09:30:00Z"
+      },
+      {
+        "title": "Iraq closes airspace for 24 hours after",
+        "source": "GDELT",
+        "url": "https://www.nigerianeye.com/2027/01/iraq-closes-airspace-for-24-hours-after.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T09:30:00Z"
+      },
+      {
+        "title": "Us intelligence says cuba was",
+        "source": "GDELT",
+        "url": "https://www.nigerianeye.com/2027/01/us-intelligence-says-cuba-was.html",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-02T09:30:00Z"
+      },
       {
         "title": "Building from ashes traders agonising battles after market fires 1",
         "source": "GDELT",
         "url": "https://punchng.com/building-from-ashes-traders-agonising-battles-after-market-fires-1/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2027-01-02T03:00:00Z"
-      },
-      {
-        "title": "Atiku obi makinde governors outline 2027 agenda raise election concerns",
-        "source": "GDELT",
-        "url": "https://www.thisdaylive.com/2027/01/02/atiku-obi-makinde-governors-outline-2027-agenda-raise-election-concerns/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:45:00Z"
-      },
-      {
-        "title": "Adeleke secures deal with oyetola says osun lg funds to be released soon",
-        "source": "GDELT",
-        "url": "https://www.thisdaylive.com/2027/01/02/adeleke-secures-deal-with-oyetola-says-osun-lg-funds-to-be-released-soon/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:45:00Z"
-      },
-      {
-        "title": "Army orders probe into alleged assault on rccg pastor",
-        "source": "GDELT",
-        "url": "https://pmnewsnigeria.com/2027/01/01/army-orders-probe-into-alleged-assault-on-rccg-pastor/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-02T02:00:00Z"
-      },
-      {
-        "title": "Trump military strikes cuba epstein files diversion",
-        "source": "GDELT",
-        "url": "https://www.dailymail.com/news/article-16404489/trump-military-strikes-cuba-epstein-files-diversion.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T23:00:00Z"
-      },
-      {
-        "title": "Army denies assaulting pastors during plateau security operation",
-        "source": "GDELT",
-        "url": "https://dailypost.ng/2027/01/01/army-denies-assaulting-pastors-during-plateau-security-operation/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2027-01-01T22:15:00Z"
       }
     ]
   },
@@ -710,19 +710,19 @@
       "Rapid Support Forces (RSF)"
     ],
     "humanitarian_context": "Large-scale internal displacement and acute food insecurity across Darfur, Khartoum, and Kordofan corridors.",
-    "event_count": 40,
+    "event_count": 37,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 25,
-      "airstrike": 10,
+      "battle": 23,
+      "airstrike": 9,
       "thermal": 2,
       "humanitarian": 3
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 38
+      "UNVERIFIED": 35
     },
     "intensity_30d": [
       {
@@ -863,7 +863,7 @@
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 18
+        "events": 15
       },
       {
         "date": "2027-01-01",
@@ -940,19 +940,19 @@
       "Coalition Naval Task Forces"
     ],
     "humanitarian_context": "Anti-ship drone/missile threats in the Bab el-Mandeb corridor alongside prolonged humanitarian needs inside Yemen.",
-    "event_count": 38,
+    "event_count": 28,
     "fatalities_est": 0,
     "activity_level": "HIGH",
     "by_type": {
-      "battle": 12,
-      "airstrike": 20,
-      "thermal": 1,
+      "battle": 6,
+      "airstrike": 17,
+      "thermal": 0,
       "humanitarian": 5
     },
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 1,
-      "UNVERIFIED": 37
+      "UNVERIFIED": 27
     },
     "intensity_30d": [
       {
@@ -1093,7 +1093,7 @@
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 21
+        "events": 11
       },
       {
         "date": "2027-01-01",
@@ -1172,11 +1172,11 @@
       "SAMIDRC Regional Force"
     ],
     "humanitarian_context": "Protracted armed group clashes around North and South Kivu driving major displacement camp overcrowding.",
-    "event_count": 19,
+    "event_count": 14,
     "fatalities_est": 0,
-    "activity_level": "HIGH",
+    "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 10,
+      "battle": 5,
       "airstrike": 1,
       "thermal": 1,
       "humanitarian": 7
@@ -1184,7 +1184,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 2,
-      "UNVERIFIED": 17
+      "UNVERIFIED": 12
     },
     "intensity_30d": [
       {
@@ -1325,7 +1325,7 @@
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 7
+        "events": 2
       },
       {
         "date": "2027-01-01",
@@ -1402,11 +1402,11 @@
       "Arakan Army"
     ],
     "humanitarian_context": "Widespread airstrikes and ground clashes across border states displacing civilian communities and disrupting aid routes.",
-    "event_count": 11,
+    "event_count": 12,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 9,
+      "battle": 10,
       "airstrike": 0,
       "thermal": 0,
       "humanitarian": 2
@@ -1414,7 +1414,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 11
+      "UNVERIFIED": 12
     },
     "intensity_30d": [
       {
@@ -1560,7 +1560,7 @@
       {
         "date": "2027-01-01",
         "label": "01-01",
-        "events": 4
+        "events": 5
       },
       {
         "date": "2027-01-02",
@@ -1575,6 +1575,13 @@
         "url": "https://news.webindia123.com/news/Articles/India/20270102/4539512.html",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2027-01-02T02:00:00Z"
+      },
+      {
+        "title": "The hidden war on journalists exposing ghanas environmental crisis",
+        "source": "GDELT",
+        "url": "https://www.ghanamma.com/2027/01/01/the-hidden-war-on-journalists-exposing-ghanas-environmental-crisis/",
+        "verification_tier": "UNVERIFIED",
+        "timestamp": "2027-01-01T18:00:00Z"
       },
       {
         "title": "2027 01 01 more than 40 dead and dozens missing in kashmir avalanche that buried village",
@@ -1603,13 +1610,6 @@
         "url": "https://www.newzimbabwe.com/trump-signs-legislation-to-ban-chinese-cars-from-us-market/",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2027-01-01T07:30:00Z"
-      },
-      {
-        "title": "Myanmar rohingya muslims stripped of citizenship through decades of discriminatory laws",
-        "source": "GDELT",
-        "url": "https://en.shafaqna.com/504130/myanmar-rohingya-muslims-stripped-of-citizenship-through-decades-of-discriminatory-laws/",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T20:00:00Z"
       }
     ]
   },
@@ -1632,11 +1632,11 @@
       "Ethiopian National Defense Force"
     ],
     "humanitarian_context": "Counter-insurgency operations, IED incidents, and climate-compounded humanitarian vulnerabilities.",
-    "event_count": 8,
+    "event_count": 6,
     "fatalities_est": 0,
     "activity_level": "ELEVATED",
     "by_type": {
-      "battle": 6,
+      "battle": 4,
       "airstrike": 1,
       "thermal": 0,
       "humanitarian": 1
@@ -1644,7 +1644,7 @@
     "by_tier": {
       "VERIFIED": 0,
       "CORROBORATED": 0,
-      "UNVERIFIED": 8
+      "UNVERIFIED": 6
     },
     "intensity_30d": [
       {
@@ -1785,7 +1785,7 @@
       {
         "date": "2026-12-31",
         "label": "12-31",
-        "events": 5
+        "events": 3
       },
       {
         "date": "2027-01-01",
@@ -1833,13 +1833,6 @@
         "url": "https://www.the-star.co.ke/counties/coast/2026-12-31-borehole-attendant-killed-in-elephant-attack-at-mgeno-ranch-in-voi",
         "verification_tier": "UNVERIFIED",
         "timestamp": "2026-12-31T10:30:00Z"
-      },
-      {
-        "title": "Conventional military clash — Cairo, Al Qahirah, Egypt",
-        "source": "GDELT",
-        "url": "https://allafrica.com/stories/202612310075.html",
-        "verification_tier": "UNVERIFIED",
-        "timestamp": "2026-12-31T05:30:00Z"
       }
     ]
   }
